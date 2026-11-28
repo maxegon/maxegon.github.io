@@ -1,0 +1,47 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-11-29",
+ "righe": {
+  "SVL_20261129_1000_CAR": {
+   "pubblica_alle": "2026-11-29T10:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261129_1000_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 650
+  },
+  "SVL_20261129_1100_STO": {
+   "pubblica_alle": "2026-11-29T11:00:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SVL_20261129_1100_STO",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 652
+  }
+ },
+ "messaggi": {
+  "650": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261129_1000_CAR"
+   ],
+   "base": "<b>10:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261129_1000_CAR</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «Iran – Philippines» 10:00: nessuna riga di tv_rights per basket / «Mondiali Basket»; nessun canale con due fonti: DAZN (nessuna fonte); orario 10:00 non confrontabile \n  • tolto «Sci di Fondo. Coppa del Mondo Ruka: 20» 11:55: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Eurosport (nessuna fonte); Rai Sport (solo palinsesto); \n  • tolto «ADO Den Haag – Utrecht» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Udinese – Fiorentina» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Ciclocross: Coppa del Mondo - Tabor - » 12:50: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (ness\n  • tolto «Tabor - Prova femminile» 12:50: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (nessuna fonte); Eurosport 3 (solo p\n  • … altri 6\n<pre>📺 Sport in TV oggi: 23 dirette\n\n• 10:00 Sci di Fondo. Coppa del Mondo Ruka: 20 km Mass Start maschile - t. libera · Rai Sport\n• 10:55 GP Valencia: Gara (Moto3) · Sky Sport MotoGP\n• 11:00 Abu Dhabi: Giorno 2 · Sky Sport Arena\n• 13:00 Everton – Liverpool · Sky Sport 4K, Sky Sport Arena\n• 15:00 Verona – Trentino · Rai 2\n\nCerca la tua squadra e scegli le tue piattaforme in SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #OggiInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "652": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261129_1100_STO"
+   ],
+   "base": "<b>11:00 · Storia · Instagram / FB Stories</b>\nID <code>SVL_20261129_1100_STO</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «Iran – Philippines» 10:00: nessuna riga di tv_rights per basket / «Mondiali Basket»; nessun canale con due fonti: DAZN (nessuna fonte); orario 10:00 non confrontabile \n  • tolto «Sci di Fondo. Coppa del Mondo Ruka: 20» 11:55: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Eurosport (nessuna fonte); Rai Sport (solo palinsesto); \n  • tolto «ADO Den Haag – Utrecht» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Udinese – Fiorentina» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Ciclocross: Coppa del Mondo - Tabor - » 12:50: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (ness\n  • tolto «Tabor - Prova femminile» 12:50: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (nessuna fonte); Eurosport 3 (solo p\n  • … altri 6\n<pre>Cosa c&#x27;è oggi in TV: 23 dirette. • 10:00 Sci di Fondo. Coppa del Mondo Ruka: 20 km Mass Start maschile - t. libera · Rai Sport\n• 10:55 GP Valencia: Gara (Moto3) · Sky Sport MotoGP\n• 11:00 Abu Dhabi: Giorno 2 · Sky Sport Arena\n• 13:00 Everton – Liverpool · Sky Sport 4K, Sky Sport Arena\n• 15:00 Verona – Trentino · Rai 2\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-11-28T20:02:49+01:00",
+ "provvisorio": false
+}
