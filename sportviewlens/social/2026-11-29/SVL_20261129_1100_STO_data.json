@@ -1,0 +1,252 @@
+{
+ "data_evento": "2026-11-29",
+ "data_lunga": "Domenica 29 novembre",
+ "categoria": "oggi_in_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-11-29",
+   "ora": "10:00",
+   "titolo": "Sci di Fondo. Coppa del Mondo Ruka: 20 km Mass Start maschile - t. libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "10:55",
+   "titolo": "GP Valencia: Gara (Moto3)",
+   "competizione": "MotoGP",
+   "sport": "motogp",
+   "canali": [
+    "Sky Sport MotoGP"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "12:10",
+   "titolo": "GP Valencia: Gara (Moto2)",
+   "competizione": "MotoGP",
+   "sport": "motogp",
+   "canali": [
+    "Sky Sport MotoGP"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "13:00",
+   "titolo": "Everton – Liverpool",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "13:55",
+   "titolo": "GP Valencia — Gara",
+   "competizione": "MotoGP",
+   "sport": "motogp",
+   "canali": [
+    "Sky Sport MotoGP"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "14:20",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Ruka: HS142 uomini (2a giornata)",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "15:00",
+   "titolo": "Verona – Trentino",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "15:00",
+   "titolo": "Sassuolo – Napoli",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "15:05",
+   "titolo": "Brighton – Newcastle",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "15:05",
+   "titolo": "Fulham – Bournemouth",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 258",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "15:05",
+   "titolo": "Sunderland – Tottenham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 259",
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "17:00",
+   "titolo": "F1 GP Qatar — Gara",
+   "competizione": "Formula 1",
+   "sport": "f1",
+   "canali": [
+    "Sky Sport F1"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "17:00",
+   "titolo": "Lube Civitanova – Piacenza",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "17:30",
+   "titolo": "Arsenal – Manchester City",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "17:30",
+   "titolo": "1899 Hoffenheim – FC Augsburg",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 258",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "17:45",
+   "titolo": "Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport",
+    "Eurosport 5"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "18:00",
+   "titolo": "AS Roma – Monza",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 251",
+    "Sky Sport Calcio"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "18:30",
+   "titolo": "Galà del Motomondiale (MotoGP)",
+   "competizione": "MotoGP",
+   "sport": "motogp",
+   "canali": [
+    "Sky Sport MotoGP"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "19:00",
+   "titolo": "Perugia – Modena",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "19:30",
+   "titolo": "Borussia Dortmund – Bayer Leverkusen",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 259",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "20:45",
+   "titolo": "Como – Juventus",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "20:55",
+   "titolo": "Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "11:00",
+   "titolo": "Abu Dhabi: Giorno 2",
+   "competizione": "Vela",
+   "sport": "sailing",
+   "canali": [
+    "Sky Sport Arena"
+   ]
+  }
+ ]
+}
