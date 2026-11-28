@@ -1,0 +1,370 @@
+{
+  "data": "2026-11-29",
+  "generato_il": "2026-11-28T19:02:08+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261129_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "opera+danza",
+      "pubblica_alle": "2026-11-29T18:00:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "Lo Schiaccianoci",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "The Castle of Prince Bluebeard – Netrebko / Nánási",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Otello",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 74,
+      "verifica_eventi": [
+        {
+          "evento": "Italian Opera Taormina",
+          "data": "2026-11-30",
+          "ora": "21:15",
+          "citta": "Taormina",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:15"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-11-30 21:15, TAORMINA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/italian-opera-taormina/287550"
+          ]
+        },
+        {
+          "evento": "Voci D'Italia — An Enveloping Opera Night",
+          "data": "2026-11-30",
+          "ora": "20:30",
+          "citta": "Firenze",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-11-30 20:30, FIRENZE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "46 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14211210&tcode=vt0021949"
+          ]
+        },
+        {
+          "evento": "Lo Schiaccianoci",
+          "data": "2026-12-01",
+          "ora": "19:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "8 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22380839/"
+          ]
+        },
+        {
+          "evento": "Norma",
+          "data": "2026-12-01",
+          "ora": "20:30",
+          "citta": "Fidenza",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-01 20:30, FIDENZA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/norma/314298"
+          ]
+        },
+        {
+          "evento": "Il Lago dei Cigni",
+          "data": "2026-11-30",
+          "ora": "21:00",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Vivaticket: API non leggibile per https://www.vivaticket.com/it/ticket/il-lago-dei-cigni/300854"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            },
+            {
+              "nome": "conferma",
+              "esito": "ok",
+              "dettaglio": "stessa produzione e stesso giorno su due biglietterie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/il-lago-dei-cigni/300854",
+            "https://www.ticketone.it/event/il-lago-dei-cigni-european-classical-ballet-casa-della-musica-federico-i-21633415/"
+          ]
+        },
+        {
+          "evento": "Luisa Miller - Under 30",
+          "data": "2026-12-01",
+          "ora": "18:00",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ko",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ko",
+              "dettaglio": "ora pagina 19:00 invece di 18:00"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/luisa-miller-under-30/325207"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎼 La prossima settimana tra opera e balletto: 38 serate in ShowViewLens.\n\n1. Italian Opera Taormina · TEATRO NAZARENA · lun 30/11 · 21:15\n2. Voci D'Italia — An Enveloping Opera Night · Teatro Nazionale Firenze · lun 30/11 · 20:30\n3. Lo Schiaccianoci · Teatro Nazionale · mar 1/12 · 19:00\n4. Norma · Teatro G. Magnani · mar 1/12 · 20:30\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+      "titolo_slide": "Opera e balletto: 38 serate la prossima settimana",
+      "eventi": [
+        "Italian Opera Taormina",
+        "Voci D'Italia — An Enveloping Opera Night",
+        "Lo Schiaccianoci",
+        "Norma"
+      ],
+      "conteggio": 38,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261129_1800_CAR",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 2 tolti, su 40 candidati"
+          },
+          {
+            "nome": "tolto «Il Lago dei Cigni» lun 30/11",
+            "esito": "dubbio",
+            "dettaglio": "Vivaticket: API non leggibile per https://www.vivaticket.com/it/ticket/il-lago-dei-cigni/300854"
+          },
+          {
+            "nome": "tolto «Luisa Miller - Under 30» mar 1/12",
+            "esito": "ko",
+            "dettaglio": "ora pagina 19:00 invece di 18:00"
+          }
+        ],
+        "fonti": [
+          "https://www.vivaticket.com/it/ticket/italian-opera-taormina/287550",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14211210&tcode=vt0021949",
+          "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22380839/",
+          "https://www.vivaticket.com/it/ticket/norma/314298"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎼 La prossima settimana tra opera e balletto: 38 serate in ShowViewLens.\n\n1. Italian Opera Taormina · TEATRO NAZARENA · lun 30/11 · 21:15\n2. Voci D'Italia — An Enveloping Opera Night · Teatro Nazionale Firenze · lun 30/11 · 20:30\n3. Lo Schiaccianoci · Teatro Nazionale · mar 1/12 · 19:00\n4. Norma · Teatro G. Magnani · mar 1/12 · 20:30\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261129_1800_CAR",
+      "ora_pubblicazione": "2026-11-29 18:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-11-29/SHV_20261129_1800_CAR/05_cta.jpg"
+      ]
+    }
+  ]
+}
