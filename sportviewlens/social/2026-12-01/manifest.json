@@ -1,0 +1,93 @@
+{
+ "generato": "2026-11-30T19:01:59+00:00",
+ "data_pubblicazione": "2026-12-01",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-01",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261201_1830_CAR",
+   "Formato": "Carosello",
+   "Piattaforma": "Instagram / FB",
+   "Ora": "18:30",
+   "Categoria": "stasera_tv",
+   "Data_Evento": "2026-12-01",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=carosello&utm_campaign=stasera_tv&utm_content=SVL_20261201_1830_CAR",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "2 eventi verificati ok, 9 tolti, su 11 candidati dell'app"
+     },
+     {
+      "nome": "tolto «Vasas Budapest - Milano» 18:15",
+      "esito": "dubbio",
+      "dettaglio": "orario 18:15 fuori dalla finestra [-5, +60] min dall'inizio trasmissione"
+     },
+     {
+      "nome": "tolto «Vasas W – Vero Volley W» 18:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per volley / «Champions League Volley Femminile»; nessun canale con due fonti: DAZN (nessuna fonte); orario 18:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Antequera – Levante» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Reddis – Racing Santander» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Extremadura 1924 – Real Betis» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Europa Fc – Rayo Vallecano» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «FC Cartagena – Elche» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Numancia – Athletic Club» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Gimnástica Torrelavega – Alaves» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "minimo eventi",
+      "esito": "ko",
+      "dettaglio": "2 eventi verificati, ne servono almeno 3: la riga non esce"
+     }
+    ],
+    "fonti": [
+     "https://www.raiplay.it/dirette/raisport",
+     "supabase:tv_epg_cache?date=eq.2026-12-01",
+     "supabase:tv_rights?active=eq.true",
+     "https://sport.sky.it/calcio"
+    ]
+   },
+   "Stato": "SALTATO_VERIFICA",
+   "motivo": "2 eventi verificati (minimo 3)",
+   "id": "SVL_20261201_1830_CAR",
+   "stato": "SALTATO_VERIFICA",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=carosello&utm_campaign=stasera_tv&utm_content=SVL_20261201_1830_CAR",
+   "pubblica_alle": "2026-12-01T18:30+01:00",
+   "slot": "SVL_20261201_1830_CAR",
+   "ora_pubblicazione": "2026-12-01 18:30"
+  }
+ ]
+}
