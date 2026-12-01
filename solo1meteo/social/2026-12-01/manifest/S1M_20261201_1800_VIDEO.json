@@ -5,21 +5,12 @@
   "ora_pubblicazione": "2026-12-01 18:00",
   "data_evento": "2026-12-02",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w49&utm_content=S1M_20261201_1800_VIDEO",
-  "generato_il": "2026-11-30T20:02:28+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-01T06:32:12+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-01",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "video di riserva (allerta meteo)",
-  "immagini": [
-    "https://maxegon.github.io/solo1meteo/social/2026-12-01/S1M_20261201_1800_VIDEO/v1_copertina.png"
-  ],
-  "video_url": "https://maxegon.github.io/solo1meteo/social/2026-12-01/S1M_20261201_1800_VIDEO/video.mp4",
-  "riserva": true,
-  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post",
-  "ig_media": [],
-  "fb_photos": [],
+  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post",
   "verifica": {
     "esito": "dubbio",
     "controlli": [
@@ -31,7 +22,7 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "6 fonti su 8 per 2026-12-02 (minimo 6)"
+        "dettaglio": "7 fonti su 8 per 2026-12-02 (minimo 6)"
       },
       {
         "nome": "freschezza",
@@ -51,7 +42,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 5-6° (scarto 1°), pioggia 0-20% (scarto 20)"
+        "dettaglio": "massime 5-8° (scarto 3°), pioggia 0-20% (scarto 20)"
       },
       {
         "nome": "giorno",
@@ -61,7 +52,7 @@
       {
         "nome": "allerte",
         "esito": "dubbio",
-        "dettaglio": "allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post"
+        "dettaglio": "allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
       },
       {
         "nome": "posizione",
@@ -74,37 +65,51 @@
       "https://open-meteo.com",
       "https://openweathermap.org",
       "https://www.weatherapi.com",
-      "https://api.met.no",
       "https://brightsky.dev",
-      "http://www.7timer.info"
+      "https://www.visualcrossing.com",
+      "http://www.7timer.info",
+      "https://www.tomorrow.io"
     ]
   },
   "tentativi": [
     {
       "citta": "Venezia",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Roma",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Milano",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Napoli",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Pioggia Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
     }
   ],
+  "testo_finale": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "video di riserva (allerta meteo)",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2026-12-01/S1M_20261201_1800_VIDEO/v1_copertina.png"
+  ],
+  "video_url": "https://maxegon.github.io/solo1meteo/social/2026-12-01/S1M_20261201_1800_VIDEO/video.mp4",
+  "riserva": true,
+  "ig_media": [],
+  "fb_photos": [],
   "anteprima": {
     "testo": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-01/S1M_20261201_1800_VIDEO/v1_copertina.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
