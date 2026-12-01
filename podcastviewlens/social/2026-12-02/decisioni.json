@@ -1,0 +1,29 @@
+{
+ "app": "PodcastViewLens",
+ "data": "2026-12-02",
+ "righe": {
+  "W6_MER_1830": {
+   "pubblica_alle": "2026-12-02T18:30:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "W6_MER_1830",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 309
+  }
+ },
+ "messaggi": {
+  "309": {
+   "chat_id": "1614787945",
+   "righe": [
+    "W6_MER_1830"
+   ],
+   "base": "<b>18:30 · Carosello · Instagram / FB</b>\nID <code>W6_MER_1830</code>\n✅ Verifica ok · 1 fonti\n<pre>Le prime voci della classifica Apple Podcasts Italia nel genere Scienza &amp; Natura, aggiornate al 1 dicembre. In PodcastViewLens le trovi filtrando per genere.\n\nScarica PodcastViewLens gratis: link in bio.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-01T09:51:22+01:00",
+ "provvisorio": false
+}
