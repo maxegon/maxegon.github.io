@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-01T08:54:58+00:00",
+ "generato": "2026-12-01T19:02:14+00:00",
  "data_pubblicazione": "2026-12-02",
  "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-02",
  "righe": [
@@ -21,11 +21,6 @@
       "dettaglio": "12 eventi verificati ok, 12 tolti, su 24 candidati dell'app"
      },
      {
-      "nome": "tolto «ISCHGL Trophy» 18:50",
-      "esito": "dubbio",
-      "dettaglio": "nessuna riga di tv_rights per tennis / «Tennis»; nessun canale con due fonti: SuperTennis (solo palinsesto); orario 18:50 non confrontabile col palinsesto"
-     },
-     {
       "nome": "tolto «Dresdner SC W – Conegliano W» 19:00",
       "esito": "dubbio",
       "dettaglio": "nessuna riga di tv_rights per volley / «Champions League Volley Femminile»; nessun canale con due fonti: Sky Sport Arena (nessuna fonte); DAZN (nessuna fonte); Sky Sport (nessuna fonte); NOW (nessuna fonte); orario 19:00 non confrontabile col palinsesto"
@@ -34,6 +29,11 @@
       "nome": "tolto «Portugalete – Deportivo La Coruna» 19:00",
       "esito": "dubbio",
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «ISCHGL Trophy» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per tennis / «Tennis»; nessun canale con due fonti: SuperTennis (solo palinsesto); orario 19:00 non confrontabile col palinsesto"
      },
      {
       "nome": "tolto «Verona – Pordenone» 20:00",
@@ -71,14 +71,14 @@
       "dettaglio": "orario 21:30 fuori dalla finestra [-5, +60] min dall'inizio trasmissione"
      },
      {
-      "nome": "tolto «Oradea - Pro Recco» 18:30",
+      "nome": "tolto «Oradea - Pro Recco» 18:25",
       "esito": "dubbio",
-      "dettaglio": "nessuna riga di tv_rights per water_polo / «UEFA Champions League»; nessun canale con due fonti: Sky Sport Uno (solo palinsesto); Sky Sport Max (solo palinsesto); orario 18:30 non confrontabile col palinsesto"
+      "dettaglio": "nessuna riga di tv_rights per water_polo / «UEFA Champions League»; nessun canale con due fonti: Sky Sport Max (solo palinsesto); Sky Sport Uno (solo palinsesto); orario 18:25 non confrontabile col palinsesto"
      },
      {
-      "nome": "tolto «Brescia - Radnicki» 20:30",
+      "nome": "tolto «Brescia - Radnicki» 20:25",
       "esito": "dubbio",
-      "dettaglio": "nessuna riga di tv_rights per water_polo / «UEFA Champions League»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); orario 20:30 non confrontabile col palinsesto"
+      "dettaglio": "nessuna riga di tv_rights per water_polo / «UEFA Champions League»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); orario 20:25 non confrontabile col palinsesto"
      }
     ],
     "fonti": [
