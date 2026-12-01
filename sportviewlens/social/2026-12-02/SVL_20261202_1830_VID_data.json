@@ -1,0 +1,137 @@
+{
+ "data_evento": "2026-12-02",
+ "data_lunga": "Mercoledì 2 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-02",
+   "ora": "19:00",
+   "titolo": "Real Sociedad – Real Madrid",
+   "competizione": "La Liga",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:00",
+   "titolo": "Milano – Perugia",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:00",
+   "titolo": "Modena – Cuneo Volley",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:30",
+   "titolo": "Cisterna – Lube Civitanova",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:30",
+   "titolo": "Chelsea – Crystal Palace",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 252",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:30",
+   "titolo": "Liverpool – Sunderland",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 253",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:30",
+   "titolo": "Manchester City – Leeds",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Calcio",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "titolo": "Como – Cremonese",
+   "competizione": "Coppa Italia",
+   "sport": "soccer",
+   "canali": [
+    "Italia 1"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:15",
+   "titolo": "Aston Villa – Everton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:15",
+   "titolo": "Bournemouth – Brighton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:15",
+   "titolo": "Brentford – Arsenal",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 251",
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:15",
+   "titolo": "Newcastle – Manchester United",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 255",
+    "Sky Sport"
+   ]
+  }
+ ]
+}
