@@ -1,0 +1,282 @@
+{
+  "data": "2026-12-02",
+  "generato_il": "2026-12-01T08:54:36+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261202_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "danza+opera",
+      "pubblica_alle": "2026-12-02T12:30:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "Avamposto",
+          "senza biglietteria online"
+        ],
+        [
+          "The Castle of Prince Bluebeard – Netrebko / Nánási",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Otello",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 125,
+      "verifica_eventi": [
+        {
+          "evento": "Nogravity Theatre X Boosta - Avantgarde",
+          "data": "2026-12-09",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "5 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/"
+          ]
+        },
+        {
+          "evento": "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+          "data": "2026-12-12",
+          "ora": "20:30",
+          "citta": "Cavalese",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 20:30, CAVALESE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691"
+          ]
+        },
+        {
+          "evento": "La Bella Addormentata - Turno R - Teatro Metropolitan",
+          "data": "2026-12-02",
+          "ora": "17:30",
+          "citta": "Catania",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "17:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-02 17:30, CATANIA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907"
+          ]
+        },
+        {
+          "evento": "Lo Schiaccianoci",
+          "data": "2026-12-02",
+          "ora": "19:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "6 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22243548/"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-02/SHV_20261202_1230_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. La Bella Addormentata - Turno R - Teatro Metropolitan · Teatro Metropolitan · mer 2/12 · 17:30\n4. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+      "titolo_slide": "Danza e opera: 74 serate in arrivo",
+      "eventi": [
+        "Nogravity Theatre X Boosta - Avantgarde",
+        "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+        "La Bella Addormentata - Turno R - Teatro Metropolitan",
+        "Lo Schiaccianoci"
+      ],
+      "conteggio": 74,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1230_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261202_1230_VID",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 74 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/",
+          "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691",
+          "https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907",
+          "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22243548/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. La Bella Addormentata - Turno R - Teatro Metropolitan · Teatro Metropolitan · mer 2/12 · 17:30\n4. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1230_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261202_1230_VID",
+      "ora_pubblicazione": "2026-12-02 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1230_VID/video.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261202_1900_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-02T19:00:00+01:00",
+      "tema": "oro",
+      "stato": "PRONTO",
+      "testo_finale": "✨ Filtra per regione e città: vedi cosa c’è in scena dalle tue parti, giorno per giorno.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "titolo_slide": "Filtra per regione e città",
+      "eventi": [],
+      "conteggio": 0,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1900_POST/01_gancio.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261202_1900_POST",
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "contenuto",
+            "esito": "ok",
+            "dettaglio": "testo statico da app_features.json: nessun dato esterno da controllare"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "✨ Filtra per regione e città: vedi cosa c’è in scena dalle tue parti, giorno per giorno.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1900_POST/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "slot": "SHV_20261202_1900_POST",
+      "ora_pubblicazione": "2026-12-02 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1900_POST/01_gancio.jpg"
+      ]
+    }
+  ]
+}
