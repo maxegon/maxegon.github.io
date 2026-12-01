@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T09:50+01:00",
+  "sources_skipped": [],
+  "rimandate": [
+    "W6_MER_2030"
+  ],
+  "items": [
+    {
+      "id": "W6_MER_1830",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "ora": "18:30",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=instagram&utm_medium=social&utm_campaign=pvl_2026w49&utm_content=W6_MER_1830",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Le prime voci della classifica Apple Podcasts Italia nel genere Scienza & Natura, aggiornate al 1 dicembre. In PodcastViewLens le trovi filtrando per genere.\n\nScarica PodcastViewLens gratis: link in bio.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_01.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_02.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_03.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_04.jpg"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "classifica_apple_it",
+            "esito": "ok",
+            "dettaglio": "5 voci dalla classifica Apple Podcasts Italia, la stessa fonte di Cerca/Archivio (podcastApi.js:307); solo nomi"
+          }
+        ],
+        "fonti": [
+          "https://itunes.apple.com/it/rss/toppodcasts/limit=5/genre=1315/json"
+        ]
+      },
+      "anteprima": {
+        "testo": "Le prime voci della classifica Apple Podcasts Italia nel genere Scienza & Natura, aggiornate al 1 dicembre. In PodcastViewLens le trovi filtrando per genere.\n\nScarica PodcastViewLens gratis: link in bio.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+        "immagini": [
+          "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_01.jpg"
+        ]
+      },
+      "pubblica_alle": "2026-12-02T18:30+01:00",
+      "sempreverde": false,
+      "eventi": [
+        "La Zanzara",
+        "Non hanno un amico",
+        "Elisa True Crime",
+        "SEIETRENTA - La rassegna stampa di Chora Media",
+        "SUPERNOVA"
+      ],
+      "titolo_slide": "Classifica Apple Podcasts Italia: Scienza & Natura",
+      "tema": "fascia",
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_01.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_02.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_03.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_04.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_01.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_02.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_03.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_04.jpg"
+        }
+      ],
+      "slot": "W6_MER_1830",
+      "ora_pubblicazione": "2026-12-02 18:30",
+      "testo_finale": "Le prime voci della classifica Apple Podcasts Italia nel genere Scienza & Natura, aggiornate al 1 dicembre. In PodcastViewLens le trovi filtrando per genere.\n\nScarica PodcastViewLens gratis: link in bio.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+      "immagini": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_01.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_02.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_03.jpg",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1830/slide_04.jpg"
+      ]
+    },
+    {
+      "id": "W6_MER_1900",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "ora": "19:00",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=tiktok&utm_medium=social&utm_campaign=pvl_2026w49&utm_content=W6_MER_1900",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Apri l'app e trovi subito i tuoi podcast: nessun account da creare, nessuna pubblicità, nessuno strumento di analisi o tracciamento.\n\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/video.mp4",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_01.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_02.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_03.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_04.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_05.png"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "dati_variabili",
+            "esito": "ok",
+            "dettaglio": "nessun dato variabile: testo sulle funzioni dell'app (app_features.json, guardrails.json)"
+          },
+          {
+            "nome": "funzione_in_app",
+            "esito": "ok",
+            "dettaglio": "«privacy_no_account» verificata il 2026-10-23 su src/data/legalContent.js"
+          }
+        ],
+        "fonti": []
+      },
+      "anteprima": {
+        "testo": "Apri l'app e trovi subito i tuoi podcast: nessun account da creare, nessuna pubblicità, nessuno strumento di analisi o tracciamento.\n\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+        "immagini": [
+          "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_01.png"
+        ]
+      },
+      "pubblica_alle": "2026-12-02T19:00+01:00",
+      "sempreverde": true,
+      "eventi": [],
+      "titolo_slide": "Solo i tuoi podcast",
+      "tema": "corallo",
+      "slot": "W6_MER_1900",
+      "ora_pubblicazione": "2026-12-02 19:00",
+      "testo_finale": "Apri l'app e trovi subito i tuoi podcast: nessun account da creare, nessuna pubblicità, nessuno strumento di analisi o tracciamento.\n\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare",
+      "immagini": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/video.mp4",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_01.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_02.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_03.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_04.png",
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-02/W6_MER_1900/slide_05.png"
+      ]
+    }
+  ]
+}
