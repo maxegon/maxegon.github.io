@@ -1,6 +1,6 @@
 {
   "data": "2026-12-02",
-  "generato_il": "2026-12-01T08:54:36+00:00",
+  "generato_il": "2026-12-01T19:02:48+00:00",
   "piano": "marketing/piano_4_settimane.csv",
   "righe": [
     {
@@ -100,45 +100,6 @@
           ]
         },
         {
-          "evento": "La Bella Addormentata - Turno R - Teatro Metropolitan",
-          "data": "2026-12-02",
-          "ora": "17:30",
-          "citta": "Catania",
-          "fonte": "vivaticket",
-          "esito": "ok",
-          "rinforzato": false,
-          "controlli": [
-            {
-              "nome": "orario",
-              "esito": "ok",
-              "dettaglio": "17:30"
-            },
-            {
-              "nome": "titolo",
-              "esito": "ok",
-              "dettaglio": "nessuna etichetta di abbonamento"
-            },
-            {
-              "nome": "biglietteria",
-              "esito": "ok",
-              "dettaglio": "Vivaticket: replica letta dall API pubblica"
-            },
-            {
-              "nome": "pagina",
-              "esito": "ok",
-              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-02 17:30, CATANIA)"
-            },
-            {
-              "nome": "serie",
-              "esito": "ok",
-              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
-            }
-          ],
-          "fonti": [
-            "https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907"
-          ]
-        },
-        {
           "evento": "Lo Schiaccianoci",
           "data": "2026-12-02",
           "ora": "19:00",
@@ -171,6 +132,79 @@
           "fonti": [
             "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22243548/"
           ]
+        },
+        {
+          "evento": "Caffe' Culturale Contemporaneo: Aida in Dialogo con Forof",
+          "data": "2026-12-02",
+          "ora": "19:00",
+          "citta": "Roma",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-02 19:00, ROMA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/caffe-culturale-contemporaneo-aida-in-dialogo-con-forof/325660"
+          ]
+        },
+        {
+          "evento": "La Bella Addormentata - Turno R - Teatro Metropolitan",
+          "data": "2026-12-02",
+          "ora": "17:30",
+          "citta": "Catania",
+          "fonte": "vivaticket",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "17:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Vivaticket: API non leggibile per https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907"
+          ]
         }
       ],
       "video": {
@@ -186,13 +220,13 @@
         "ok": true
       },
       "stato": "PRONTO",
-      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. La Bella Addormentata - Turno R - Teatro Metropolitan · Teatro Metropolitan · mer 2/12 · 17:30\n4. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n4. Caffe' Culturale Contemporaneo: Aida in Dialogo con Forof · FOROF · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
       "titolo_slide": "Danza e opera: 74 serate in arrivo",
       "eventi": [
         "Nogravity Theatre X Boosta - Avantgarde",
         "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
-        "La Bella Addormentata - Turno R - Teatro Metropolitan",
-        "Lo Schiaccianoci"
+        "Lo Schiaccianoci",
+        "Caffe' Culturale Contemporaneo: Aida in Dialogo con Forof"
       ],
       "conteggio": 74,
       "file": [
@@ -200,23 +234,28 @@
       ],
       "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261202_1230_VID",
       "verifica": {
-        "esito": "ok",
+        "esito": "dubbio",
         "controlli": [
           {
             "nome": "eventi nel post",
             "esito": "ok",
-            "dettaglio": "4 eventi verificati ok, 0 tolti, su 74 candidati"
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 75 candidati"
+          },
+          {
+            "nome": "tolto «La Bella Addormentata - Turno R …» mer 2/12",
+            "esito": "dubbio",
+            "dettaglio": "Vivaticket: API non leggibile per https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907"
           }
         ],
         "fonti": [
           "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/",
           "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691",
-          "https://www.vivaticket.com/it/ticket/la-bella-addormentata-turno-r-teatro-metropolitan/325907",
-          "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22243548/"
+          "https://www.ticketone.it/event/lo-schiaccianoci-teatro-dellopera-di-roma-teatro-nazionale-22243548/",
+          "https://www.vivaticket.com/it/ticket/caffe-culturale-contemporaneo-aida-in-dialogo-con-forof/325660"
         ]
       },
       "anteprima": {
-        "testo": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. La Bella Addormentata - Turno R - Teatro Metropolitan · Teatro Metropolitan · mer 2/12 · 17:30\n4. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+        "testo": "🩰 Danza e opera in arrivo in Italia: 74 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Lo Schiaccianoci · Teatro Nazionale · mer 2/12 · 19:00\n4. Caffe' Culturale Contemporaneo: Aida in Dialogo con Forof · FOROF · mer 2/12 · 19:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
         "immagini": [
           "https://maxegon.github.io/showviewlens/social/2026-12-02/SHV_20261202_1230_VID/cover.jpg"
         ]
