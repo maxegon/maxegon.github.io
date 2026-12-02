@@ -1,0 +1,341 @@
+{
+  "data": "2026-12-03",
+  "generato_il": "2026-12-02T15:32:03+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261203_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "concerti",
+      "pubblica_alle": "2026-12-03T18:00:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "Rocco Cannizzaro — Stagione Concertistica 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "883 Tribute",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Mammoth",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Soweto Gospel Choir – Joy",
+          "senza biglietteria online"
+        ],
+        [
+          "Lost in Kyiv",
+          "luogo mancante"
+        ],
+        [
+          "Antologia",
+          "luogo mancante"
+        ],
+        [
+          "Cripple Bastards",
+          "luogo mancante"
+        ],
+        [
+          "DJ Gruff Live Damage Inc",
+          "luogo mancante"
+        ],
+        [
+          "Lamante",
+          "luogo mancante"
+        ],
+        [
+          "C'era una Volta...Disney il Concerto",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Le Schiene di Schiele",
+          "luogo mancante"
+        ],
+        [
+          "Vicenza Suona Walt Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Nanowar of Steel + Induction",
+          "luogo mancante"
+        ],
+        [
+          "La Concertante – Mozart 270, Riccardo Zamuner e Anna Serova",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Accendiamo la Speranza 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Gospel Night – Jason & Monique Nicholson-Porter e Simply Singers Choir",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Flor Bobadilla e Nacho Amil in Concerto",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Locura De Guitarras",
+          "senza biglietteria online"
+        ],
+        [
+          "Flaco G",
+          "luogo mancante"
+        ],
+        [
+          "Udine Suona Walt Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Funky Night with Neja",
+          "luogo mancante"
+        ],
+        [
+          "Quando il Cinema Canta",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Tim Burton – Intimate Music Experience",
+          "senza biglietteria online"
+        ],
+        [
+          "Torino Danza D'Autunno - International Dance Competition",
+          "luogo mancante"
+        ],
+        [
+          "Candlenight | Nicole Brancale",
+          "luogo mancante"
+        ],
+        [
+          "Nanowar of Steel + Induction",
+          "luogo mancante"
+        ],
+        [
+          "Il Giardino dei Semplici in Concerto",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 59,
+      "verifica_eventi": [
+        {
+          "evento": "Soffi Leggendari",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Trani",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-04 20:30, TRANI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/soffi-leggendari/325708"
+          ]
+        },
+        {
+          "evento": "Zero Assoluto",
+          "data": "2026-12-04",
+          "ora": "21:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/zero-assoluto-palazzo-dello-sport-19920576/"
+          ]
+        },
+        {
+          "evento": "Gigi D'Alessio",
+          "data": "2026-12-04",
+          "ora": "21:00",
+          "citta": "Ala",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/gigi-dalessio-palasport-2026-palacalafiore-21437370/"
+          ]
+        },
+        {
+          "evento": "Cesare Cremonini",
+          "data": "2026-12-04",
+          "ora": "21:00",
+          "citta": "Casalecchio Di Reno",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "4 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/cesare-cremonini-amatour-unipol-arena-22098786/"
+          ]
+        },
+        {
+          "evento": "K Pop Dream - Missione Natale",
+          "data": "2026-12-05",
+          "ora": "18:00",
+          "citta": "Agrigento",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/k-pop-dream-missione-natale-palacongressi-21885901/"
+          ]
+        },
+        {
+          "evento": "Live Lounge | Sotto le Grandi Volte",
+          "data": "2026-12-04",
+          "ora": "19:00",
+          "citta": "Torino",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/live-lounge-sotto-le-grandi-volte-torino-04-12-2026/event/ivjjpm9irknz"
+          ]
+        }
+      ],
+      "stato": "DA_RIVEDERE",
+      "motivo": "validatore: riga 2 | Testo_Post_Completo | sport: e SportViewLens, non questa app: \"sport\" |  | KO: 1 violazioni su 1 righe.",
+      "slot": "SHV_20261203_1800_CAR",
+      "ora_pubblicazione": "2026-12-03 18:00"
+    }
+  ]
+}
