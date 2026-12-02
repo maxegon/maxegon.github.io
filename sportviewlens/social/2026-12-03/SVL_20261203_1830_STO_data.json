@@ -1,0 +1,82 @@
+{
+ "data_evento": "2026-12-03",
+ "data_lunga": "Giovedì 3 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-03",
+   "ora": "18:45",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Beaver Creek, Uomini: Discesa libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "19:45",
+   "titolo": "Hapoel Tel Aviv – Olimpia Milano",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "20:30",
+   "titolo": "Sci Alpino. Coppa del Mondo Beaver Creek: Discesa maschile (gara 1)",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "20:45",
+   "titolo": "Piacenza – Monza",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "21:00",
+   "titolo": "Virtus Bologna – Partizan Mozzart Bet",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "21:00",
+   "titolo": "Tottenham – Fulham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "21:00",
+   "titolo": "Juventus – Sassuolo",
+   "competizione": "Coppa Italia",
+   "sport": "soccer",
+   "canali": [
+    "Italia 1"
+   ]
+  }
+ ]
+}
