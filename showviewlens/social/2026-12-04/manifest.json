@@ -1,0 +1,729 @@
+{
+  "data": "2026-12-04",
+  "generato_il": "2026-12-03T19:02:06+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261204_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "concerti+teatro",
+      "pubblica_alle": "2026-12-04T12:30:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "Mammoth",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Thriller Experience",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Rocco Cannizzaro — Stagione Concertistica 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "883 Tribute",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Ai Will Shakespeare",
+          "ora 10:00 prima di 11:00"
+        ],
+        [
+          "Nuovo Cinema Paradiso",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Soweto Gospel Choir – Joy",
+          "senza biglietteria online"
+        ],
+        [
+          "Ana Vidović – Guitar Solo Recital",
+          "senza biglietteria online"
+        ],
+        [
+          "Pota Boyz - Comedy Show",
+          "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
+        ],
+        [
+          "Lost in Kyiv",
+          "luogo mancante"
+        ],
+        [
+          "Compagnia Libero Teatro – la Palla al Piede",
+          "senza biglietteria online"
+        ],
+        [
+          "Pilato",
+          "senza biglietteria online"
+        ],
+        [
+          "Le Schiene di Schiele",
+          "luogo mancante"
+        ],
+        [
+          "Vicenza Suona Walt Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Simonetta Musitano - Cerco Solo Divertimento",
+          "luogo mancante"
+        ],
+        [
+          "Antologia",
+          "luogo mancante"
+        ],
+        [
+          "Cripple Bastards",
+          "luogo mancante"
+        ],
+        [
+          "Lamante",
+          "luogo mancante"
+        ],
+        [
+          "C'era una Volta...Disney il Concerto",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Nanowar of Steel + Induction",
+          "luogo mancante"
+        ],
+        [
+          "DJ Gruff Live Damage Inc",
+          "luogo mancante"
+        ],
+        [
+          "La Maglia Nera - Matteo Caccia - Laboratorio Puccini",
+          "blocklist titolo: non spettacolo"
+        ]
+      ],
+      "doppioni_rimossi": 11,
+      "verifica_eventi": [
+        {
+          "evento": "Il Giorno in Cui Mio Padre Mi Ha Insegnato ad Andare in Bicicletta",
+          "data": "2026-12-04",
+          "ora": "19:00",
+          "citta": "Bologna",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-04 19:00, BOLOGNA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "4 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/il-giorno-in-cui-mio-padre-mi-ha-insegnato-ad-andare-in-bicicletta/306681"
+          ]
+        },
+        {
+          "evento": "Soffi Leggendari",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Trani",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-04 20:30, TRANI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/soffi-leggendari/325708"
+          ]
+        },
+        {
+          "evento": "Fratello Sole, Sorella Luna",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "3 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/fratello-sole-sorella-luna-regia-di-piero-maccarinelli-teatro-olimpico-21617479/"
+          ]
+        },
+        {
+          "evento": "Zero Assoluto",
+          "data": "2026-12-04",
+          "ora": "21:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/zero-assoluto-palazzo-dello-sport-19920576/"
+          ]
+        },
+        {
+          "evento": "Live Lounge | Sotto le Grandi Volte",
+          "data": "2026-12-04",
+          "ora": "19:00",
+          "citta": "Torino",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/live-lounge-sotto-le-grandi-volte-torino-04-12-2026/event/ivjjpm9irknz"
+          ]
+        }
+      ],
+      "stato": "DA_RIVEDERE",
+      "motivo": "validatore: riga 2 | Testo_Post_Completo | sport: e SportViewLens, non questa app: \"sport\" |  | KO: 1 violazioni su 1 righe.",
+      "slot": "SHV_20261204_1230_VID",
+      "ora_pubblicazione": "2026-12-04 12:30"
+    },
+    {
+      "id": "SHV_20261204_1300_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "teatro+danza+opera",
+      "pubblica_alle": "2026-12-04T13:00:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "The Castle of Prince Bluebeard – Netrebko / Nánási",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Il Circo delle Pulci del Prof. Bustric",
+          "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
+        ]
+      ],
+      "doppioni_rimossi": 44,
+      "verifica_eventi": [
+        {
+          "evento": "Fratello Sole, Sorella Luna",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "3 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/fratello-sole-sorella-luna-regia-di-piero-maccarinelli-teatro-olimpico-21617479/"
+          ]
+        },
+        {
+          "evento": "Philippe Manoury",
+          "data": "2026-12-05",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/nuova-consonanza-2026-auditorium-parco-della-musica-ennio-morricone-22118745/"
+          ]
+        },
+        {
+          "evento": "Ema Stokholma e Gino Castaldo in '80 Contro '90",
+          "data": "2026-12-05",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/ema-stokholma-e-gino-castaldo-in-80-contro-90-auditorium-parco-della-musica-ennio-morricone-22230934/"
+          ]
+        },
+        {
+          "evento": "Raul Cremona - a Carte Scoperte",
+          "data": "2026-12-06",
+          "ora": "11:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "11:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/magica-rassegna-di-spettacoli-prodigiosi-auditorium-parco-della-musica-ennio-morricone-22132952/"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "📍 Weekend a Roma: 37 spettacoli tra teatro, danza e opera.\n\n1. Fratello Sole, Sorella Luna · Teatro Olimpico · ven 4/12 · 20:30\n2. Philippe Manoury · Auditorium Parco della Musica Ennio Morricone · sab 5/12 · 20:00\n3. Ema Stokholma e Gino Castaldo in '80 Contro '90 · Auditorium Parco della Musica Ennio Morricone · sab 5/12 · 20:00\n4. Raul Cremona - a Carte Scoperte · Auditorium Parco della Musica Ennio Morricone · dom 6/12 · 11:00\n\nSu ShowViewLens trovi orari e link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #Roma #TeatroItalia #SpettacoliDalVivo",
+      "titolo_slide": "Weekend a Roma: 37 spettacoli",
+      "eventi": [
+        "Fratello Sole, Sorella Luna",
+        "Philippe Manoury",
+        "Ema Stokholma e Gino Castaldo in '80 Contro '90",
+        "Raul Cremona - a Carte Scoperte"
+      ],
+      "conteggio": 37,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261204_1300_CAR",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 37 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/fratello-sole-sorella-luna-regia-di-piero-maccarinelli-teatro-olimpico-21617479/",
+          "https://www.ticketone.it/event/nuova-consonanza-2026-auditorium-parco-della-musica-ennio-morricone-22118745/",
+          "https://www.ticketone.it/event/ema-stokholma-e-gino-castaldo-in-80-contro-90-auditorium-parco-della-musica-ennio-morricone-22230934/",
+          "https://www.ticketone.it/event/magica-rassegna-di-spettacoli-prodigiosi-auditorium-parco-della-musica-ennio-morricone-22132952/"
+        ]
+      },
+      "anteprima": {
+        "testo": "📍 Weekend a Roma: 37 spettacoli tra teatro, danza e opera.\n\n1. Fratello Sole, Sorella Luna · Teatro Olimpico · ven 4/12 · 20:30\n2. Philippe Manoury · Auditorium Parco della Musica Ennio Morricone · sab 5/12 · 20:00\n3. Ema Stokholma e Gino Castaldo in '80 Contro '90 · Auditorium Parco della Musica Ennio Morricone · sab 5/12 · 20:00\n4. Raul Cremona - a Carte Scoperte · Auditorium Parco della Musica Ennio Morricone · dom 6/12 · 11:00\n\nSu ShowViewLens trovi orari e link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #Roma #TeatroItalia #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261204_1300_CAR",
+      "ora_pubblicazione": "2026-12-04 13:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1300_CAR/05_cta.jpg"
+      ]
+    },
+    {
+      "id": "SHV_20261204_1830_STORY",
+      "piattaforma": "Instagram / FB Stories",
+      "formato": "Storia",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-04T18:30:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "883 Tribute",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "La Maglia Nera - Matteo Caccia - Laboratorio Puccini",
+          "blocklist titolo: non spettacolo"
+        ],
+        [
+          "Favola Musicale di un Super Eroe - Duccio - Laboratorio Puccini",
+          "blocklist titolo: non spettacolo"
+        ],
+        [
+          "Fiabe a Colazione",
+          "ora 10:00 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 10,
+      "verifica_eventi": [
+        {
+          "evento": "Hopeful Christmas 2026 - il Natale Che Non Ti Aspetti",
+          "data": "2026-12-04",
+          "ora": "20:00",
+          "citta": "Firenze",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/hopeful-christmas-2026-il-natale-che-non-ti-aspetti-teatro-cartiere-carrara-extuscanyhall-22349373/"
+          ]
+        },
+        {
+          "evento": "L'unica Arte È un Pugno",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Firenze",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/lunica-arte-e-un-pugno-teatro-goldoni-22011965/"
+          ]
+        },
+        {
+          "evento": "Stefano Massini - lo Zar",
+          "data": "2026-12-04",
+          "ora": "20:30",
+          "citta": "Firenze",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-04 20:30, FIRENZE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "3 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14276555&tcode=vt0010630"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🗓️ Questo weekend a Firenze: 16 spettacoli dal vivo.\n\n1. Hopeful Christmas 2026 - il Natale Che Non Ti Aspetti · Teatro Cartiere Carrara · ven 4/12 · 20:00\n2. L'unica Arte È un Pugno · Teatro Goldoni · ven 4/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+      "titolo_slide": "Questo weekend a Firenze: 16 spettacoli",
+      "eventi": [
+        "Hopeful Christmas 2026 - il Natale Che Non Ti Aspetti",
+        "L'unica Arte È un Pugno",
+        "Stefano Massini - lo Zar"
+      ],
+      "conteggio": 16,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1830_STORY/01_storia.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=story&utm_campaign=piano_2026_12&utm_content=SHV_20261204_1830_STORY",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "3 eventi verificati ok, 0 tolti, su 16 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/hopeful-christmas-2026-il-natale-che-non-ti-aspetti-teatro-cartiere-carrara-extuscanyhall-22349373/",
+          "https://www.ticketone.it/event/lunica-arte-e-un-pugno-teatro-goldoni-22011965/",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14276555&tcode=vt0010630"
+        ]
+      },
+      "anteprima": {
+        "testo": "🗓️ Questo weekend a Firenze: 16 spettacoli dal vivo.\n\n1. Hopeful Christmas 2026 - il Natale Che Non Ti Aspetti · Teatro Cartiere Carrara · ven 4/12 · 20:00\n2. L'unica Arte È un Pugno · Teatro Goldoni · ven 4/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1830_STORY/01_storia.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1830_STORY/01_storia.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1830_STORY/01_storia.jpg"
+        }
+      ],
+      "slot": "SHV_20261204_1830_STORY",
+      "ora_pubblicazione": "2026-12-04 18:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-04/SHV_20261204_1830_STORY/01_storia.jpg"
+      ]
+    }
+  ]
+}
