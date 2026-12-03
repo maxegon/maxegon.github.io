@@ -1,0 +1,61 @@
+{
+ "data_evento": "2026-12-04",
+ "data_lunga": "Venerdì 4 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-12-04",
+   "ora": "19:00",
+   "titolo": "Zalgiris Kaunas – Dubai",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-04",
+   "ora": "19:00",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Beaver Creek, Uomini: Discesa libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-04",
+   "ora": "20:30",
+   "titolo": "Bayern München – SC Paderborn 07",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-04",
+   "ora": "20:30",
+   "titolo": "Sci Alpino. Coppa del Mondo Beaver Creek: Discesa maschile (gara 2)",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-04",
+   "ora": "20:50",
+   "titolo": "Cuneo W – Brescia W",
+   "competizione": "Superlega Volley Femminile",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  }
+ ]
+}
