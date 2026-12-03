@@ -15,8 +15,8 @@
       "ora_pubblicazione": "2026-12-03 18:00",
       "data_evento": "2026-12-05",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w49&utm_content=S1M_20261203_1800_VIDEO",
-      "generato_il": "2026-12-02T20:02:24+01:00",
-      "provvisorio": true,
+      "generato_il": "2026-12-03T06:32:20+01:00",
+      "provvisorio": false,
       "stato": "SALTATO_VERIFICA",
       "motivo": "verifica dei dati non superata: fonti_pioggia: 2 fonti con il dato di pioggia (minimo 3)",
       "verifica": {
@@ -55,7 +55,7 @@
           {
             "nome": "scarto",
             "esito": "ok",
-            "dettaglio": "massime 12-14° (scarto 2°), pioggia 0-0% (scarto 0)"
+            "dettaglio": "massime 12-14° (scarto 2°), pioggia 0-15% (scarto 15)"
           },
           {
             "nome": "giorno",
@@ -77,9 +77,9 @@
           "https://backend-eta-seven-21.vercel.app/weather?lat=40.85&lon=14.27",
           "https://open-meteo.com",
           "https://openweathermap.org",
+          "https://www.weatherapi.com",
           "https://api.met.no",
           "https://brightsky.dev",
-          "https://www.visualcrossing.com",
           "http://www.7timer.info",
           "https://www.tomorrow.io"
         ]
@@ -116,20 +116,24 @@
         "tmax_min": 12,
         "tmax_max": 14,
         "tmin_media": 3,
-        "pioggia_media": 0,
+        "pioggia_media": 6,
         "pioggia_min": 0,
-        "pioggia_max": 0,
+        "pioggia_max": 15,
         "fonti_pioggia": 2,
         "condizione": "sereno",
-        "fonti_condizione": 5,
+        "fonti_condizione": 7,
         "giorno_piu_incerto": "martedì",
-        "scarto_tmax": 3,
-        "tmax_scarto_fonti": 2.2,
+        "scarto_tmax": 10,
+        "tmax_scarto_fonti": 2.5,
         "tmax_disaccordo": false,
         "pioggia_disaccordo": false,
-        "gancio_pioggia": "pioggia 0%"
+        "gancio_pioggia": "pioggia 6%"
       },
-      "giorno": "2026-12-03"
+      "giorno": "2026-12-03",
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
+      }
     }
   ]
 }
