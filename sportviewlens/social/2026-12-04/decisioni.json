@@ -1,0 +1,47 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-04",
+ "righe": {
+  "SVL_20261204_1300_CAR": {
+   "pubblica_alle": "2026-12-04T13:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261204_1300_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 669
+  },
+  "SVL_20261204_1830_STO": {
+   "pubblica_alle": "2026-12-04T18:30:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SVL_20261204_1830_STO",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 671
+  }
+ },
+ "messaggi": {
+  "669": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261204_1300_CAR"
+   ],
+   "base": "<b>13:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261204_1300_CAR</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «Snowboard: Coppa del Mondo - Pechino: » 10:10: nessun canale con due fonti: RaiPlay Sport 2 (nessuna fonte); Eurosport (solo tv_rights); DAZN (solo tv_rights); orario 10:10 non confrontab\n  • tolto «Mondiali Nuoto 25m — Beijing (Giorno 5» 12:00: nessuna riga di tv_rights per swimming / «Mondiali Nuoto»; nessun canale con due fonti: Rai Sport (solo palinsesto); RaiPlay (nessuna fonte)\n  • tolto «Snowboard: Coppa del Mondo - Pechino: » 12:45: nessun canale con due fonti: Eurosport 5 (solo tv_rights); Eurosport (solo tv_rights); RaiPlay Sport 1 (nessuna fonte); Eurosport 2 (solo tv\n  • tolto «Racing Santander – Deportivo La Coruna» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • tolto «Monza – Como» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto\n  • tolto «Cesena – Carrarese» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>📅 Cosa vedere in TV nel weekend\n\nSabato 5 dicembre:\n• 13:30 Chelsea – Liverpool · Sky Sport Uno, Sky Sport 4K\n• 15:00 Abu Dhabi Grand Prix — Qualifiche · Sky Sport F1\n• 15:30 Bayer Leverkusen – Borussia Mönchengladbach · Sky Sport Arena, Sky Sport\nDomenica 6 dicembre:\n• 12:30 Genoa – Torino · DAZN\n• 14:00 Abu Dhabi Grand Prix — Gran Premio · Sky Sport F1\n• 15:00 Everton – Fulham · Sky Sport 257, Sky Sport\n\nSalva il post e attiva le notifiche: SportViewLens ti avvisa 30 minuti prima degli eventi che segui.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #WeekendSportivo</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "671": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261204_1830_STO"
+   ],
+   "base": "<b>18:30 · Storia · Instagram / FB Stories</b>\nID <code>SVL_20261204_1830_STO</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «Snowboard: Coppa del Mondo - Pechino: » 10:10: nessun canale con due fonti: RaiPlay Sport 2 (nessuna fonte); Eurosport (solo tv_rights); DAZN (solo tv_rights); orario 10:10 non confrontab\n  • tolto «Mondiali Nuoto 25m — Beijing (Giorno 5» 12:00: nessuna riga di tv_rights per swimming / «Mondiali Nuoto»; nessun canale con due fonti: Rai Sport (solo palinsesto); RaiPlay (nessuna fonte)\n  • tolto «Snowboard: Coppa del Mondo - Pechino: » 12:45: nessun canale con due fonti: Eurosport 5 (solo tv_rights); Eurosport (solo tv_rights); RaiPlay Sport 1 (nessuna fonte); Eurosport 2 (solo tv\n  • tolto «Racing Santander – Deportivo La Coruna» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • tolto «Monza – Como» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto\n  • tolto «Cesena – Carrarese» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>Cosa vedere nel weekend: 26 dirette scelte. • 13:30 Chelsea – Liverpool · Sky Sport Uno, Sky Sport 4K\n• 15:00 Abu Dhabi Grand Prix — Qualifiche · Sky Sport F1\n• 15:30 Bayer Leverkusen – Borussia Mönchengladbach · Sky Sport Arena, Sky Sport\n• 12:30 Genoa – Torino · DAZN\n• 14:00 Abu Dhabi Grand Prix — Gran Premio · Sky Sport F1\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-03T20:06:48+01:00",
+ "provvisorio": false
+}
