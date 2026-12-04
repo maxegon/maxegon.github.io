@@ -1,0 +1,226 @@
+{
+ "data_evento": "2026-12-05",
+ "data_lunga": "Sabato 5 dicembre",
+ "categoria": "oggi_in_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-05",
+   "ora": "13:10",
+   "titolo": "Isola di Yas: Sprint Race",
+   "competizione": "Formula 1",
+   "sport": "f1",
+   "canali": [
+    "Sky Sport F1"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "13:30",
+   "titolo": "Chelsea – Liverpool",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "14:35",
+   "titolo": "Sci di Fondo Coppa del Mondo Trondheim: Sprint - t. libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 5",
+    "Eurosport 2",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "15:00",
+   "titolo": "Abu Dhabi Grand Prix — Qualifiche",
+   "competizione": "Formula 1",
+   "sport": "f1",
+   "canali": [
+    "Sky Sport F1"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "15:00",
+   "titolo": "Monza – Como",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "15:30",
+   "titolo": "Bayer Leverkusen – Borussia Mönchengladbach",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "16:00",
+   "titolo": "Aston Villa – Crystal Palace",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "16:00",
+   "titolo": "Bournemouth – Hull City",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "16:00",
+   "titolo": "Leeds – Ipswich",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "16:00",
+   "titolo": "Manchester United – Coventry",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "16:05",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Wisla: HS134 uomini",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "18:15",
+   "titolo": "Sci Alpino. Coppa del Mondo Beaver Creek: Super G maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "18:30",
+   "titolo": "Nottingham Forest – Brighton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "18:30",
+   "titolo": "Eintracht Frankfurt – Werder Bremen",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "19:30",
+   "titolo": "Venezia – Tortona",
+   "competizione": "Serie A Basket",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "20:45",
+   "titolo": "Napoli – Lecce",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 251",
+    "Sky Sport 4K"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "21:00",
+   "titolo": "Consolini W – Talmassons W",
+   "competizione": "Superlega Volley Femminile",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "21:00",
+   "titolo": "Brentford – Manchester City",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "20:45",
+   "titolo": "Glasgow Warriors – Benetton",
+   "competizione": "United Rugby Championship",
+   "sport": "rugby",
+   "canali": [
+    "Sky Sport Arena"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "20:45",
+   "titolo": "Zebre – Munster",
+   "competizione": "United Rugby Championship",
+   "sport": "rugby",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport Max"
+   ]
+  }
+ ]
+}
