@@ -1,0 +1,47 @@
+{
+ "app": "Solo1Meteo",
+ "data": "2026-12-05",
+ "righe": {
+  "S1M_20261205_0830_STORY": {
+   "pubblica_alle": "2026-12-05T08:30:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "S1M_20261205_0830_STORY",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 946
+  },
+  "S1M_20261205_1900_FEED": {
+   "pubblica_alle": "2026-12-05T19:00:00+01:00",
+   "formato": "Post Singolo",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "S1M_20261205_1900_FEED",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 948
+  }
+ },
+ "messaggi": {
+  "946": {
+   "chat_id": "1614787945",
+   "righe": [
+    "S1M_20261205_0830_STORY"
+   ],
+   "base": "<b>08:30 · Storia · Instagram / FB</b>\nID <code>S1M_20261205_0830_STORY</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post\n<pre>Come funziona Solo1Meteo: 8 fonti meteo, una media sola, con il numero di fonti sempre in vista. Cerca Solo1Meteo su App Store e Google Play.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "948": {
+   "chat_id": "1614787945",
+   "righe": [
+    "S1M_20261205_1900_FEED"
+   ],
+   "base": "<b>19:00 · Post Singolo · Instagram / FB</b>\nID <code>S1M_20261205_1900_FEED</code>\n✅ Verifica ok · 9 fonti\n<pre>Stasera esci? In Solo1Meteo le ore mostrano la media di più servizi, con il numero di fonti accanto. Oggi a Cagliari: nuvoloso per 4 fonti su 8. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-04T20:03:14+01:00",
+ "provvisorio": true
+}
