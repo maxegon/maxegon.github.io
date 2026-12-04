@@ -1,0 +1,122 @@
+{
+  "slot": "S1M_20261205_0830_STORY",
+  "piattaforma": "Instagram / FB",
+  "formato": "Storia",
+  "ora_pubblicazione": "2026-12-05 08:30",
+  "data_evento": "2026-12-05",
+  "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w49&utm_content=S1M_20261205_0830_STORY",
+  "generato_il": "2026-12-04T20:02:28+01:00",
+  "provvisorio": true,
+  "giorno": "2026-12-05",
+  "stato": "MEDIA_PRONTA",
+  "motivo": null,
+  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post",
+  "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+      {
+        "nome": "backend",
+        "esito": "ok",
+        "dettaglio": "/health = healthy"
+      },
+      {
+        "nome": "fonti",
+        "esito": "ok",
+        "dettaglio": "8 fonti su 8 per 2026-12-05 (minimo 6)"
+      },
+      {
+        "nome": "freschezza",
+        "esito": "ok",
+        "dettaglio": "dato scaricato 0 minuti prima del rendering (massimo 3 ore, cache backend 10 minuti)"
+      },
+      {
+        "nome": "calcolo_app",
+        "esito": "ok",
+        "dettaglio": "copia del calcolo dell'app sha f8de55e39310 (submodule assente in CI) | codice dell'app (buildAggregateDays)"
+      },
+      {
+        "nome": "numeri_testo",
+        "esito": "ok",
+        "dettaglio": "tutti i numeri con ° o % sono quelli calcolati come nell'app"
+      },
+      {
+        "nome": "scarto",
+        "esito": "ok",
+        "dettaglio": "massime 7-10° (scarto 3°), pioggia 0-10% (scarto 10)"
+      },
+      {
+        "nome": "giorno",
+        "esito": "ok",
+        "dettaglio": "giorno citato = sabato 2026-12-05"
+      },
+      {
+        "nome": "allerte",
+        "esito": "dubbio",
+        "dettaglio": "allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+      },
+      {
+        "nome": "posizione",
+        "esito": "ok",
+        "dettaglio": "Bologna: citta fissa del piano, nessuna posizione dell'utente"
+      }
+    ],
+    "fonti": [
+      "https://backend-eta-seven-21.vercel.app/weather?lat=44.49&lon=11.34",
+      "https://open-meteo.com",
+      "https://openweathermap.org",
+      "https://www.weatherapi.com",
+      "https://api.met.no",
+      "https://brightsky.dev",
+      "https://www.visualcrossing.com",
+      "http://www.7timer.info",
+      "https://www.tomorrow.io"
+    ]
+  },
+  "tentativi": [
+    {
+      "citta": "Bologna",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Roma",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Milano",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Napoli",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    }
+  ],
+  "testo_finale": "Come funziona Solo1Meteo: 8 fonti meteo, una media sola, con il numero di fonti sempre in vista. Cerca Solo1Meteo su App Store e Google Play.",
+  "concept_finale": "storia di riserva (allerta meteo)",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2026-12-05/S1M_20261205_0830_STORY/storia_riserva.jpg"
+  ],
+  "video_url": null,
+  "riserva": true,
+  "ig_media": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-05/S1M_20261205_0830_STORY/storia_riserva.jpg"
+    }
+  ],
+  "fb_photos": [
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-05/S1M_20261205_0830_STORY/storia_riserva.jpg"
+    }
+  ],
+  "anteprima": {
+    "testo": "Come funziona Solo1Meteo: 8 fonti meteo, una media sola, con il numero di fonti sempre in vista. Cerca Solo1Meteo su App Store e Google Play.",
+    "immagini": [
+      "https://maxegon.github.io/solo1meteo/social/2026-12-05/S1M_20261205_0830_STORY/storia_riserva.jpg"
+    ]
+  }
+}
