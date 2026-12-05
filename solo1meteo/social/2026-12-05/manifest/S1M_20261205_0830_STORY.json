@@ -5,8 +5,8 @@
   "ora_pubblicazione": "2026-12-05 08:30",
   "data_evento": "2026-12-05",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w49&utm_content=S1M_20261205_0830_STORY",
-  "generato_il": "2026-12-04T20:02:28+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-05T06:32:03+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-05",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
@@ -42,7 +42,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 7-10° (scarto 3°), pioggia 0-10% (scarto 10)"
+        "dettaglio": "massime 7-9° (scarto 2°), pioggia 0-10% (scarto 10)"
       },
       {
         "nome": "giorno",
@@ -118,5 +118,9 @@
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-05/S1M_20261205_0830_STORY/storia_riserva.jpg"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
