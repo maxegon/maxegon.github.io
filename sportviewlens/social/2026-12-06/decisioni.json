@@ -1,0 +1,47 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-06",
+ "righe": {
+  "SVL_20261206_1000_CAR": {
+   "pubblica_alle": "2026-12-06T10:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261206_1000_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 695
+  },
+  "SVL_20261206_1100_STO": {
+   "pubblica_alle": "2026-12-06T11:00:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SVL_20261206_1100_STO",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 697
+  }
+ },
+ "messaggi": {
+  "695": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261206_1000_CAR"
+   ],
+   "base": "<b>10:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261206_1000_CAR</code>\n⚠️ Verifica ok · 8 fonti, tolti perché incerti:\n  • tolto «Mondiali Nuoto 25m — Beijing (Finale)» 11:00: nessuna riga di tv_rights per swimming / «Mondiali Nuoto»; nessun canale con due fonti: Rai Sport (solo palinsesto); RaiPlay (nessuna fonte)\n  • tolto «Heerenveen – Cambuur» 12:15: nessun canale con due fonti: Eurosport 3 (nessuna fonte); DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Genoa – Torino» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Osasuna – Elche» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • tolto «Ajax – Utrecht» 14:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:30 non confrontabile col palinsesto\n  • tolto «GO Ahead Eagles – Twente» 14:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:30 non confrontabile col palinsesto\n  • … altri 6\n<pre>📺 Il palinsesto sportivo di oggi: 18 dirette\n\n• 10:30 Sci di Fondo: Coppa del Mondo - Trondheim: 10+10 km Skiathlon maschile · Eurosport, Rai Sport\n• 14:00 Abu Dhabi Grand Prix — Gran Premio · Sky Sport F1\n• 15:00 Lube Civitanova – Trentino · Rai 2\n• 15:00 Lazio – Atalanta · DAZN\n• 15:00 Everton – Fulham · Sky Sport 257, Sky Sport\n\nCerca la tua squadra e scegli le tue piattaforme in SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #OggiInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "697": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261206_1100_STO"
+   ],
+   "base": "<b>11:00 · Storia · Instagram / FB Stories</b>\nID <code>SVL_20261206_1100_STO</code>\n⚠️ Verifica ok · 8 fonti, tolti perché incerti:\n  • tolto «Mondiali Nuoto 25m — Beijing (Finale)» 11:00: nessuna riga di tv_rights per swimming / «Mondiali Nuoto»; nessun canale con due fonti: Rai Sport (solo palinsesto); RaiPlay (nessuna fonte)\n  • tolto «Heerenveen – Cambuur» 12:15: nessun canale con due fonti: Eurosport 3 (nessuna fonte); DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Genoa – Torino» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Osasuna – Elche» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • tolto «Ajax – Utrecht» 14:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:30 non confrontabile col palinsesto\n  • tolto «GO Ahead Eagles – Twente» 14:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:30 non confrontabile col palinsesto\n  • … altri 6\n<pre>Sport in TV oggi: 18 dirette. • 10:30 Sci di Fondo: Coppa del Mondo - Trondheim: 10+10 km Skiathlon maschile · Eurosport, Rai Sport\n• 14:00 Abu Dhabi Grand Prix — Gran Premio · Sky Sport F1\n• 15:00 Lube Civitanova – Trentino · Rai 2\n• 15:00 Lazio – Atalanta · DAZN\n• 15:00 Everton – Fulham · Sky Sport 257, Sky Sport\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-05T20:02:39+01:00",
+ "provvisorio": false
+}
