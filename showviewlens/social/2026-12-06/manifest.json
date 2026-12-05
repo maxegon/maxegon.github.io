@@ -1,0 +1,279 @@
+{
+  "data": "2026-12-06",
+  "generato_il": "2026-12-05T19:01:52+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261206_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "opera+danza",
+      "pubblica_alle": "2026-12-06T18:00:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "Voce Come Partitura del Gesto. Gesto Come Partitura della Voce – Virgilio Sieni",
+          "senza biglietteria online"
+        ],
+        [
+          "Otello",
+          "senza biglietteria online"
+        ],
+        [
+          "Voce Come Partitura del Gesto. Gesto Come Partitura della Voce – Virgilio Sieni",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "*nabucco* — Stagione Lirica",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "La Magia della Danza Prova Generale",
+          "ora 10:00 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 73,
+      "verifica_eventi": [
+        {
+          "evento": "Nogravity Theatre X Boosta - Avantgarde",
+          "data": "2026-12-09",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "5 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/"
+          ]
+        },
+        {
+          "evento": "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+          "data": "2026-12-12",
+          "ora": "20:30",
+          "citta": "Cavalese",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 20:30, CAVALESE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691"
+          ]
+        },
+        {
+          "evento": "Volterra Danza Competition",
+          "data": "2026-12-07",
+          "ora": "15:00",
+          "citta": "Volterra",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "15:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-07 15:00, VOLTERRA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/volterra-danza-competition/327184"
+          ]
+        },
+        {
+          "evento": "Lo Schiaccianoci",
+          "data": "2026-12-07",
+          "ora": "17:00",
+          "citta": "Catania",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "17:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/lo-schiaccianoci-compagnia-almatanz-teatro-ambasciatori-21602444/"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎼 La prossima settimana tra opera e balletto: 59 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Volterra Danza Competition · Teatro Persio Flacco · lun 7/12 · 15:00\n4. Lo Schiaccianoci · Teatro Ambasciatori · lun 7/12 · 17:00\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+      "titolo_slide": "Opera e balletto: 59 serate la prossima settimana",
+      "eventi": [
+        "Nogravity Theatre X Boosta - Avantgarde",
+        "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+        "Volterra Danza Competition",
+        "Lo Schiaccianoci"
+      ],
+      "conteggio": 59,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261206_1800_CAR",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 59 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/",
+          "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691",
+          "https://www.vivaticket.com/it/ticket/volterra-danza-competition/327184",
+          "https://www.ticketone.it/event/lo-schiaccianoci-compagnia-almatanz-teatro-ambasciatori-21602444/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎼 La prossima settimana tra opera e balletto: 59 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Volterra Danza Competition · Teatro Persio Flacco · lun 7/12 · 15:00\n4. Lo Schiaccianoci · Teatro Ambasciatori · lun 7/12 · 17:00\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261206_1800_CAR",
+      "ora_pubblicazione": "2026-12-06 18:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-06/SHV_20261206_1800_CAR/05_cta.jpg"
+      ]
+    }
+  ]
+}
