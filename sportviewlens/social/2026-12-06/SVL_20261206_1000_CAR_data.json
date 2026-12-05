@@ -1,0 +1,202 @@
+{
+ "data_evento": "2026-12-06",
+ "data_lunga": "Domenica 6 dicembre",
+ "categoria": "oggi_in_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-12-06",
+   "ora": "10:30",
+   "titolo": "Sci di Fondo: Coppa del Mondo - Trondheim: 10+10 km Skiathlon maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "12:00",
+   "titolo": "Sci Alpino: Coppa del Mondo 2026/27 Super G Maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "14:00",
+   "titolo": "Abu Dhabi Grand Prix — Gran Premio",
+   "competizione": "Formula 1",
+   "sport": "f1",
+   "canali": [
+    "Sky Sport F1"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:00",
+   "titolo": "Lube Civitanova – Trentino",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:00",
+   "titolo": "Lazio – Atalanta",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:00",
+   "titolo": "Everton – Fulham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:00",
+   "titolo": "Newcastle – Sunderland",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:30",
+   "titolo": "FC Schalke 04 – Borussia Dortmund",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "15:35",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Wisla: HS134 uomini",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "16:00",
+   "titolo": "Cantu – Varese",
+   "competizione": "Serie A Basket",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "16:15",
+   "titolo": "Sci di Fondo. Coppa del Mondo Trondheim: 20 km Skiathlon maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport",
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "17:00",
+   "titolo": "Perugia – Verona",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "17:30",
+   "titolo": "Tottenham – Arsenal",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "17:30",
+   "titolo": "SV Elversberg – VfB Stuttgart",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 258",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "17:45",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Beaver Creek, Uomini, Slalom gigante: 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "18:00",
+   "titolo": "Juventus – Udinese",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 251"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "20:45",
+   "titolo": "AC Milan – Parma",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "21:00",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Beaver Creek, Uomini, Slalom gigante: 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport"
+   ]
+  }
+ ]
+}
