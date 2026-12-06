@@ -1,0 +1,312 @@
+{
+  "data": "2026-12-07",
+  "generato_il": "2026-12-06T19:02:07+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261207_1900_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "teatro",
+      "pubblica_alle": "2026-12-07T19:00:00+01:00",
+      "tema": "chiaro",
+      "scartati": [],
+      "doppioni_rimossi": 15,
+      "verifica_eventi": [
+        {
+          "evento": "Free Free Palestine",
+          "data": "2026-12-07",
+          "ora": "20:30",
+          "citta": "Genova",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-07 20:30, GENOVA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/free-free-palestine/326745"
+          ]
+        },
+        {
+          "evento": "Enrico Brignano",
+          "data": "2026-12-07",
+          "ora": "21:00",
+          "citta": "Genova",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/enrico-brignano-bello-di-mamma-2026-teatro-carlo-felice-21740793/"
+          ]
+        },
+        {
+          "evento": "La Ùltima Vez",
+          "data": "2026-12-10",
+          "ora": "20:30",
+          "citta": "Genova",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-10 20:30, GENOVA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "4 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14663914&tcode=vt0012133"
+          ]
+        },
+        {
+          "evento": "Vizita",
+          "data": "2026-12-11",
+          "ora": "20:30",
+          "citta": "Genova",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-11 20:30, GENOVA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14022183&tcode=vt0005621"
+          ]
+        },
+        {
+          "evento": "Equus",
+          "data": "2026-12-08",
+          "ora": "20:30",
+          "citta": "Genova",
+          "fonte": "vivaticket",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-08 20:30, GENOVA)"
+            },
+            {
+              "nome": "freschezza",
+              "esito": "dubbio",
+              "dettaglio": "non visto nell ultimo giro della fonte (missing_count=1)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "6 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14022217&tcode=vt0005623"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎭 Questa settimana a teatro a Genova: 11 spettacoli in ShowViewLens. Eccone alcuni:\n\n1. Free Free Palestine · Teatro Gustavo Modena · lun 7/12 · 20:30\n2. Enrico Brignano · Teatro Carlo Felice · lun 7/12 · 21:00\n3. La Ùltima Vez · SALA AGORA' - LA CLAQUE · gio 10/12 · 20:30\n4. Vizita · Teatro Gustavo Modena · ven 11/12 · 20:30\n\nSalva il post. Su ShowViewLens trovi date, orari e il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #TeatroTorino #TeatroItalia #SpettacoliDalVivo",
+      "titolo_slide": "11 spettacoli a teatro a Genova questa settimana",
+      "eventi": [
+        "Free Free Palestine",
+        "Enrico Brignano",
+        "La Ùltima Vez",
+        "Vizita"
+      ],
+      "conteggio": 11,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261207_1900_CAR",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 12 candidati"
+          },
+          {
+            "nome": "tolto «Equus» mar 8/12",
+            "esito": "dubbio",
+            "dettaglio": "non visto nell ultimo giro della fonte (missing_count=1)"
+          }
+        ],
+        "fonti": [
+          "https://www.vivaticket.com/it/ticket/free-free-palestine/326745",
+          "https://www.ticketone.it/event/enrico-brignano-bello-di-mamma-2026-teatro-carlo-felice-21740793/",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14663914&tcode=vt0012133",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14022183&tcode=vt0005621"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎭 Questa settimana a teatro a Genova: 11 spettacoli in ShowViewLens. Eccone alcuni:\n\n1. Free Free Palestine · Teatro Gustavo Modena · lun 7/12 · 20:30\n2. Enrico Brignano · Teatro Carlo Felice · lun 7/12 · 21:00\n3. La Ùltima Vez · SALA AGORA' - LA CLAQUE · gio 10/12 · 20:30\n4. Vizita · Teatro Gustavo Modena · ven 11/12 · 20:30\n\nSalva il post. Su ShowViewLens trovi date, orari e il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #TeatroTorino #TeatroItalia #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261207_1900_CAR",
+      "ora_pubblicazione": "2026-12-07 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-07/SHV_20261207_1900_CAR/05_cta.jpg"
+      ]
+    }
+  ]
+}
