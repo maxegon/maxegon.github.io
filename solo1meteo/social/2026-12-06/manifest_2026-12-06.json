@@ -15,8 +15,8 @@
       "ora_pubblicazione": "2026-12-06 19:30",
       "data_evento": "2026-12-07",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w49&utm_content=S1M_20261206_1930_FEED",
-      "generato_il": "2026-12-05T20:02:15+01:00",
-      "provvisorio": true,
+      "generato_il": "2026-12-06T06:32:07+01:00",
+      "provvisorio": false,
       "giorno": "2026-12-06",
       "stato": "MEDIA_PRONTA",
       "motivo": null,
@@ -32,7 +32,7 @@
           {
             "nome": "fonti",
             "esito": "ok",
-            "dettaglio": "7 fonti su 8 per 2026-12-07 (minimo 6)"
+            "dettaglio": "8 fonti su 8 per 2026-12-07 (minimo 6)"
           },
           {
             "nome": "freschezza",
@@ -52,7 +52,7 @@
           {
             "nome": "scarto",
             "esito": "ok",
-            "dettaglio": "massime 6-7° (scarto 1°), pioggia 0-14% (scarto 14)"
+            "dettaglio": "massime 6-9° (scarto 3°), pioggia 0-14% (scarto 14)"
           },
           {
             "nome": "giorno",
@@ -77,6 +77,7 @@
           "https://www.weatherapi.com",
           "https://api.met.no",
           "https://brightsky.dev",
+          "https://www.visualcrossing.com",
           "http://www.7timer.info",
           "https://www.tomorrow.io"
         ]
@@ -145,6 +146,10 @@
         "immagini": [
           "https://maxegon.github.io/solo1meteo/social/2026-12-06/S1M_20261206_1930_FEED/1_copertina.png"
         ]
+      },
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
       }
     }
   ]
