@@ -1,0 +1,348 @@
+{
+  "riferimento": "2026-12-08",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": "healthy",
+  "righe": 2,
+  "stati": {
+    "MEDIA_PRONTA": 2
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261208_0800_STORY",
+      "piattaforma": "Instagram / FB",
+      "formato": "Storia",
+      "ora_pubblicazione": "2026-12-08 08:00",
+      "data_evento": "2026-12-08",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261208_0800_STORY",
+      "generato_il": "2026-12-07T20:02:41+01:00",
+      "provvisorio": true,
+      "giorno": "2026-12-08",
+      "tema": "notte",
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "testo_finale": "Oggi a Cagliari: massima media 14°, pioggia 3%. Cerca «Solo1Meteo» su App Store e Google Play",
+      "concept_finale": "S1 gancio: Oggi a Cagliari: 14° | S2 dato: pioggia 3% | S3 cta: Cerca «Solo1Meteo» su App Store e Google Play",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_0800_STORY/storia.jpg"
+      ],
+      "video_url": null,
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_0800_STORY/storia.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_0800_STORY/storia.jpg"
+        }
+      ],
+      "dati": {
+        "citta": "Cagliari",
+        "data_label": "martedì 8 dicembre",
+        "fonti_n": 8,
+        "fonti_elencate": 8,
+        "fonti_escluse": [],
+        "tmax_media": 14,
+        "tmax_min": 13,
+        "tmax_max": 15,
+        "tmin_media": 6,
+        "pioggia_media": 3,
+        "pioggia_min": 0,
+        "pioggia_max": 17,
+        "fonti_pioggia": 5,
+        "condizione": "sereno",
+        "fonti_condizione": 5,
+        "giorno_piu_incerto": "mercoledì",
+        "scarto_tmax": 5,
+        "tmax_scarto_fonti": 2.2,
+        "tmax_disaccordo": false,
+        "pioggia_disaccordo": false,
+        "gancio_pioggia": "pioggia 3%"
+      },
+      "fonti": [
+        {
+          "fonte": "Open-Meteo",
+          "tmax": 15.2,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "OpenWeatherMap",
+          "tmax": 13.54,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "WeatherAPI",
+          "tmax": 13.8,
+          "pioggia": 17,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "MET Norway",
+          "tmax": 13.7,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "DWD",
+          "tmax": 14.7,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "Visual Crossing",
+          "tmax": 14.3,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "7Timer!",
+          "tmax": 13,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "Tomorrow.io",
+          "tmax": 14.21,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        }
+      ],
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "backend",
+            "esito": "ok",
+            "dettaglio": "/health = healthy"
+          },
+          {
+            "nome": "fonti",
+            "esito": "ok",
+            "dettaglio": "8 fonti su 8 per 2026-12-08 (minimo 6)"
+          },
+          {
+            "nome": "fonti_pioggia",
+            "esito": "ok",
+            "dettaglio": "5 fonti con il dato di pioggia (minimo 3)"
+          },
+          {
+            "nome": "freschezza",
+            "esito": "ok",
+            "dettaglio": "dato scaricato 0 minuti prima del rendering (massimo 3 ore, cache backend 10 minuti)"
+          },
+          {
+            "nome": "calcolo_app",
+            "esito": "ok",
+            "dettaglio": "copia del calcolo dell'app sha f8de55e39310 (submodule assente in CI) | codice dell'app (buildAggregateDays)"
+          },
+          {
+            "nome": "numeri_testo",
+            "esito": "ok",
+            "dettaglio": "tutti i numeri con ° o % sono quelli calcolati come nell'app"
+          },
+          {
+            "nome": "scarto",
+            "esito": "ok",
+            "dettaglio": "massime 13-15° (scarto 2°), pioggia 0-17% (scarto 17)"
+          },
+          {
+            "nome": "giorno",
+            "esito": "ok",
+            "dettaglio": "giorno citato = martedì 2026-12-08"
+          },
+          {
+            "nome": "allerte",
+            "esito": "ok",
+            "dettaglio": "nessuna allerta meteo attiva per il giorno (WeatherAPI)"
+          },
+          {
+            "nome": "posizione",
+            "esito": "ok",
+            "dettaglio": "Cagliari: citta fissa del piano, nessuna posizione dell'utente"
+          }
+        ],
+        "fonti": [
+          "https://backend-eta-seven-21.vercel.app/weather?lat=39.22&lon=9.12",
+          "https://open-meteo.com",
+          "https://openweathermap.org",
+          "https://www.weatherapi.com",
+          "https://api.met.no",
+          "https://brightsky.dev",
+          "https://www.visualcrossing.com",
+          "http://www.7timer.info",
+          "https://www.tomorrow.io"
+        ]
+      },
+      "scaricato_il": "2026-12-07T20:02:43+01:00",
+      "citta_usata": "Cagliari",
+      "anteprima": {
+        "testo": "Oggi a Cagliari: massima media 14°, pioggia 3%. Cerca «Solo1Meteo» su App Store e Google Play",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_0800_STORY/storia.jpg"
+        ]
+      }
+    },
+    {
+      "slot": "S1M_20261208_1800_VIDEO",
+      "piattaforma": "TikTok",
+      "formato": "Video",
+      "ora_pubblicazione": "2026-12-08 18:00",
+      "data_evento": "2026-12-09",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261208_1800_VIDEO",
+      "generato_il": "2026-12-07T20:02:45+01:00",
+      "provvisorio": true,
+      "giorno": "2026-12-08",
+      "tema": "clima",
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "testo_finale": "Domani a Verona: 7 fonti, massime tra 3° e 7°, media 5°. Ogni numero del video viene dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+      "concept_finale": "S1 gancio: Domani a Verona: 3°-7° | S2 confronto: le 7 fonti una per una | S3 screenshot: schermata Previsioni | S4 cta: Scarica gratis Solo1Meteo",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_1800_VIDEO/v1_gancio.png"
+      ],
+      "video_url": "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_1800_VIDEO/video.mp4",
+      "ig_media": [],
+      "fb_photos": [],
+      "dati": {
+        "citta": "Verona",
+        "data_label": "mercoledì 9 dicembre",
+        "fonti_n": 7,
+        "fonti_elencate": 7,
+        "fonti_escluse": [],
+        "tmax_media": 5,
+        "tmax_min": 3,
+        "tmax_max": 7,
+        "tmin_media": 0,
+        "pioggia_media": 10,
+        "pioggia_min": 0,
+        "pioggia_max": 28,
+        "fonti_pioggia": 4,
+        "condizione": "nuvoloso",
+        "fonti_condizione": 3,
+        "giorno_piu_incerto": "giovedì",
+        "scarto_tmax": 5,
+        "tmax_scarto_fonti": 4.1,
+        "tmax_disaccordo": true,
+        "pioggia_disaccordo": false,
+        "gancio_pioggia": "pioggia 10%"
+      },
+      "fonti": [
+        {
+          "fonte": "Open-Meteo",
+          "tmax": 7.1,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "OpenWeatherMap",
+          "tmax": 4.63,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "WeatherAPI",
+          "tmax": 5.8,
+          "pioggia": 28,
+          "pioggia_metodo": "orario"
+        },
+        {
+          "fonte": "MET Norway",
+          "tmax": 4.9,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "DWD",
+          "tmax": 5.5,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "7Timer!",
+          "tmax": 3,
+          "pioggia": null,
+          "pioggia_metodo": null
+        },
+        {
+          "fonte": "Tomorrow.io",
+          "tmax": 5.54,
+          "pioggia": 0,
+          "pioggia_metodo": "orario"
+        }
+      ],
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "backend",
+            "esito": "ok",
+            "dettaglio": "/health = healthy"
+          },
+          {
+            "nome": "fonti",
+            "esito": "ok",
+            "dettaglio": "7 fonti su 8 per 2026-12-09 (minimo 6)"
+          },
+          {
+            "nome": "freschezza",
+            "esito": "ok",
+            "dettaglio": "dato scaricato 0 minuti prima del rendering (massimo 3 ore, cache backend 10 minuti)"
+          },
+          {
+            "nome": "calcolo_app",
+            "esito": "ok",
+            "dettaglio": "copia del calcolo dell'app sha f8de55e39310 (submodule assente in CI) | codice dell'app (buildAggregateDays)"
+          },
+          {
+            "nome": "numeri_testo",
+            "esito": "ok",
+            "dettaglio": "tutti i numeri con ° o % sono quelli calcolati come nell'app"
+          },
+          {
+            "nome": "scarto",
+            "esito": "ok",
+            "dettaglio": "massime 3-7° (scarto 4°), pioggia 0-28% (scarto 28)"
+          },
+          {
+            "nome": "giorno",
+            "esito": "ok",
+            "dettaglio": "giorno citato = mercoledì 2026-12-09"
+          },
+          {
+            "nome": "allerte",
+            "esito": "ok",
+            "dettaglio": "nessuna allerta meteo attiva per il giorno (WeatherAPI)"
+          },
+          {
+            "nome": "posizione",
+            "esito": "ok",
+            "dettaglio": "Verona: citta fissa del piano, nessuna posizione dell'utente"
+          }
+        ],
+        "fonti": [
+          "https://backend-eta-seven-21.vercel.app/weather?lat=45.44&lon=10.99",
+          "https://open-meteo.com",
+          "https://openweathermap.org",
+          "https://www.weatherapi.com",
+          "https://api.met.no",
+          "https://brightsky.dev",
+          "http://www.7timer.info",
+          "https://www.tomorrow.io"
+        ]
+      },
+      "scaricato_il": "2026-12-07T20:02:49+01:00",
+      "citta_usata": "Verona",
+      "anteprima": {
+        "testo": "Domani a Verona: 7 fonti, massime tra 3° e 7°, media 5°. Ogni numero del video viene dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_1800_VIDEO/v1_gancio.png"
+        ]
+      }
+    }
+  ]
+}
