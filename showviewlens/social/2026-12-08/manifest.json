@@ -1,0 +1,177 @@
+{
+  "data": "2026-12-08",
+  "generato_il": "2026-12-07T19:01:56+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261208_1930_STORY",
+      "piattaforma": "Instagram / FB Stories",
+      "formato": "Storia",
+      "categoria": "concerti",
+      "pubblica_alle": "2026-12-08T19:30:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "100 Miles to Go",
+          "ora 10:30 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 1,
+      "verifica_eventi": [
+        {
+          "evento": "Legend the Show Live in Orchestra",
+          "data": "2026-12-08",
+          "ora": "21:00",
+          "citta": "Genova",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/legend-the-show-live-in-orchestra-legend-the-show-in-orchestra-with-jennifer-batten-and-wendel-gama-teatro-della-corte-21946725/"
+          ]
+        },
+        {
+          "evento": "Original Usa Gospel Singers Und Band",
+          "data": "2026-12-10",
+          "ora": "20:00",
+          "citta": "Ne",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/the-original-usa-gospel-singers-original-usa-gospel-singers-und-band-nobis-bruneck-saal-bruno-21355839/"
+          ]
+        },
+        {
+          "evento": "Genesis: One Night with the Orchestra",
+          "data": "2026-12-10",
+          "ora": "20:30",
+          "citta": "Genova",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/genesis-one-night-with-the-orchestra-politeama-genovese-22210153/"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎤 Concerti in Liguria questa settimana\n\n1. Legend the Show Live in Orchestra · Teatro della Corte · mar 8/12 · 21:00\n2. Original Usa Gospel Singers Und Band · NOBIS Bruneck - Saal Bruno · gio 10/12 · 20:00\n3. Genesis: One Night with the Orchestra · Politeama Genovese · gio 10/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+      "titolo_slide": "Concerti in Liguria questa settimana",
+      "eventi": [
+        "Legend the Show Live in Orchestra",
+        "Original Usa Gospel Singers Und Band",
+        "Genesis: One Night with the Orchestra"
+      ],
+      "conteggio": 13,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-08/SHV_20261208_1930_STORY/01_storia.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=story&utm_campaign=piano_2026_12&utm_content=SHV_20261208_1930_STORY",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "3 eventi verificati ok, 0 tolti, su 13 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/legend-the-show-live-in-orchestra-legend-the-show-in-orchestra-with-jennifer-batten-and-wendel-gama-teatro-della-corte-21946725/",
+          "https://www.ticketone.it/event/the-original-usa-gospel-singers-original-usa-gospel-singers-und-band-nobis-bruneck-saal-bruno-21355839/",
+          "https://www.ticketone.it/event/genesis-one-night-with-the-orchestra-politeama-genovese-22210153/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎤 Concerti in Liguria questa settimana\n\n1. Legend the Show Live in Orchestra · Teatro della Corte · mar 8/12 · 21:00\n2. Original Usa Gospel Singers Und Band · NOBIS Bruneck - Saal Bruno · gio 10/12 · 20:00\n3. Genesis: One Night with the Orchestra · Politeama Genovese · gio 10/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-08/SHV_20261208_1930_STORY/01_storia.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-08/SHV_20261208_1930_STORY/01_storia.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-08/SHV_20261208_1930_STORY/01_storia.jpg"
+        }
+      ],
+      "slot": "SHV_20261208_1930_STORY",
+      "ora_pubblicazione": "2026-12-08 19:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-08/SHV_20261208_1930_STORY/01_storia.jpg"
+      ]
+    }
+  ]
+}
