@@ -1,0 +1,113 @@
+{
+ "data_evento": "2026-12-08",
+ "data_lunga": "Martedì 8 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-08",
+   "ora": "18:00",
+   "titolo": "Pordenone – Milano",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "18:00",
+   "titolo": "Monza – Cisterna",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport",
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "18:45",
+   "titolo": "Viking – Feyenoord",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "18:45",
+   "titolo": "Villarreal – Sabah FA",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 254"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "20:30",
+   "titolo": "Lube Civitanova – Trentino",
+   "competizione": "Champions League Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:00",
+   "titolo": "AEK Athens FC – Galatasaray",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 258"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:00",
+   "titolo": "AS Roma – Sporting CP",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 252",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:00",
+   "titolo": "Aston Villa – Paris Saint Germain",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:00",
+   "titolo": "Bayern München – Slavia Praha",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:40",
+   "titolo": "Salto con gli sci. Coppa del Mondo Wisla: gara 1",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  }
+ ]
+}
