@@ -1,0 +1,29 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-08",
+ "righe": {
+  "SVL_20261208_1830_CAR": {
+   "pubblica_alle": "2026-12-08T18:30:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261208_1830_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 708
+  }
+ },
+ "messaggi": {
+  "708": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261208_1830_CAR"
+   ],
+   "base": "<b>18:30 · Carosello · Instagram / FB</b>\nID <code>SVL_20261208_1830_CAR</code>\n⚠️ Verifica ok · 5 fonti, tolti perché incerti:\n  • tolto «Sampdoria – Modena» 19:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 19:30 non confrontabile col palinsesto\n  • tolto «Barcelona – Manchester City» 21:00: nessun canale con due fonti: Sky Sport Calcio (solo tv_rights); Sky Sport 254 (solo tv_rights); NOW (solo tv_rights); orario 21:00 non confr\n  • tolto «Manchester United – RB Leipzig» 21:00: nessun canale con due fonti: Sky Sport 257 (solo tv_rights); NOW (solo tv_rights); orario 21:00 non confrontabile col palinsesto\n  • tolto «Napoli – Club Brugge KV» 21:00: nessun canale con due fonti: Sky Sport (solo tv_rights); orario 21:00 non confrontabile col palinsesto\n<pre>📺 10 dirette sport in TV stasera\n\n• 18:00 Pordenone – Milano · DAZN\n• 18:00 Monza – Cisterna · Rai Sport, DAZN\n• 18:45 Viking – Feyenoord · Sky Sport Arena, Sky Sport 255\n• 18:45 Villarreal – Sabah FA · Sky Sport Calcio, Sky Sport 254\n• 20:30 Lube Civitanova – Trentino · DAZN\n\nOrari e canali della serata, sport per sport, su SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-07T20:02:43+01:00",
+ "provvisorio": false
+}
