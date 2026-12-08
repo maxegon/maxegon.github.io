@@ -1,0 +1,113 @@
+{
+ "data_evento": "2026-12-09",
+ "data_lunga": "Mercoledì 9 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-09",
+   "ora": "18:45",
+   "titolo": "Real Betis – Como",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 253",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "18:45",
+   "titolo": "Slovan Bratislava – Shakhtar Donetsk",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 254"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "20:30",
+   "titolo": "Perugia – Dinamo Bucuresti",
+   "competizione": "Champions League Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "20:30",
+   "titolo": "Macerata W – Novara W",
+   "competizione": "Superlega Volley Femminile",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "Arsenal – Real Madrid",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 252",
+    "Sky Sport 255",
+    "Sky Sport Calcio"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "Lask Linz – Fenerbahçe",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport",
+    "Sky Sport 257"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "Lens – Bodo/Glimt",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 258"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "Liverpool – FC Porto",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 254"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "PSV Eindhoven – Atletico Madrid",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "21:00",
+   "titolo": "VfB Stuttgart – Lille",
+   "competizione": "Champions League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "generato": "2026-12-08T19:02:04+00:00",
+ "data_pubblicazione": "2026-12-09",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-09",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261209_1830_VID",
+   "Formato": "Video",
+   "Piattaforma": "Instagram / FB + TikTok",
+   "Ora": "18:30",
+   "Categoria": "stasera_tv",
+   "Data_Evento": "2026-12-09",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261209_1830_VID",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "10 eventi verificati ok, 18 tolti, su 28 candidati dell'app"
+     },
+     {
+      "nome": "tolto «Lietkabelis – BC Roma» 18:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Basket (solo palinsesto); NOW (nessuna fonte); orario 18:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Slask Wroclaw – Trento» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport 259 (solo palinsesto); NOW (nessuna fonte); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «OK Stip – Piacenza» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per volley / «CEV Cup Volley»; nessun canale con due fonti: DAZN (nessuna fonte); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Hellas Verona – Avellino» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «NEXT GEN REGGIO CALABRIA» 19:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per tennis / «Tennis»; nessun canale con due fonti: SuperTennis (solo palinsesto); orario 19:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Hapoel Jerusalem – Cedevita Olimpija» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: DAZN (nessuna fonte); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Basket Napoli – Buducnost» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); NOW (nessuna fonte); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Rayo Vallecano – Athletic Club» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Arezzo – Cesena» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Catanzaro – Virtus Entella» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Empoli – Sudtirol» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Palermo – Cremonese» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     }
+    ],
+    "fonti": [
+     "https://sport.sky.it/calcio",
+     "supabase:tv_epg_cache?date=eq.2026-12-09",
+     "supabase:tv_rights?active=eq.true",
+     "https://www.dazn.com/it-IT/home",
+     "https://www.raiplay.it/dirette/raisport"
+    ]
+   },
+   "tema": "ambra",
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "🎬 Stasera si guarda sport: 10 dirette\n\n• 18:45 Real Betis – Como · Sky Sport 253, Sky Sport Uno\n• 18:45 Slovan Bratislava – Shakhtar Donetsk · Sky Sport Calcio, Sky Sport 254\n• 20:30 Perugia – Dinamo Bucuresti · DAZN\n• 20:30 Macerata W – Novara W · Rai Sport\n• 21:00 Arsenal – Real Madrid · Sky Sport 252, Sky Sport 255\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+   "eventi": [
+    "Real Betis – Como",
+    "Slovan Bratislava – Shakhtar Donetsk",
+    "Perugia – Dinamo Bucuresti",
+    "Macerata W – Novara W",
+    "Arsenal – Real Madrid",
+    "Lask Linz – Fenerbahçe",
+    "Lens – Bodo/Glimt",
+    "Liverpool – FC Porto",
+    "PSV Eindhoven – Atletico Madrid",
+    "VfB Stuttgart – Lille"
+   ],
+   "conteggio": 10,
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/video.mp4",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/frames/v1_gancio.png"
+   ],
+   "anteprima": {
+    "testo": "🎬 Stasera si guarda sport: 10 dirette\n\n• 18:45 Real Betis – Como · Sky Sport 253, Sky Sport Uno\n• 18:45 Slovan Bratislava – Shakhtar Donetsk · Sky Sport Calcio, Sky Sport 254\n• 20:30 Perugia – Dinamo Bucuresti · DAZN\n• 20:30 Macerata W – Novara W · Rai Sport\n• 21:00 Arsenal – Real Madrid · Sky Sport 252, Sky Sport 255\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/frames/v1_gancio.png"
+    ]
+   },
+   "id": "SVL_20261209_1830_VID",
+   "stato": "PRONTO",
+   "formato": "Video",
+   "piattaforma": "Instagram / FB + TikTok",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261209_1830_VID",
+   "pubblica_alle": "2026-12-09T18:30+01:00",
+   "testo_finale": "🎬 Stasera si guarda sport: 10 dirette\n\n• 18:45 Real Betis – Como · Sky Sport 253, Sky Sport Uno\n• 18:45 Slovan Bratislava – Shakhtar Donetsk · Sky Sport Calcio, Sky Sport 254\n• 20:30 Perugia – Dinamo Bucuresti · DAZN\n• 20:30 Macerata W – Novara W · Rai Sport\n• 21:00 Arsenal – Real Madrid · Sky Sport 252, Sky Sport 255\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/video.mp4"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/frames/v1_gancio.png"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/video.mp4"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/frames/v1_gancio.png"
+    }
+   ],
+   "slot": "SVL_20261209_1830_VID",
+   "ora_pubblicazione": "2026-12-09 18:30",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/video.mp4",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-09/SVL_20261209_1830_VID/frames/v1_gancio.png"
+   ]
+  }
+ ]
+}
