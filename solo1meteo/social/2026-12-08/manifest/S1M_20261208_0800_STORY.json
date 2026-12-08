@@ -5,8 +5,8 @@
   "ora_pubblicazione": "2026-12-08 08:00",
   "data_evento": "2026-12-08",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261208_0800_STORY",
-  "generato_il": "2026-12-07T20:02:41+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-08T06:32:11+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-08",
   "tema": "notte",
   "stato": "MEDIA_PRONTA",
@@ -41,13 +41,13 @@
     "tmin_media": 6,
     "pioggia_media": 3,
     "pioggia_min": 0,
-    "pioggia_max": 17,
+    "pioggia_max": 16,
     "fonti_pioggia": 5,
     "condizione": "sereno",
     "fonti_condizione": 5,
-    "giorno_piu_incerto": "mercoledì",
-    "scarto_tmax": 5,
-    "tmax_scarto_fonti": 2.2,
+    "giorno_piu_incerto": "domenica",
+    "scarto_tmax": 9,
+    "tmax_scarto_fonti": 1.8,
     "tmax_disaccordo": false,
     "pioggia_disaccordo": false,
     "gancio_pioggia": "pioggia 3%"
@@ -55,37 +55,37 @@
   "fonti": [
     {
       "fonte": "Open-Meteo",
-      "tmax": 15.2,
+      "tmax": 14.8,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "OpenWeatherMap",
-      "tmax": 13.54,
+      "tmax": 13.36,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "WeatherAPI",
-      "tmax": 13.8,
-      "pioggia": 17,
+      "tmax": 14,
+      "pioggia": 16,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "MET Norway",
-      "tmax": 13.7,
+      "tmax": 13.8,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "DWD",
-      "tmax": 14.7,
+      "tmax": 14.8,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "Visual Crossing",
-      "tmax": 14.3,
+      "tmax": 14.2,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
@@ -97,7 +97,7 @@
     },
     {
       "fonte": "Tomorrow.io",
-      "tmax": 14.21,
+      "tmax": 13.86,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     }
@@ -138,7 +138,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 13-15° (scarto 2°), pioggia 0-17% (scarto 17)"
+        "dettaglio": "massime 13-15° (scarto 2°), pioggia 0-16% (scarto 16)"
       },
       {
         "nome": "giorno",
@@ -168,12 +168,16 @@
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-07T20:02:43+01:00",
+  "scaricato_il": "2026-12-08T06:32:13+01:00",
   "citta_usata": "Cagliari",
   "anteprima": {
     "testo": "Oggi a Cagliari: massima media 14°, pioggia 3%. Cerca «Solo1Meteo» su App Store e Google Play",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-08/S1M_20261208_0800_STORY/storia.jpg"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
