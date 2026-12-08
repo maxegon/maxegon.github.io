@@ -1,0 +1,346 @@
+{
+  "data": "2026-12-09",
+  "generato_il": "2026-12-08T19:02:27+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261209_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "danza+opera",
+      "pubblica_alle": "2026-12-09T12:30:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "*nabucco* — Stagione Lirica",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "La Magia della Danza Prova Generale",
+          "ora 10:00 prima di 11:00"
+        ],
+        [
+          "La Donna È Mobile",
+          "senza biglietteria online"
+        ],
+        [
+          "Talent for Dance - 1° Tempo",
+          "ora 10:15 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 121,
+      "verifica_eventi": [
+        {
+          "evento": "Nogravity Theatre X Boosta - Avantgarde",
+          "data": "2026-12-09",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "5 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/"
+          ]
+        },
+        {
+          "evento": "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+          "data": "2026-12-12",
+          "ora": "20:30",
+          "citta": "Cavalese",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 20:30, CAVALESE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691"
+          ]
+        },
+        {
+          "evento": "Luisa Miller",
+          "data": "2026-12-09",
+          "ora": "19:00",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-09 19:00, NAPOLI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14098420&tcode=vt0001012"
+          ]
+        },
+        {
+          "evento": "Progetto Oltre",
+          "data": "2026-12-09",
+          "ora": "20:30",
+          "citta": "Aprilia",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-09 20:30, APRILIA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/progetto-oltre/325356"
+          ]
+        },
+        {
+          "evento": "Forever Tango",
+          "data": "2026-12-09",
+          "ora": "20:30",
+          "citta": "Trieste",
+          "fonte": "ticketone",
+          "esito": "ko",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ko",
+              "dettaglio": "la replica del 2026-12-09 20:30 non e sulla pagina (https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14505448&tcode=tl014165)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "4 date della produzione, nessuna anomalia in testa alla serie"
+            },
+            {
+              "nome": "conferma",
+              "esito": "ok",
+              "dettaglio": "stessa produzione e stesso giorno su due biglietterie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/forever-tango-politeama-rossetti-22229716/",
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14505448&tcode=tl014165"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-09/SHV_20261209_1230_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 75 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Luisa Miller · Teatro di San Carlo · mer 9/12 · 19:00\n4. Progetto Oltre · Teatro Finestra · mer 9/12 · 20:30\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+      "titolo_slide": "Danza e opera: 75 serate in arrivo",
+      "eventi": [
+        "Nogravity Theatre X Boosta - Avantgarde",
+        "Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci",
+        "Luisa Miller",
+        "Progetto Oltre"
+      ],
+      "conteggio": 75,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1230_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261209_1230_VID",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 76 candidati"
+          },
+          {
+            "nome": "tolto «Forever Tango» mer 9/12",
+            "esito": "ko",
+            "dettaglio": "la replica del 2026-12-09 20:30 non e sulla pagina (https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14505448&tcode=tl014165)"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/nogravity-theatre-x-boosta-avantgarde-teatro-olimpico-22349179/",
+          "https://www.vivaticket.com/it/ticket/incanto-d-inverno-spettacolo-ispirato-allo-schiaccianoci/324691",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14098420&tcode=vt0001012",
+          "https://www.vivaticket.com/it/ticket/progetto-oltre/325356"
+        ]
+      },
+      "anteprima": {
+        "testo": "🩰 Danza e opera in arrivo in Italia: 75 serate in ShowViewLens.\n\n1. Nogravity Theatre X Boosta - Avantgarde · Teatro Olimpico · mer 9/12 · 20:30\n2. Incanto D'Inverno - Spettacolo Ispirato allo Schiaccianoci · Palafiemme di Cavalese · sab 12/12 · 20:30\n3. Luisa Miller · Teatro di San Carlo · mer 9/12 · 19:00\n4. Progetto Oltre · Teatro Finestra · mer 9/12 · 20:30\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1230_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261209_1230_VID",
+      "ora_pubblicazione": "2026-12-09 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1230_VID/video.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261209_1900_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-09T19:00:00+01:00",
+      "tema": "notte",
+      "stato": "PRONTO",
+      "testo_finale": "✨ Cerca un artista, un titolo o un teatro e trovi le prossime date con il link alla biglietteria ufficiale.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "titolo_slide": "Cerca artista, titolo o teatro",
+      "eventi": [],
+      "conteggio": 0,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1900_POST/01_gancio.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261209_1900_POST",
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "contenuto",
+            "esito": "ok",
+            "dettaglio": "testo statico da app_features.json: nessun dato esterno da controllare"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "✨ Cerca un artista, un titolo o un teatro e trovi le prossime date con il link alla biglietteria ufficiale.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1900_POST/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "slot": "SHV_20261209_1900_POST",
+      "ora_pubblicazione": "2026-12-09 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-09/SHV_20261209_1900_POST/01_gancio.jpg"
+      ]
+    }
+  ]
+}
