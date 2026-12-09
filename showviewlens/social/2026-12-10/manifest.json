@@ -1,0 +1,435 @@
+{
+  "data": "2026-12-10",
+  "generato_il": "2026-12-09T19:03:11+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261210_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "concerti",
+      "pubblica_alle": "2026-12-10T18:00:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "Beyond All Return – Tributo a Glen Hansard",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Cristina Donà – the Art of Disappearing Tour",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Tresca Y Tigre",
+          "luogo mancante"
+        ],
+        [
+          "Modena City Ramblers",
+          "luogo mancante"
+        ],
+        [
+          "Vision Divine",
+          "luogo mancante"
+        ],
+        [
+          "Padova Suona Walt Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Tonino Carotone",
+          "luogo mancante"
+        ],
+        [
+          "Sébastien Tellier – Barezzi Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Concerto di Natale",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Peter Hook and the Light – Barezzi Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Tramontana + Garda 1990",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Disney in Concerto - Evento Speciale",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Dance for All 2026",
+          "luogo mancante"
+        ],
+        [
+          "Blood Brothers Christmas Party",
+          "luogo mancante"
+        ],
+        [
+          "Black Winter Fest Xviii",
+          "luogo mancante"
+        ],
+        [
+          "Arab Strap – Barezzi Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Natale a Spinoso – Val D’Agri Polyphonic Choir",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Antonio4sma 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Cristina Donà – the Art of Disappearing Tour",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Candlelight: Ennio Morricone e Altre Colonne Sonore",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "100 Miles to Go",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "Candlelight: Tributo ai Queen",
+          "senza biglietteria online"
+        ],
+        [
+          "C'era una Volta...Disney il Concerto",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Tamtando & Mazì – Heterophonia",
+          "senza biglietteria online"
+        ],
+        [
+          "Musiche dai Film di Harry Potter",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Rebetiko e Nisiotika",
+          "luogo mancante"
+        ],
+        [
+          "Biondini Bandini Mazzucconi",
+          "luogo mancante"
+        ],
+        [
+          "Christmas Carols",
+          "luogo mancante"
+        ],
+        [
+          "Viva Vivaldi!",
+          "luogo mancante"
+        ]
+      ],
+      "doppioni_rimossi": 50,
+      "verifica_eventi": [
+        {
+          "evento": "Sergio Cammariere",
+          "data": "2026-12-11",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/sergio-cammariere-auditorium-parco-della-musica-ennio-morricone-21142126/"
+          ]
+        },
+        {
+          "evento": "Giovanni Tommaso e ONJGT_direzione Paolo Damiani",
+          "data": "2026-12-11",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/giovanni-tommaso-e-onjgt-direzione-paolo-damiani-auditorium-parco-della-musica-ennio-morricone-21502582/"
+          ]
+        },
+        {
+          "evento": "Dal Jazz alla Musica Italiana D'Autore - con Giulio Decembrini al Pianoforte",
+          "data": "2026-12-11",
+          "ora": "20:30",
+          "citta": "Messina",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/barbara-cola-palacultura-22152284/"
+          ]
+        },
+        {
+          "evento": "Ariete",
+          "data": "2026-12-11",
+          "ora": "21:00",
+          "citta": "Bari",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/ariete-palatour-frecciarossa-21700033/"
+          ]
+        },
+        {
+          "evento": "Lucio Corsi",
+          "data": "2026-12-11",
+          "ora": "21:00",
+          "citta": "Milano",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/lucio-corsi-palasport-2026-unipol-forum-20625172/"
+          ]
+        },
+        {
+          "evento": "Anna | Million Dollar Babe Tour 2026",
+          "data": "2026-12-11",
+          "ora": "21:00",
+          "citta": "Milano",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/anna-million-dollar-babe-tour-2026-milano-11-12-2026/event/wqtl4s4zb5k8"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎤 Questo weekend in Italia: 173 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n2. Giovanni Tommaso e ONJGT_direzione Paolo Damiani · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Dal Jazz alla Musica Italiana D'Autore - con Giulio Decembrini al… · PalaCultura · ven 11/12 · 20:30\n4. Ariete · Palatour Frecciarossa · ven 11/12 · 21:00\n5. Lucio Corsi · Unipol Forum · ven 11/12 · 21:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+      "titolo_slide": "173 concerti in Italia questo weekend",
+      "eventi": [
+        "Sergio Cammariere",
+        "Giovanni Tommaso e ONJGT_direzione Paolo Damiani",
+        "Dal Jazz alla Musica Italiana D'Autore - con Giulio Decembrini al Pianoforte",
+        "Ariete",
+        "Lucio Corsi"
+      ],
+      "conteggio": 173,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261210_1800_CAR",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "5 eventi verificati ok, 1 tolti, su 174 candidati"
+          },
+          {
+            "nome": "tolto «Anna» ven 11/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/sergio-cammariere-auditorium-parco-della-musica-ennio-morricone-21142126/",
+          "https://www.ticketone.it/event/giovanni-tommaso-e-onjgt-direzione-paolo-damiani-auditorium-parco-della-musica-ennio-morricone-21502582/",
+          "https://www.ticketone.it/event/barbara-cola-palacultura-22152284/",
+          "https://www.ticketone.it/event/ariete-palatour-frecciarossa-21700033/",
+          "https://www.ticketone.it/event/lucio-corsi-palasport-2026-unipol-forum-20625172/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎤 Questo weekend in Italia: 173 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n2. Giovanni Tommaso e ONJGT_direzione Paolo Damiani · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Dal Jazz alla Musica Italiana D'Autore - con Giulio Decembrini al… · PalaCultura · ven 11/12 · 20:30\n4. Ariete · Palatour Frecciarossa · ven 11/12 · 21:00\n5. Lucio Corsi · Unipol Forum · ven 11/12 · 21:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261210_1800_CAR",
+      "ora_pubblicazione": "2026-12-10 18:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-10/SHV_20261210_1800_CAR/05_cta.jpg"
+      ]
+    }
+  ]
+}
