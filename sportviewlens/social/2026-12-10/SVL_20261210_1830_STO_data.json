@@ -1,0 +1,115 @@
+{
+ "data_evento": "2026-12-10",
+ "data_lunga": "Giovedì 10 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-12-10",
+   "ora": "18:45",
+   "titolo": "Fenerbahce – Anadolu Efes",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Max"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "18:45",
+   "titolo": "Hapoel Beer Sheva – Juventus",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 253"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "18:45",
+   "titolo": "Jagiellonia – Crystal Palace",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "18:45",
+   "titolo": "Riga – Atalanta",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 254"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "20:30",
+   "titolo": "Olimpia Milano – Bayern",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "21:00",
+   "titolo": "AC Milan – Sunderland",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 252",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "21:00",
+   "titolo": "Bayer Leverkusen – Beşiktaş",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "TV8",
+    "Sky Sport Calcio",
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "21:00",
+   "titolo": "Benfica - OFI Creta",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "21:00",
+   "titolo": "Bournemouth – Plzen",
+   "competizione": "Europa League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256",
+    "Sky Sport Mix"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "21:45",
+   "titolo": "Judo. European Open Roma",
+   "competizione": "Arti marziali",
+   "sport": "martial_arts",
+   "canali": [
+    "Rai Sport"
+   ]
+  }
+ ]
+}
