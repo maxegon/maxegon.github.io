@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-10T09:02+01:00",
+  "generated_at": "2026-12-10T20:01+01:00",
   "sources_skipped": [],
   "rimandate": [
     "W7_VEN_1500"
@@ -29,7 +29,7 @@
           {
             "nome": "funzione_in_app",
             "esito": "ok",
-            "dettaglio": "App Store IT: prezzo 0, versione 1.0.6 (iTunes Lookup di oggi)"
+            "dettaglio": "App Store IT: prezzo 0, versione 1.0.7 (iTunes Lookup di oggi)"
           }
         ],
         "fonti": []
