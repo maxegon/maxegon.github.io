@@ -11,7 +11,7 @@
    "decisione": null,
    "alle": "",
    "correzioni": [],
-   "messaggio_id": 1011
+   "messaggio_id": 1021
   },
   "SHV_20261211_1830_STORY": {
    "pubblica_alle": "2026-12-11T18:30:00+01:00",
@@ -22,7 +22,7 @@
    "decisione": null,
    "alle": "",
    "correzioni": [],
-   "messaggio_id": 1013
+   "messaggio_id": 1023
   }
  },
  "messaggi": {
@@ -39,9 +39,23 @@
     "SHV_20261211_1830_STORY"
    ],
    "base": "<b>18:30 · Storia · Instagram / FB Stories</b>\nID <code>SHV_20261211_1830_STORY</code>\n✅ Verifica ok · 3 fonti\n<pre>🗓️ Questo weekend a Genova: 15 spettacoli dal vivo.\n\n1. Giselle · Teatro Carlo Felice · ven 11/12 · 20:00\n2. Equus · Teatro Eleonora Duse · ven 11/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "1021": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SHV_20261211_1300_CAR"
+   ],
+   "base": "<b>13:00 · Carosello · Instagram / FB</b>\nID <code>SHV_20261211_1300_CAR</code>\n✅ Verifica ok · 4 fonti\n<pre>📍 Weekend a Torino: 33 spettacoli tra teatro, danza e opera.\n\n1. The Tokyo Ballet · Teatro Regio di Torino · ven 11/12 · 14:30\n2. La Convivenza Difficile: Barbari e No · Circolo dei Lettori - Sala del Gioco · ven 11/12 · 16:00\n3. La Res Publica Romana fra Realta&#x27; e Miti Antichi e Moderni · CIRCOLO DEI LETTORI - SALA GRANDE · ven 11/12 · 16:30\n4. Il Teatro e la Crisi di Atene · Circolo dei Lettori - Sala del Gioco · ven 11/12 · 17:00\n\nSu ShowViewLens trovi orari e link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #Torino #TeatroItalia #SpettacoliDalVivo</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "1023": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SHV_20261211_1830_STORY"
+   ],
+   "base": "<b>18:30 · Storia · Instagram / FB Stories</b>\nID <code>SHV_20261211_1830_STORY</code>\n✅ Verifica ok · 3 fonti\n<pre>🗓️ Questo weekend a Genova: 15 spettacoli dal vivo.\n\n1. Giselle · Teatro Carlo Felice · ven 11/12 · 20:00\n2. Equus · Teatro Eleonora Duse · ven 11/12 · 20:30\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
   }
  },
  "ultimo_update_id": null,
- "anteprima_inviata_il": "2026-12-10T09:09:33+01:00",
+ "anteprima_inviata_il": "2026-12-10T20:03:03+01:00",
  "provvisorio": false
 }
