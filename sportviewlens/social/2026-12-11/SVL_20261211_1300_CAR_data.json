@@ -1,0 +1,331 @@
+{
+ "data_evento": "2026-12-12",
+ "data_lunga": "Sabato 12 dicembre",
+ "categoria": "weekend_sportivo",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-12",
+   "ora": "10:00",
+   "titolo": "Val d'Isère: Gigante maschile (1a manche)",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai 2",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "10:05",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: uomini HS 142",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "13:00",
+   "titolo": "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom Gigante maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "titolo": "Roma W – Inter Milano W",
+   "competizione": "Serie A Femminile",
+   "sport": "soccer",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:30",
+   "titolo": "Borussia Dortmund – FC Augsburg",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:30",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: HS142 uomini",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "titolo": "Fulham – Brentford",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "titolo": "Ipswich – Newcastle",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "titolo": "Liverpool – Leeds",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:35",
+   "titolo": "Ruka - Moguls - Prova maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 5"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:00",
+   "titolo": "FIS Sci di fondo Coppa del Mondo: Davos: Sprint tecnica libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:30",
+   "titolo": "Manchester City – Chelsea",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:30",
+   "titolo": "Borussia Mönchengladbach – Eintracht Frankfurt",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:45",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Beaver Creek, Donne: Discesa libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:50",
+   "titolo": "FIS Sci Freestyle Coppa del Mondo: Breckenridge: Slopestyle",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 3"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "20:45",
+   "titolo": "Como – Bologna",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport Calcio",
+    "Sky Sport 251",
+    "Sky Sport 4K"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "11:00",
+   "titolo": "Finals Barcellona: Semifinali Sessione Diurna",
+   "competizione": "Premier Padel",
+   "sport": "padel",
+   "canali": [
+    "Sky Sport Tennis"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "titolo": "Finals Barcellona: Semifinali Sessione Serale",
+   "competizione": "Premier Padel",
+   "sport": "padel",
+   "canali": [
+    "Sky Sport Tennis"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:55",
+   "titolo": "Judo. C.ti Italiani Individuali Lignano Sabbiadoro",
+   "competizione": "Arti marziali",
+   "sport": "martial_arts",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "10:00",
+   "titolo": "Val d'Isère: Slalom maschile (1a manche)",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "13:00",
+   "titolo": "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Arsenal – Bournemouth",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Brighton – Everton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "17:30",
+   "titolo": "Coventry – Aston Villa",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "17:30",
+   "titolo": "1899 Hoffenheim – Bayern München",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "18:00",
+   "titolo": "Parma – Fiorentina",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 251",
+    "Sky Sport Calcio"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "19:30",
+   "titolo": "Werder Bremen – Bayer Leverkusen",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "20:00",
+   "titolo": "Crystal Palace – Manchester United",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "20:45",
+   "titolo": "Napoli – AC Milan",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "13:00",
+   "titolo": "Finals Barcellona Finale maschile terzo posto",
+   "competizione": "Premier Padel",
+   "sport": "padel",
+   "canali": [
+    "Sky Sport Tennis"
+   ]
+  }
+ ]
+}

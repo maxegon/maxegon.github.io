@@ -1,0 +1,39 @@
+{
+ "data_evento": "2026-12-11",
+ "data_lunga": "Venerdì 11 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-11",
+   "ora": "18:00",
+   "titolo": "Sci di Fondo. Coppa del Mondo Davos: Sprint a squadre - t. libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "20:15",
+   "titolo": "Panathinaikos – Olympiacos",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Arena"
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "20:30",
+   "titolo": "Virtus Bologna – Maccabi Tel Aviv",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  }
+ ]
+}
