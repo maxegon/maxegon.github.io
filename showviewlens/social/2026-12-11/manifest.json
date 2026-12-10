@@ -1,6 +1,6 @@
 {
   "data": "2026-12-11",
-  "generato_il": "2026-12-10T08:09:10+00:00",
+  "generato_il": "2026-12-10T19:02:38+00:00",
   "piano": "marketing/piano_4_settimane.csv",
   "righe": [
     {
@@ -59,6 +59,40 @@
       "doppioni_rimossi": 15,
       "verifica_eventi": [
         {
+          "evento": "Spirito Classico",
+          "data": "2026-12-11",
+          "ora": "18:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "9 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-spirito-classico-auditorium-parco-della-musica-ennio-morricone-22258347/"
+          ]
+        },
+        {
           "evento": "Sergio Cammariere",
           "data": "2026-12-11",
           "ora": "20:00",
@@ -90,6 +124,40 @@
           ],
           "fonti": [
             "https://www.ticketone.it/event/sergio-cammariere-auditorium-parco-della-musica-ennio-morricone-21142126/"
+          ]
+        },
+        {
+          "evento": "Panariello Sotto L'Albero",
+          "data": "2026-12-11",
+          "ora": "20:00",
+          "citta": "Livorno",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/panariello-sotto-lalbero-modigliani-forum-22325943/"
           ]
         },
         {
@@ -125,147 +193,6 @@
           "fonti": [
             "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-stagione-sinfonica-2026-2027-auditorium-parco-della-musica-ennio-morricone-21497688/"
           ]
-        },
-        {
-          "evento": "Giovanni Tommaso e ONJGT_direzione Paolo Damiani",
-          "data": "2026-12-11",
-          "ora": "20:00",
-          "citta": "Roma",
-          "fonte": "ticketone",
-          "esito": "ok",
-          "rinforzato": false,
-          "controlli": [
-            {
-              "nome": "orario",
-              "esito": "ok",
-              "dettaglio": "20:00"
-            },
-            {
-              "nome": "titolo",
-              "esito": "ok",
-              "dettaglio": "nessuna etichetta di abbonamento"
-            },
-            {
-              "nome": "biglietteria",
-              "esito": "ok",
-              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
-            }
-          ],
-          "fonti": [
-            "https://www.ticketone.it/event/giovanni-tommaso-e-onjgt-direzione-paolo-damiani-auditorium-parco-della-musica-ennio-morricone-21502582/"
-          ]
-        },
-        {
-          "evento": "Antonio Ornano - (In)Grato",
-          "data": "2026-12-11",
-          "ora": "20:30",
-          "citta": "Cremona",
-          "fonte": "ticketone",
-          "esito": "ok",
-          "rinforzato": false,
-          "controlli": [
-            {
-              "nome": "orario",
-              "esito": "ok",
-              "dettaglio": "20:30"
-            },
-            {
-              "nome": "titolo",
-              "esito": "ok",
-              "dettaglio": "nessuna etichetta di abbonamento"
-            },
-            {
-              "nome": "biglietteria",
-              "esito": "ok",
-              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
-            },
-            {
-              "nome": "serie",
-              "esito": "ok",
-              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
-            }
-          ],
-          "fonti": [
-            "https://www.ticketone.it/event/antonio-ornano-ingrato-arena-infinity-1-21744115/"
-          ]
-        },
-        {
-          "evento": "Spirito Classico",
-          "data": "2026-12-11",
-          "ora": "18:30",
-          "citta": "Roma",
-          "fonte": "ticketone",
-          "esito": "dubbio",
-          "rinforzato": false,
-          "controlli": [
-            {
-              "nome": "orario",
-              "esito": "ok",
-              "dettaglio": "18:30"
-            },
-            {
-              "nome": "titolo",
-              "esito": "ok",
-              "dettaglio": "nessuna etichetta di abbonamento"
-            },
-            {
-              "nome": "biglietteria",
-              "esito": "dubbio",
-              "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None"
-            },
-            {
-              "nome": "freschezza",
-              "esito": "dubbio",
-              "dettaglio": "fonte ticketone ferma: ultimo giro None"
-            },
-            {
-              "nome": "serie",
-              "esito": "ok",
-              "dettaglio": "9 date della produzione, nessuna anomalia in testa alla serie"
-            }
-          ],
-          "fonti": [
-            "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-spirito-classico-auditorium-parco-della-musica-ennio-morricone-22258347/"
-          ]
-        },
-        {
-          "evento": "Panariello Sotto L'Albero",
-          "data": "2026-12-11",
-          "ora": "20:00",
-          "citta": "Livorno",
-          "fonte": "ticketone",
-          "esito": "dubbio",
-          "rinforzato": false,
-          "controlli": [
-            {
-              "nome": "orario",
-              "esito": "ok",
-              "dettaglio": "20:00"
-            },
-            {
-              "nome": "titolo",
-              "esito": "ok",
-              "dettaglio": "nessuna etichetta di abbonamento"
-            },
-            {
-              "nome": "biglietteria",
-              "esito": "dubbio",
-              "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None"
-            },
-            {
-              "nome": "freschezza",
-              "esito": "dubbio",
-              "dettaglio": "fonte ticketone ferma: ultimo giro None"
-            },
-            {
-              "nome": "serie",
-              "esito": "ok",
-              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
-            }
-          ],
-          "fonti": [
-            "https://www.ticketone.it/event/panariello-sotto-lalbero-modigliani-forum-22325943/"
-          ]
         }
       ],
       "video": {
@@ -281,47 +208,37 @@
         "ok": true
       },
       "stato": "PRONTO",
-      "testo_finale": "🎶 Stasera in Italia: 231 serate dal vivo in ShowViewLens.\n\n1. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n2. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Giovanni Tommaso e ONJGT_direzione Paolo Damiani · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n4. Antonio Ornano - (In)Grato · Arena Infinity 1 · ven 11/12 · 20:30\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
-      "titolo_slide": "Stasera in Italia: 231 serate dal vivo",
+      "testo_finale": "🎶 Stasera in Italia: 233 serate dal vivo in ShowViewLens.\n\n1. Spirito Classico · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 18:30\n2. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Panariello Sotto L'Albero · Modigliani Forum · ven 11/12 · 20:00\n4. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+      "titolo_slide": "Stasera in Italia: 233 serate dal vivo",
       "eventi": [
+        "Spirito Classico",
         "Sergio Cammariere",
-        "Onofri: Bach, Oratorio di Natale",
-        "Giovanni Tommaso e ONJGT_direzione Paolo Damiani",
-        "Antonio Ornano - (In)Grato"
+        "Panariello Sotto L'Albero",
+        "Onofri: Bach, Oratorio di Natale"
       ],
-      "conteggio": 231,
+      "conteggio": 233,
       "file": [
         "https://maxegon.github.io/showviewlens/social/2026-12-11/SHV_20261211_1230_VID/video.mp4"
       ],
       "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261211_1230_VID",
       "verifica": {
-        "esito": "dubbio",
+        "esito": "ok",
         "controlli": [
           {
             "nome": "eventi nel post",
             "esito": "ok",
-            "dettaglio": "4 eventi verificati ok, 2 tolti, su 233 candidati"
-          },
-          {
-            "nome": "tolto «Spirito Classico» ven 11/12",
-            "esito": "dubbio",
-            "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None; fonte ticketone ferma: ultimo giro None"
-          },
-          {
-            "nome": "tolto «Panariello Sotto L'Albero» ven 11/12",
-            "esito": "dubbio",
-            "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None; fonte ticketone ferma: ultimo giro None"
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 233 candidati"
           }
         ],
         "fonti": [
+          "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-spirito-classico-auditorium-parco-della-musica-ennio-morricone-22258347/",
           "https://www.ticketone.it/event/sergio-cammariere-auditorium-parco-della-musica-ennio-morricone-21142126/",
-          "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-stagione-sinfonica-2026-2027-auditorium-parco-della-musica-ennio-morricone-21497688/",
-          "https://www.ticketone.it/event/giovanni-tommaso-e-onjgt-direzione-paolo-damiani-auditorium-parco-della-musica-ennio-morricone-21502582/",
-          "https://www.ticketone.it/event/antonio-ornano-ingrato-arena-infinity-1-21744115/"
+          "https://www.ticketone.it/event/panariello-sotto-lalbero-modigliani-forum-22325943/",
+          "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-stagione-sinfonica-2026-2027-auditorium-parco-della-musica-ennio-morricone-21497688/"
         ]
       },
       "anteprima": {
-        "testo": "🎶 Stasera in Italia: 231 serate dal vivo in ShowViewLens.\n\n1. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n2. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Giovanni Tommaso e ONJGT_direzione Paolo Damiani · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n4. Antonio Ornano - (In)Grato · Arena Infinity 1 · ven 11/12 · 20:30\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+        "testo": "🎶 Stasera in Italia: 233 serate dal vivo in ShowViewLens.\n\n1. Spirito Classico · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 18:30\n2. Sergio Cammariere · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n3. Panariello Sotto L'Albero · Modigliani Forum · ven 11/12 · 20:00\n4. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · ven 11/12 · 20:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
         "immagini": [
           "https://maxegon.github.io/showviewlens/social/2026-12-11/SHV_20261211_1230_VID/cover.jpg"
         ]
