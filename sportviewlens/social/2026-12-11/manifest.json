@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-10T08:10:04+00:00",
+ "generato": "2026-12-10T19:02:02+00:00",
  "data_pubblicazione": "2026-12-11",
  "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-11",
  "righe": [
@@ -152,7 +152,7 @@
      {
       "nome": "eventi nel post",
       "esito": "ok",
-      "dettaglio": "30 eventi verificati ok, 72 tolti, su 102 candidati dell'app"
+      "dettaglio": "32 eventi verificati ok, 70 tolti, su 102 candidati dell'app"
      },
      {
       "nome": "tolto «Ruka - Moguls - Prova femminile» 11:05",
@@ -200,11 +200,6 @@
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:30 non confrontabile col palinsesto"
      },
      {
-      "nome": "tolto «Sci di Fondo. Coppa del Mondo - Davos:» 17:00",
-      "esito": "dubbio",
-      "dettaglio": "orario 17:00 fuori dalla finestra [-5, +60] min dall'inizio trasmissione"
-     },
-     {
       "nome": "tolto «Paris Saint Germain – Paris FC» 17:15",
       "esito": "dubbio",
       "dettaglio": "nessun canale con due fonti: Ligue1+ (solo tv_rights); orario 17:15 non confrontabile col palinsesto"
@@ -213,6 +208,11 @@
       "nome": "tolto «Cesena – Palermo» 17:15",
       "esito": "dubbio",
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 17:15 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Lecce – Sassuolo» 18:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 18:00 non confrontabile col palinsesto"
      }
     ],
     "fonti": [
@@ -233,7 +233,7 @@
    "eventi": [
     "Val d'Isère: Gigante maschile (1a manche)",
     "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: uomini HS 142",
-    "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom Gigante maschile - 2a manche",
+    "FIS Sci alpino Coppa del Mondo: Val d'Isere, Uomini, Slalom gigante: 2a manche",
     "Roma W – Inter Milano W",
     "Borussia Dortmund – FC Augsburg",
     "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: HS142 uomini",
@@ -241,6 +241,7 @@
     "Ipswich – Newcastle",
     "Liverpool – Leeds",
     "Ruka - Moguls - Prova maschile",
+    "FIS Snowboard Coppa del Mondo: Cortina d'Ampezzo: Slalom gigante parallelo",
     "FIS Sci di fondo Coppa del Mondo: Davos: Sprint tecnica libera",
     "Manchester City – Chelsea",
     "Borussia Mönchengladbach – Eintracht Frankfurt",
@@ -254,6 +255,7 @@
     "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom maschile - 2a manche",
     "Arsenal – Bournemouth",
     "Brighton – Everton",
+    "Sunderland – Nottingham Forest",
     "Coventry – Aston Villa",
     "1899 Hoffenheim – Bayern München",
     "Parma – Fiorentina",
@@ -262,7 +264,7 @@
     "Napoli – AC Milan",
     "Finals Barcellona Finale maschile terzo posto"
    ],
-   "conteggio": 30,
+   "conteggio": 32,
    "file": [
     "https://maxegon.github.io/sportviewlens/social/2026-12-11/SVL_20261211_1300_CAR/01_copertina.png",
     "https://maxegon.github.io/sportviewlens/social/2026-12-11/SVL_20261211_1300_CAR/02_dati.png",
@@ -362,7 +364,7 @@
      {
       "nome": "eventi nel post",
       "esito": "ok",
-      "dettaglio": "30 eventi verificati ok, 72 tolti, su 102 candidati dell'app"
+      "dettaglio": "32 eventi verificati ok, 70 tolti, su 102 candidati dell'app"
      },
      {
       "nome": "tolto «Ruka - Moguls - Prova femminile» 11:05",
@@ -410,11 +412,6 @@
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:30 non confrontabile col palinsesto"
      },
      {
-      "nome": "tolto «Sci di Fondo. Coppa del Mondo - Davos:» 17:00",
-      "esito": "dubbio",
-      "dettaglio": "orario 17:00 fuori dalla finestra [-5, +60] min dall'inizio trasmissione"
-     },
-     {
       "nome": "tolto «Paris Saint Germain – Paris FC» 17:15",
       "esito": "dubbio",
       "dettaglio": "nessun canale con due fonti: Ligue1+ (solo tv_rights); orario 17:15 non confrontabile col palinsesto"
@@ -423,6 +420,11 @@
       "nome": "tolto «Cesena – Palermo» 17:15",
       "esito": "dubbio",
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 17:15 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Lecce – Sassuolo» 18:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 18:00 non confrontabile col palinsesto"
      }
     ],
     "fonti": [
@@ -439,11 +441,11 @@
    },
    "tema": "verde",
    "Stato": "PRONTO",
-   "Testo_Post_Completo": "Le dirette del weekend: 30 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+   "Testo_Post_Completo": "Le dirette del weekend: 32 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
    "eventi": [
     "Val d'Isère: Gigante maschile (1a manche)",
     "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: uomini HS 142",
-    "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom Gigante maschile - 2a manche",
+    "FIS Sci alpino Coppa del Mondo: Val d'Isere, Uomini, Slalom gigante: 2a manche",
     "Roma W – Inter Milano W",
     "Borussia Dortmund – FC Augsburg",
     "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: HS142 uomini",
@@ -451,6 +453,7 @@
     "Ipswich – Newcastle",
     "Liverpool – Leeds",
     "Ruka - Moguls - Prova maschile",
+    "FIS Snowboard Coppa del Mondo: Cortina d'Ampezzo: Slalom gigante parallelo",
     "FIS Sci di fondo Coppa del Mondo: Davos: Sprint tecnica libera",
     "Manchester City – Chelsea",
     "Borussia Mönchengladbach – Eintracht Frankfurt",
@@ -464,6 +467,7 @@
     "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom maschile - 2a manche",
     "Arsenal – Bournemouth",
     "Brighton – Everton",
+    "Sunderland – Nottingham Forest",
     "Coventry – Aston Villa",
     "1899 Hoffenheim – Bayern München",
     "Parma – Fiorentina",
@@ -472,12 +476,12 @@
     "Napoli – AC Milan",
     "Finals Barcellona Finale maschile terzo posto"
    ],
-   "conteggio": 30,
+   "conteggio": 32,
    "file": [
     "https://maxegon.github.io/sportviewlens/social/2026-12-11/SVL_20261211_1830_STO/story.jpg"
    ],
    "anteprima": {
-    "testo": "Le dirette del weekend: 30 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+    "testo": "Le dirette del weekend: 32 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
     "immagini": [
      "https://maxegon.github.io/sportviewlens/social/2026-12-11/SVL_20261211_1830_STO/story.jpg"
     ]
@@ -488,7 +492,7 @@
    "piattaforma": "Instagram / FB Stories",
    "utm": "",
    "pubblica_alle": "2026-12-11T18:30+01:00",
-   "testo_finale": "Le dirette del weekend: 30 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+   "testo_finale": "Le dirette del weekend: 32 scelte. • 10:00 Val d'Isère: Gigante maschile (1a manche) · Rai 2, Eurosport\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 10:00 Val d'Isère: Slalom maschile (1a manche) · Rai 2\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
    "ig_media": [
     {
      "media_type": "IMAGE",

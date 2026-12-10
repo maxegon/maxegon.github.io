@@ -28,12 +28,12 @@
   {
    "data": "2026-12-12",
    "ora": "13:00",
-   "titolo": "Sci Alpino. Coppa del Mondo Val d'Isere: Slalom Gigante maschile - 2a manche",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Val d'Isere, Uomini, Slalom gigante: 2a manche",
    "competizione": "Coppa del Mondo",
    "sport": "ski",
    "canali": [
-    "Rai Sport",
-    "Eurosport"
+    "Eurosport",
+    "Rai Sport"
    ]
   },
   {
@@ -109,6 +109,17 @@
    "sport": "ski",
    "canali": [
     "Eurosport 5"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:20",
+   "titolo": "FIS Snowboard Coppa del Mondo: Cortina d'Ampezzo: Slalom gigante parallelo",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport 4"
    ]
   },
   {
@@ -247,6 +258,17 @@
    "sport": "soccer",
    "canali": [
     "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Sunderland – Nottingham Forest",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
     "Sky Sport"
    ]
   },
