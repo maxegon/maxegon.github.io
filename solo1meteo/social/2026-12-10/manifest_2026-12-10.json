@@ -15,8 +15,8 @@
       "ora_pubblicazione": "2026-12-10 18:00",
       "data_evento": "2026-12-12",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261210_1800_VIDEO",
-      "generato_il": "2026-12-09T20:02:17+01:00",
-      "provvisorio": true,
+      "generato_il": "2026-12-10T06:32:10+01:00",
+      "provvisorio": false,
       "stato": "SALTATO_VERIFICA",
       "motivo": "verifica dei dati non superata: fonti_pioggia: 2 fonti con il dato di pioggia (minimo 3)",
       "verifica": {
@@ -55,7 +55,7 @@
           {
             "nome": "scarto",
             "esito": "ok",
-            "dettaglio": "massime 6-8° (scarto 2°), pioggia 0-0% (scarto 0)"
+            "dettaglio": "massime 7-9° (scarto 2°), pioggia 0-27% (scarto 27)"
           },
           {
             "nome": "giorno",
@@ -77,9 +77,9 @@
           "https://backend-eta-seven-21.vercel.app/weather?lat=44.49&lon=11.34",
           "https://open-meteo.com",
           "https://openweathermap.org",
+          "https://www.weatherapi.com",
           "https://api.met.no",
           "https://brightsky.dev",
-          "https://www.visualcrossing.com",
           "http://www.7timer.info",
           "https://www.tomorrow.io"
         ]
@@ -113,23 +113,27 @@
         "fonti_elencate": 7,
         "fonti_escluse": [],
         "tmax_media": 7,
-        "tmax_min": 6,
-        "tmax_max": 8,
-        "tmin_media": 1,
-        "pioggia_media": 0,
+        "tmax_min": 7,
+        "tmax_max": 9,
+        "tmin_media": 2,
+        "pioggia_media": 11,
         "pioggia_min": 0,
-        "pioggia_max": 0,
+        "pioggia_max": 27,
         "fonti_pioggia": 2,
         "condizione": "nebbia",
         "fonti_condizione": 3,
-        "giorno_piu_incerto": "domenica",
-        "scarto_tmax": 2,
-        "tmax_scarto_fonti": 1.7,
+        "giorno_piu_incerto": "martedì",
+        "scarto_tmax": 5,
+        "tmax_scarto_fonti": 2.2,
         "tmax_disaccordo": false,
         "pioggia_disaccordo": false,
-        "gancio_pioggia": "pioggia 0%"
+        "gancio_pioggia": "pioggia 11%"
       },
-      "giorno": "2026-12-10"
+      "giorno": "2026-12-10",
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
+      }
     }
   ]
 }
