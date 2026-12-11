@@ -1,0 +1,18 @@
+{
+ "data_evento": "2026-12-12",
+ "data_lunga": "Sabato 12 dicembre",
+ "categoria": "big_match",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "titolo": "Roma W – Inter Milano W",
+   "competizione": "Serie A Femminile",
+   "sport": "soccer",
+   "canali": [
+    "Rai Sport"
+   ]
+  }
+ ]
+}
