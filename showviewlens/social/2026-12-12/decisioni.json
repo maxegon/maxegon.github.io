@@ -1,0 +1,29 @@
+{
+ "app": "ShowViewLens",
+ "data": "2026-12-12",
+ "righe": {
+  "SHV_20261212_1100_STORY": {
+   "pubblica_alle": "2026-12-12T11:00:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SHV_20261212_1100_STORY",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 1026
+  }
+ },
+ "messaggi": {
+  "1026": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SHV_20261212_1100_STORY"
+   ],
+   "base": "<b>11:00 · Storia · Instagram / FB Stories</b>\nID <code>SHV_20261212_1100_STORY</code>\n⚠️ Verifica ok · 3 fonti, tolti perché incerti:\n  • tolto «Live Lounge» sab 12/12: Ticketmaster: pagina non leggibile (HTTP 403)\n<pre>🌙 Stasera a Torino\n\n1. Cesare Cremonini · Inalpi Arena · sab 12/12 · 21:00\n2. Il Nostro Posto nel Mondo - la Comunita&#x27; dei Viventi · CIRCOLO DEI LETTORI - SALA GRANDE · sab 12/12 · 18:00\n3. Pre Show · Teatro Carignano · sab 12/12 · 18:15\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-11T10:39:28+01:00",
+ "provvisorio": false
+}
