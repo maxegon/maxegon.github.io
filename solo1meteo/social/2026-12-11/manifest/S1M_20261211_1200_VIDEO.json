@@ -5,8 +5,8 @@
   "ora_pubblicazione": "2026-12-11 12:00",
   "data_evento": "2026-12-12",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261211_1200_VIDEO",
-  "generato_il": "2026-12-10T20:02:33+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-11T06:32:00+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-11",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
@@ -22,12 +22,12 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-12 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-12 (minimo 6)"
       },
       {
         "nome": "fonti_pioggia",
         "esito": "ok",
-        "dettaglio": "4 fonti con il dato di pioggia (minimo 3)"
+        "dettaglio": "5 fonti con il dato di pioggia (minimo 3)"
       },
       {
         "nome": "freschezza",
@@ -47,7 +47,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 11-13° (scarto 2°), pioggia 15-94% (scarto 79) | disaccordo sulla pioggia: il gancio lo dice"
+        "dettaglio": "massime 11-14° (scarto 3°), pioggia 20-90% (scarto 70) | disaccordo sulla pioggia: il gancio lo dice"
       },
       {
         "nome": "giorno",
@@ -72,6 +72,7 @@
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
@@ -112,5 +113,9 @@
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-11/S1M_20261211_1200_VIDEO/v1_copertina.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
