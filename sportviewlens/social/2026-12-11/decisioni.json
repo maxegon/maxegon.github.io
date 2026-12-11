@@ -23,11 +23,13 @@
    "alle": "",
    "correzioni": [],
    "messaggio_id": 736,
-   "storia_in_corso": "2026-12-11T18:35:41+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18124256234279418"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-11T18:35:41+01:00",
+   "storia_errore": null
   },
   "SVL_20261211_1230_VID": {
    "consegnato": "2026-12-11T11:32:15+01:00"
