@@ -1,6 +1,6 @@
 {
   "data": "2026-12-12",
-  "generato_il": "2026-12-11T09:39:08+00:00",
+  "generato_il": "2026-12-11T19:02:40+00:00",
   "piano": "marketing/piano_4_settimane.csv",
   "righe": [
     {
@@ -243,10 +243,6 @@
       "tema": "chiaro",
       "scartati": [
         [
-          "The World Famous Harlem Gospel Choir",
-          "ora 00:00 prima di 11:00"
-        ],
-        [
           "Spettacolo Teatrale",
           "ora 00:00 prima di 11:00"
         ],
@@ -255,7 +251,15 @@
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Tramontana + Garda 1990",
+          "Vacanse De Tsalendre Eun Val D’Outa – le Digourdì",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Festival del Design Mediterraneo – Stati Parziali",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Suoni nei Vicinati – Concerti di Natale",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -263,15 +267,11 @@
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Vacanse De Tsalendre Eun Val D’Outa – le Digourdì",
+          "Human Rights Told By Children 2026",
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Concerto di Natale",
-          "ora 00:00 prima di 11:00"
-        ],
-        [
-          "Festival del Design Mediterraneo – Stati Parziali",
+          "Tramontana + Garda 1990",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -283,7 +283,7 @@
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Human Rights Told By Children 2026",
+          "Concerto di Natale",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -295,7 +295,7 @@
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Suoni nei Vicinati – Concerti di Natale",
+          "The World Famous Harlem Gospel Choir",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -315,14 +315,6 @@
           "senza biglietteria online"
         ],
         [
-          "Blood Brothers Christmas Party",
-          "luogo mancante"
-        ],
-        [
-          "Black Winter Fest Xviii",
-          "luogo mancante"
-        ],
-        [
           "Dance for All 2026",
           "luogo mancante"
         ],
@@ -331,7 +323,15 @@
           "senza biglietteria online"
         ],
         [
+          "Blood Brothers Christmas Party",
+          "luogo mancante"
+        ],
+        [
           "Seby Burgio 4tet",
+          "luogo mancante"
+        ],
+        [
+          "Black Winter Fest Xviii",
           "luogo mancante"
         ],
         [
