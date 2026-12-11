@@ -1,0 +1,580 @@
+{
+  "data": "2026-12-12",
+  "generato_il": "2026-12-11T09:39:08+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261212_1100_STORY",
+      "piattaforma": "Instagram / FB Stories",
+      "formato": "Storia",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-12T11:00:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "Tramontana + Garda 1990",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "L'iran Poliedrico. Racconti di Convivenze di Ieri e di Oggi",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "L'anima e le Forme. nel Laboratorio Costituzionale di Platone",
+          "blocklist titolo: non spettacolo"
+        ],
+        [
+          "Dance for All 2026",
+          "luogo mancante"
+        ]
+      ],
+      "doppioni_rimossi": 3,
+      "verifica_eventi": [
+        {
+          "evento": "Cesare Cremonini",
+          "data": "2026-12-12",
+          "ora": "21:00",
+          "citta": "Torino",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/cesare-cremonini-amatour-inalpi-arena-22088124/"
+          ]
+        },
+        {
+          "evento": "Il Nostro Posto nel Mondo - la Comunita' dei Viventi",
+          "data": "2026-12-12",
+          "ora": "18:00",
+          "citta": "Torino",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 18:00, TORINO)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/il-nostro-posto-nel-mondo-la-comunita-dei-viventi/326564"
+          ]
+        },
+        {
+          "evento": "Pre Show",
+          "data": "2026-12-12",
+          "ora": "18:15",
+          "citta": "Torino",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:15"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 18:15, TORINO)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "16 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14722189&tcode=tl017405"
+          ]
+        },
+        {
+          "evento": "Live Lounge | Sotto le Stelle",
+          "data": "2026-12-12",
+          "ora": "19:00",
+          "citta": "Torino",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/live-lounge-sotto-le-stelle-torino-12-12-2026/event/rja00y1vsvw5"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🌙 Stasera a Torino\n\n1. Cesare Cremonini · Inalpi Arena · sab 12/12 · 21:00\n2. Il Nostro Posto nel Mondo - la Comunita' dei Viventi · CIRCOLO DEI LETTORI - SALA GRANDE · sab 12/12 · 18:00\n3. Pre Show · Teatro Carignano · sab 12/12 · 18:15\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+      "titolo_slide": "Stasera a Torino",
+      "eventi": [
+        "Cesare Cremonini",
+        "Il Nostro Posto nel Mondo - la Comunita' dei Viventi",
+        "Pre Show"
+      ],
+      "conteggio": 12,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1100_STORY/01_storia.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=story&utm_campaign=piano_2026_12&utm_content=SHV_20261212_1100_STORY",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "3 eventi verificati ok, 1 tolti, su 13 candidati"
+          },
+          {
+            "nome": "tolto «Live Lounge» sab 12/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/cesare-cremonini-amatour-inalpi-arena-22088124/",
+          "https://www.vivaticket.com/it/ticket/il-nostro-posto-nel-mondo-la-comunita-dei-viventi/326564",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14722189&tcode=tl017405"
+        ]
+      },
+      "anteprima": {
+        "testo": "🌙 Stasera a Torino\n\n1. Cesare Cremonini · Inalpi Arena · sab 12/12 · 21:00\n2. Il Nostro Posto nel Mondo - la Comunita' dei Viventi · CIRCOLO DEI LETTORI - SALA GRANDE · sab 12/12 · 18:00\n3. Pre Show · Teatro Carignano · sab 12/12 · 18:15\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1100_STORY/01_storia.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1100_STORY/01_storia.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1100_STORY/01_storia.jpg"
+        }
+      ],
+      "slot": "SHV_20261212_1100_STORY",
+      "ora_pubblicazione": "2026-12-12 11:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1100_STORY/01_storia.jpg"
+      ]
+    },
+    {
+      "id": "SHV_20261212_1730_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "concerti+teatro",
+      "pubblica_alle": "2026-12-12T17:30:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "The World Famous Harlem Gospel Choir",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Spettacolo Teatrale",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Concerto di Natale",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Tramontana + Garda 1990",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Enrico Testa Trio 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Vacanse De Tsalendre Eun Val D’Outa – le Digourdì",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Concerto di Natale",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Festival del Design Mediterraneo – Stati Parziali",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Sébastien Tellier – Barezzi Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Peter Hook and the Light – Barezzi Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Human Rights Told By Children 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "December Programme 2026 – Varigotti",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Le Storie di Gufo Peppone",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Suoni nei Vicinati – Concerti di Natale",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "L'iran Poliedrico. Racconti di Convivenze di Ieri e di Oggi",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "L'anima e le Forme. nel Laboratorio Costituzionale di Platone",
+          "blocklist titolo: non spettacolo"
+        ],
+        [
+          "Disney in Concerto - Evento Speciale",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Concerto di Natale - Coro del Teatro Massimo Bellini",
+          "senza biglietteria online"
+        ],
+        [
+          "Blood Brothers Christmas Party",
+          "luogo mancante"
+        ],
+        [
+          "Black Winter Fest Xviii",
+          "luogo mancante"
+        ],
+        [
+          "Dance for All 2026",
+          "luogo mancante"
+        ],
+        [
+          "Tiriamoci su (Di Lorenzo Ansaloni, lo Spazio Vuoto Aps)",
+          "senza biglietteria online"
+        ],
+        [
+          "Seby Burgio 4tet",
+          "luogo mancante"
+        ],
+        [
+          "Leonardo Torrini - Fino a Ritornare sulle Labbra - Laboratorio Puccini",
+          "blocklist titolo: non spettacolo"
+        ]
+      ],
+      "doppioni_rimossi": 24,
+      "verifica_eventi": [
+        {
+          "evento": "Onofri: Bach, Oratorio di Natale",
+          "data": "2026-12-12",
+          "ora": "18:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-stagione-sinfonica-2026-2027-auditorium-parco-della-musica-ennio-morricone-21497689/"
+          ]
+        },
+        {
+          "evento": "Cenerentola - L'Arte, la Scienza e la Conoscenza",
+          "data": "2026-12-12",
+          "ora": "19:00",
+          "citta": "Bologna",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-12 19:00, BOLOGNA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14061337&tcode=vt0022089"
+          ]
+        },
+        {
+          "evento": "Ghemon",
+          "data": "2026-12-12",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/ghemon-la-prima-volta-lultima-volta-lunica-volta-auditorium-parco-della-musica-ennio-morricone-21111949/"
+          ]
+        },
+        {
+          "evento": "Chuck Ragan",
+          "data": "2026-12-12",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/chuck-ragan-auditorium-parco-della-musica-ennio-morricone-21683504/"
+          ]
+        },
+        {
+          "evento": "Live Lounge | Sotto le Stelle",
+          "data": "2026-12-12",
+          "ora": "19:00",
+          "citta": "Torino",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/live-lounge-sotto-le-stelle-torino-12-12-2026/event/rja00y1vsvw5"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-12/SHV_20261212_1730_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🎶 Stasera in Italia: 254 serate dal vivo in ShowViewLens.\n\n1. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 18:00\n2. Cenerentola - L'Arte, la Scienza e la Conoscenza · Arena del Sole - Sala Leo de Berardinis · sab 12/12 · 19:00\n3. Ghemon · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 20:00\n4. Chuck Ragan · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 20:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+      "titolo_slide": "Stasera in Italia: 254 serate dal vivo",
+      "eventi": [
+        "Onofri: Bach, Oratorio di Natale",
+        "Cenerentola - L'Arte, la Scienza e la Conoscenza",
+        "Ghemon",
+        "Chuck Ragan"
+      ],
+      "conteggio": 254,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1730_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261212_1730_VID",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 255 candidati"
+          },
+          {
+            "nome": "tolto «Live Lounge» sab 12/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/accademia-nazionale-di-santa-cecilia-stagione-sinfonica-2026-2027-auditorium-parco-della-musica-ennio-morricone-21497689/",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14061337&tcode=vt0022089",
+          "https://www.ticketone.it/event/ghemon-la-prima-volta-lultima-volta-lunica-volta-auditorium-parco-della-musica-ennio-morricone-21111949/",
+          "https://www.ticketone.it/event/chuck-ragan-auditorium-parco-della-musica-ennio-morricone-21683504/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎶 Stasera in Italia: 254 serate dal vivo in ShowViewLens.\n\n1. Onofri: Bach, Oratorio di Natale · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 18:00\n2. Cenerentola - L'Arte, la Scienza e la Conoscenza · Arena del Sole - Sala Leo de Berardinis · sab 12/12 · 19:00\n3. Ghemon · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 20:00\n4. Chuck Ragan · Auditorium Parco della Musica Ennio Morricone · sab 12/12 · 20:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1730_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261212_1730_VID",
+      "ora_pubblicazione": "2026-12-12 17:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-12/SHV_20261212_1730_VID/video.mp4"
+      ]
+    }
+  ]
+}
