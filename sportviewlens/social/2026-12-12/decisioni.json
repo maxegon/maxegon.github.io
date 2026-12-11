@@ -1,0 +1,29 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-12",
+ "righe": {
+  "SVL_20261212_1000_CAR": {
+   "pubblica_alle": "2026-12-12T10:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261212_1000_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 754
+  }
+ },
+ "messaggi": {
+  "754": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261212_1000_CAR"
+   ],
+   "base": "<b>10:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261212_1000_CAR</code>\n⚠️ Verifica ok · 7 fonti, tolti perché incerti:\n  • tolto «Ruka - Moguls - Prova femminile» 11:05: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Eurosport 5 (solo palinsesto); DAZN (nessuna fonte); ora\n  • tolto «AC Milan W – Fiorentina W» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Levante – Alaves» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • tolto «Cagliari – Venezia» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto\n  • tolto «Juve Stabia – Padova» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non conf\n  • tolto «Mantova – Benevento» 15:00: nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non conf\n  • … altri 6\n<pre>📺 Cosa c&#x27;è oggi in TV: 21 dirette sport\n\n• 09:45 FIS Sci alpino Coppa del Mondo: Val d&#x27;Isere, Uomini, Slalom gigante: 1a manche · Eurosport, Rai 2\n• 11:00 Finals Barcellona: Semifinali Sessione Diurna · Sky Sport Tennis\n• 12:05 Judo: European Open Roma · Rai Sport\n• 15:00 Roma W – Inter Milano W · Rai Sport\n• 15:30 Borussia Dortmund – FC Augsburg · Sky Sport Arena, Sky Sport\n\nCerca la tua squadra e scegli le tue piattaforme in SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #OggiInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-11T20:03:44+01:00",
+ "provvisorio": false
+}
