@@ -5,12 +5,12 @@
   "ora_pubblicazione": "2026-12-11 18:30",
   "data_evento": "2026-12-12",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261211_1830_FEED",
-  "generato_il": "2026-12-11T06:32:24+01:00",
+  "generato_il": "2026-12-11T23:15:00+01:00",
   "provvisorio": false,
   "giorno": "2026-12-11",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "motivo_riserva": "allerte: allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post",
+  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post",
   "verifica": {
     "esito": "dubbio",
     "controlli": [
@@ -47,7 +47,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 8-11° (scarto 3°), pioggia 0-15% (scarto 15)"
+        "dettaglio": "massime 5-11° (scarto 6°), pioggia 0-9% (scarto 9) | disaccordo sulle massime: il gancio mostra l'intervallo"
       },
       {
         "nome": "giorno",
@@ -57,7 +57,7 @@
       {
         "nome": "allerte",
         "esito": "dubbio",
-        "dettaglio": "allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
+        "dettaglio": "allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post"
       },
       {
         "nome": "posizione",
@@ -81,22 +81,22 @@
     {
       "citta": "Torino",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Roma",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Milano",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post"
     },
     {
       "citta": "Napoli",
       "esito": "verifica",
-      "motivo": "allerte: allerta meteo attiva (Arancione Vento Allerta; Giallo Pioggia Allerta) e nessun ente citato nel post"
+      "motivo": "allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Vento Allerta; Giallo Vento Allerta) e nessun ente citato nel post"
     }
   ],
   "testo_finale": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
