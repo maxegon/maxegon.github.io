@@ -23,11 +23,13 @@
    "alle": "",
    "correzioni": [],
    "messaggio_id": 1023,
-   "storia_in_corso": "2026-12-11T18:35:42+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "17889458247511966"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-11T18:35:42+01:00",
+   "storia_errore": null
   },
   "SHV_20261211_1230_VID": {
    "consegnato": "2026-12-11T11:31:24+01:00"
