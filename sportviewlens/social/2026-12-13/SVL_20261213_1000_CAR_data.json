@@ -1,0 +1,212 @@
+{
+ "data_evento": "2026-12-13",
+ "data_lunga": "Domenica 13 dicembre",
+ "categoria": "oggi_in_tv",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-13",
+   "ora": "09:55",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Val d'Isere, Uomini, Slalom: 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "11:00",
+   "titolo": "Sci di Fondo. Coppa del Mondo - Davos: 5k Mass Start maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "12:30",
+   "titolo": "Lazio – AS Roma",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "13:00",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Val d'Isere, Uomini, Slalom: 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport",
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Inter – Torino",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Arsenal – Bournemouth",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Brighton – Everton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "titolo": "Sunderland – Nottingham Forest",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "15:30",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Titisee Neustadt: HS142 uomini",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "16:00",
+   "titolo": "Verona – Padova",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "17:00",
+   "titolo": "Firenze W – Vero Volley W",
+   "competizione": "Superlega Volley Femminile",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "17:30",
+   "titolo": "Coventry – Aston Villa",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "17:30",
+   "titolo": "1899 Hoffenheim – Bayern München",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "18:00",
+   "titolo": "Milano – Piacenza",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport",
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "18:00",
+   "titolo": "Parma – Fiorentina",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 251",
+    "Sky Sport 4K"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "18:15",
+   "titolo": "Virtus Bologna – Udine",
+   "competizione": "Serie A Basket",
+   "sport": "basket",
+   "canali": [
+    "Cielo",
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "19:00",
+   "titolo": "Trentino – Monza",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "19:30",
+   "titolo": "Werder Bremen – Bayer Leverkusen",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "13:00",
+   "titolo": "Finals Barcellona Finale maschile terzo posto",
+   "competizione": "Premier Padel",
+   "sport": "padel",
+   "canali": [
+    "Sky Sport Tennis"
+   ]
+  }
+ ]
+}
