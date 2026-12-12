@@ -1,0 +1,47 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-13",
+ "righe": {
+  "SVL_20261213_1000_CAR": {
+   "pubblica_alle": "2026-12-13T10:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261213_1000_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 763
+  },
+  "SVL_20261213_1100_STO": {
+   "pubblica_alle": "2026-12-13T11:00:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SVL_20261213_1100_STO",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 765
+  }
+ },
+ "messaggi": {
+  "763": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261213_1000_CAR"
+   ],
+   "base": "<b>10:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261213_1000_CAR</code>\n⚠️ Verifica ok · 8 fonti, tolti perché incerti:\n  • tolto «Atletica. Europei di Cross» 09:40: nessuna riga di tv_rights per athletics / «Europei»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Rai Sport (solo palinse\n  • tolto «Olimpia Milano – Reggiana» 12:00: nessun canale con due fonti: Sky Sport Uno (solo tv_rights); NOW (solo tv_rights); orario 12:00 non confrontabile col palinsesto\n  • tolto «PSV Eindhoven – Telstar» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Sassuolo W – Lazio W» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Ciclocross. Coppa del Mondo - Glasgow:» 13:30: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 3 (solo palinsesto); Eurosport (solo p\n  • tolto «Atletico Madrid – Valencia» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>📺 Sport in TV oggi: 19 dirette\n\n• 09:55 FIS Sci alpino Coppa del Mondo: Val d&#x27;Isere, Uomini, Slalom: 1a manche · Eurosport, Rai 2\n• 12:30 Lazio – AS Roma · DAZN\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\n• 15:00 Arsenal – Bournemouth · Sky Sport 4K, Sky Sport Uno\n• 16:00 Verona – Padova · DAZN\n\nCerca la tua squadra e scegli le tue piattaforme in SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #OggiInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "765": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261213_1100_STO"
+   ],
+   "base": "<b>11:00 · Storia · Instagram / FB Stories</b>\nID <code>SVL_20261213_1100_STO</code>\n⚠️ Verifica ok · 8 fonti, tolti perché incerti:\n  • tolto «Atletica. Europei di Cross» 09:40: nessuna riga di tv_rights per athletics / «Europei»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Rai Sport (solo palinse\n  • tolto «Olimpia Milano – Reggiana» 12:00: nessun canale con due fonti: Sky Sport Uno (solo tv_rights); NOW (solo tv_rights); orario 12:00 non confrontabile col palinsesto\n  • tolto «PSV Eindhoven – Telstar» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Sassuolo W – Lazio W» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «Ciclocross. Coppa del Mondo - Glasgow:» 13:30: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 3 (solo palinsesto); Eurosport (solo p\n  • tolto «Atletico Madrid – Valencia» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>19 dirette in TV oggi. • 09:55 FIS Sci alpino Coppa del Mondo: Val d&#x27;Isere, Uomini, Slalom: 1a manche · Eurosport, Rai 2\n• 12:30 Lazio – AS Roma · DAZN\n• 13:00 Finals Barcellona Finale maschile terzo posto · Sky Sport Tennis\n• 15:00 Arsenal – Bournemouth · Sky Sport 4K, Sky Sport Uno\n• 16:00 Verona – Padova · DAZN\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-12T11:05:17+01:00",
+ "provvisorio": false
+}
