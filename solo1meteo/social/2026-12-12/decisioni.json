@@ -12,11 +12,13 @@
    "alle": "",
    "correzioni": [],
    "messaggio_id": 1004,
-   "storia_in_corso": "2026-12-12T08:35:38+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18020553626753002"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-12T08:35:38+01:00",
+   "storia_errore": null
   },
   "S1M_20261212_1900_FEED": {
    "pubblica_alle": "2026-12-12T19:00:00+01:00",
