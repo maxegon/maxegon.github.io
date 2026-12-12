@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-12T11:00+01:00",
+  "generated_at": "2026-12-12T20:01+01:00",
   "sources_skipped": [],
   "rimandate": [],
   "items": [
@@ -31,7 +31,7 @@
           {
             "nome": "finestra_pubdate",
             "esito": "ok",
-            "dettaglio": "pubDate reale tra 2026-12-05 e 2026-12-11 (Europe/Rome), mai oltre 2026-12-12 11:00"
+            "dettaglio": "pubDate reale tra 2026-12-05 e 2026-12-11 (Europe/Rome), mai oltre 2026-12-12 20:01"
           },
           {
             "nome": "catalogo_app",
@@ -175,7 +175,7 @@
           {
             "nome": "finestra_pubdate",
             "esito": "ok",
-            "dettaglio": "pubDate reale tra 2026-11-21 e 2026-12-12 (Europe/Rome), mai oltre 2026-12-12 11:00"
+            "dettaglio": "pubDate reale tra 2026-11-21 e 2026-12-12 (Europe/Rome), mai oltre 2026-12-12 20:01"
           },
           {
             "nome": "catalogo_app",
@@ -185,7 +185,7 @@
           {
             "nome": "presente_nell_app",
             "esito": "ok",
-            "dettaglio": "240 su 240 puntate trovate nel Palinsesto dell'app con lo stesso orario (scripts/verify_palinsesto.mjs (codice dell'app: scheduleService.getReleasesForDate))"
+            "dettaglio": "242 su 242 puntate trovate nel Palinsesto dell'app con lo stesso orario (scripts/verify_palinsesto.mjs (codice dell'app: scheduleService.getReleasesForDate))"
           },
           {
             "nome": "duplicati_guid",
@@ -195,7 +195,7 @@
           {
             "nome": "link_episodio",
             "esito": "ok",
-            "dettaglio": "240 su 240 enclosure/link rispondono"
+            "dettaglio": "242 su 242 enclosure/link rispondono"
           },
           {
             "nome": "previsione_non_confermata",
