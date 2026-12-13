@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-14",
+  "generato_il": "2026-12-13T07:54:54+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261214_1900_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "teatro",
+      "pubblica_alle": "2026-12-14T19:00:00+01:00",
+      "tema": "oro",
+      "scartati": [],
+      "doppioni_rimossi": 2,
+      "stato": "SALTATO_DATI",
+      "motivo": "3 eventi validi, ne servono 4",
+      "slot": "SHV_20261214_1900_CAR",
+      "ora_pubblicazione": "2026-12-14 19:00"
+    }
+  ]
+}
