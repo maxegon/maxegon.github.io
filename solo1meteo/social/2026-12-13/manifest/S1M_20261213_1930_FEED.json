@@ -5,144 +5,14 @@
   "ora_pubblicazione": "2026-12-13 19:30",
   "data_evento": "2026-12-14",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w50&utm_content=S1M_20261213_1930_FEED",
-  "generato_il": "2026-12-12T20:02:23+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-13T06:31:57+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-13",
-  "tema": "clima",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "La settimana a Roma: il giorno su cui le fonti sono meno d'accordo è venerdì, con 7° di differenza tra le massime. Ricontrolla la sera prima. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "S1 gancio: La settimana a Roma: giorno più incerto venerdì | S2 confronto: 7° di differenza tra le massime delle fonti | S3 consiglio: per quel giorno ricontrolla la sera prima | S4 screenshot: schermata Previsioni | S5 cta: Scarica gratis Solo1Meteo",
-  "immagini": [
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2a_temperature.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2b_temperature.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/3_pioggia.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
-  ],
-  "video_url": null,
-  "ig_media": [
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2a_temperature.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2b_temperature.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/3_pioggia.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
-    }
-  ],
-  "fb_photos": [
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2a_temperature.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/2b_temperature.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/3_pioggia.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
-    }
-  ],
-  "dati": {
-    "citta": "Roma",
-    "data_label": "lunedì 14 dicembre",
-    "fonti_n": 7,
-    "fonti_elencate": 7,
-    "fonti_escluse": [],
-    "tmax_media": 14,
-    "tmax_min": 12,
-    "tmax_max": 15,
-    "tmin_media": 7,
-    "pioggia_media": 30,
-    "pioggia_min": 15,
-    "pioggia_max": 38,
-    "fonti_pioggia": 4,
-    "condizione": "nuvoloso",
-    "fonti_condizione": 4,
-    "giorno_piu_incerto": "venerdì",
-    "scarto_tmax": 7,
-    "tmax_scarto_fonti": 3.2,
-    "tmax_disaccordo": false,
-    "pioggia_disaccordo": false,
-    "gancio_pioggia": "pioggia 30%"
-  },
-  "fonti": [
-    {
-      "fonte": "Open-Meteo",
-      "tmax": 15.2,
-      "pioggia": 38,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "OpenWeatherMap",
-      "tmax": 13.7,
-      "pioggia": 34,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "WeatherAPI",
-      "tmax": 13.6,
-      "pioggia": 32,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "MET Norway",
-      "tmax": 14.2,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "DWD",
-      "tmax": 14.1,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "7Timer!",
-      "tmax": 12,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "Tomorrow.io",
-      "tmax": 14.2,
-      "pioggia": 15,
-      "pioggia_metodo": "orario"
-    }
-  ],
+  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post",
   "verifica": {
-    "esito": "ok",
+    "esito": "dubbio",
     "controlli": [
       {
         "nome": "backend",
@@ -152,7 +22,7 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-14 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-14 (minimo 6)"
       },
       {
         "nome": "freschezza",
@@ -172,7 +42,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 12-15° (scarto 3°), pioggia 15-38% (scarto 23)"
+        "dettaglio": "massime 7-10° (scarto 3°), pioggia 0-25% (scarto 25)"
       },
       {
         "nome": "giorno",
@@ -181,37 +51,94 @@
       },
       {
         "nome": "allerte",
-        "esito": "ok",
-        "dettaglio": "nessuna allerta meteo attiva per il giorno (WeatherAPI)"
+        "esito": "dubbio",
+        "dettaglio": "allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
       },
       {
         "nome": "posizione",
         "esito": "ok",
-        "dettaglio": "Roma: citta fissa del piano, nessuna posizione dell'utente"
-      },
-      {
-        "nome": "citta",
-        "esito": "ok",
-        "dettaglio": "Bologna sostituita con Roma: backend_risposta: risposta parziale o con errori: partial=True, errors=[]"
+        "dettaglio": "Bologna: citta fissa del piano, nessuna posizione dell'utente"
       }
     ],
     "fonti": [
-      "https://backend-eta-seven-21.vercel.app/weather?lat=41.9&lon=12.5",
+      "https://backend-eta-seven-21.vercel.app/weather?lat=44.49&lon=11.34",
       "https://open-meteo.com",
       "https://openweathermap.org",
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-12T20:02:33+01:00",
-  "citta_usata": "Roma",
+  "tentativi": [
+    {
+      "citta": "Bologna",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Roma",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Milano",
+      "esito": "verifica",
+      "motivo": "scarto: massime in disaccordo (7-15°) ma il testo ha un numero secco; allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Napoli",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    }
+  ],
+  "testo_finale": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "post di riserva (allerta meteo)",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png",
+    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png",
+    "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
+  ],
+  "video_url": null,
+  "riserva": true,
+  "ig_media": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
+    }
+  ],
+  "fb_photos": [
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png"
+    },
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/4_screenshot.png"
+    },
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/5_cta.png"
+    }
+  ],
   "anteprima": {
-    "testo": "La settimana a Roma: il giorno su cui le fonti sono meno d'accordo è venerdì, con 7° di differenza tra le massime. Ricontrolla la sera prima. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+    "testo": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-13/S1M_20261213_1930_FEED/1_copertina.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
