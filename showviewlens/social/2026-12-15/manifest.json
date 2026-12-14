@@ -1,0 +1,266 @@
+{
+  "data": "2026-12-15",
+  "generato_il": "2026-12-14T08:32:08+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261215_1930_STORY",
+      "piattaforma": "Instagram / FB Stories",
+      "formato": "Storia",
+      "categoria": "concerti",
+      "pubblica_alle": "2026-12-15T19:30:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "Marco Gemmani e la Cappella Marciana",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Marco Gemmani e la Cappella Marciana",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Stanislav Kochanovsky Conducts Glinka, Korsakov and Čajkovskij",
+          "senza biglietteria online"
+        ],
+        [
+          "Cinema Fantaisie",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Stand Up",
+          "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
+        ],
+        [
+          "Live New Candys",
+          "luogo mancante"
+        ],
+        [
+          "Stand Up",
+          "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
+        ]
+      ],
+      "doppioni_rimossi": 4,
+      "verifica_eventi": [
+        {
+          "evento": "Progetto Triennale Dedicato a L.van Beethoven 2°concerto",
+          "data": "2026-12-15",
+          "ora": "19:30",
+          "citta": "Venezia",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-15 19:30, VENEZIA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/progetto-triennale-dedicato-a-l-van-beethoven-20concerto/318444"
+          ]
+        },
+        {
+          "evento": "Avatar - Don'T Go in the Forest '26",
+          "data": "2026-12-15",
+          "ora": "19:45",
+          "citta": "Padova",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:45"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-15 19:45, PADOVA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/avatar/302723"
+          ]
+        },
+        {
+          "evento": "Lareverdie",
+          "data": "2026-12-15",
+          "ora": "20:15",
+          "citta": "Padova",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:15"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-15 20:15, PADOVA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/lareverdie/313883"
+          ]
+        },
+        {
+          "evento": "Samuele Rizzuto - Note di Lavanda",
+          "data": "2026-12-21",
+          "ora": "20:30",
+          "citta": "Padova",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            },
+            {
+              "nome": "conferma",
+              "esito": "ok",
+              "dettaglio": "stessa produzione e stesso giorno su due biglietterie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/samuele-rizzuto-note-di-lavanda-padova-21-12-2026/event/7q5kgomapthi",
+            "https://www.ticketone.it/event/samuele-rizzuto-note-di-lavanda-sala-dei-giganti-palazzo-liviano-22323641/"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎤 Concerti in Veneto questa settimana\n\n1. Progetto Triennale Dedicato a L.van Beethoven 2°concerto · Teatro Toniolo · mar 15/12 · 19:30\n2. Avatar - Don'T Go in the Forest '26 · Hall · mar 15/12 · 19:45\n3. Lareverdie · Auditorium Pollini · mar 15/12 · 20:15\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+      "titolo_slide": "Concerti in Veneto questa settimana",
+      "eventi": [
+        "Progetto Triennale Dedicato a L.van Beethoven 2°concerto",
+        "Avatar - Don'T Go in the Forest '26",
+        "Lareverdie"
+      ],
+      "conteggio": 24,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-15/SHV_20261215_1930_STORY/01_storia.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=story&utm_campaign=piano_2026_12&utm_content=SHV_20261215_1930_STORY",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "3 eventi verificati ok, 1 tolti, su 25 candidati"
+          },
+          {
+            "nome": "tolto «Samuele Rizzuto - Note di Lavanda» lun 21/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          }
+        ],
+        "fonti": [
+          "https://www.vivaticket.com/it/ticket/progetto-triennale-dedicato-a-l-van-beethoven-20concerto/318444",
+          "https://www.vivaticket.com/it/ticket/avatar/302723",
+          "https://www.vivaticket.com/it/ticket/lareverdie/313883"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎤 Concerti in Veneto questa settimana\n\n1. Progetto Triennale Dedicato a L.van Beethoven 2°concerto · Teatro Toniolo · mar 15/12 · 19:30\n2. Avatar - Don'T Go in the Forest '26 · Hall · mar 15/12 · 19:45\n3. Lareverdie · Auditorium Pollini · mar 15/12 · 20:15\n\nCerca «ShowViewLens» su App Store e Google Play.\n#ShowViewLens",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-15/SHV_20261215_1930_STORY/01_storia.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-15/SHV_20261215_1930_STORY/01_storia.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-15/SHV_20261215_1930_STORY/01_storia.jpg"
+        }
+      ],
+      "slot": "SHV_20261215_1930_STORY",
+      "ora_pubblicazione": "2026-12-15 19:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-15/SHV_20261215_1930_STORY/01_storia.jpg"
+      ]
+    }
+  ]
+}
