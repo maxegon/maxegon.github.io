@@ -1,0 +1,38 @@
+{
+ "data_evento": "2026-12-15",
+ "data_lunga": "Martedì 15 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-15",
+   "ora": "18:45",
+   "titolo": "Salto con gli sci. Coppa del Mondo Titisee-Neustadt: gara 1",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "ora": "20:15",
+   "titolo": "Fenerbahce – Hapoel Tel Aviv",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Max"
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "ora": "21:00",
+   "titolo": "Bologna – Palermo",
+   "competizione": "Coppa Italia",
+   "sport": "soccer",
+   "canali": [
+    "Italia 1"
+   ]
+  }
+ ]
+}
