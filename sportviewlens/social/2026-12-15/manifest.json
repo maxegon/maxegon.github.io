@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14T08:33:30+00:00",
+ "generato": "2026-12-14T19:02:02+00:00",
  "data_pubblicazione": "2026-12-15",
  "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-15",
  "righe": [
@@ -23,7 +23,7 @@
      {
       "nome": "tolto «Balkan – BC Roma» 18:00",
       "esito": "dubbio",
-      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Uno (solo palinsesto); Sky Sport Basket (solo palinsesto); NOW (nessuna fonte); orario 18:00 non confrontabile col palinsesto"
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Basket (solo palinsesto); Sky Sport Uno (solo palinsesto); NOW (nessuna fonte); orario 18:00 non confrontabile col palinsesto"
      },
      {
       "nome": "tolto «Europa Fc – Malaga» 19:00",
@@ -36,9 +36,9 @@
       "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
      },
      {
-      "nome": "tolto «Derthona Basket - Aris» 19:30",
+      "nome": "tolto «Derthona Basket - Aris» 19:25",
       "esito": "dubbio",
-      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); orario 19:30 non confrontabile col palinsesto"
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); orario 19:25 non confrontabile col palinsesto"
      },
      {
       "nome": "tolto «Basket Napoli – Slask Wroclaw» 20:00",
@@ -48,7 +48,7 @@
      {
       "nome": "tolto «Virtus Bologna – Lyon-Villeurbanne» 20:30",
       "esito": "dubbio",
-      "dettaglio": "nessun canale con due fonti: Sky Sport Uno (solo tv_rights); NOW (solo tv_rights); orario 20:30 non confrontabile col palinsesto"
+      "dettaglio": "nessun canale con due fonti: Sky Sport Basket (solo tv_rights); NOW (solo tv_rights); orario 20:30 non confrontabile col palinsesto"
      },
      {
       "nome": "tolto «Antequera – Villarreal» 21:00",
