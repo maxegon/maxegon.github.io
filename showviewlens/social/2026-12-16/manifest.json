@@ -1,0 +1,295 @@
+{
+  "data": "2026-12-16",
+  "generato_il": "2026-12-15T14:36:54+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261216_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "danza+opera",
+      "pubblica_alle": "2026-12-16T12:30:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "Les Étoiles",
+          "senza biglietteria online"
+        ],
+        [
+          "Giuseppe Verdi: Otello",
+          "senza biglietteria online"
+        ],
+        [
+          "Les Étoiles",
+          "senza biglietteria online"
+        ],
+        [
+          "Remembering Piero Cappuccilli",
+          "senza biglietteria online"
+        ],
+        [
+          "Tosca",
+          "ora 00:00 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 95,
+      "verifica_eventi": [
+        {
+          "evento": "Biancaneve Turno Scuola 2",
+          "data": "2026-12-16",
+          "ora": "18:30",
+          "citta": "Palermo",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/biancaneve-teatro-massimo-di-palermo-teatro-massimo-22391186/"
+          ]
+        },
+        {
+          "evento": "Il Lago dei Cigni",
+          "data": "2026-12-16",
+          "ora": "19:00",
+          "citta": "Verona",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-16 19:00, VERONA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "11 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/il-lago-dei-cigni/289851"
+          ]
+        },
+        {
+          "evento": "Le Convenienze ed Inconvenienze Teatrali",
+          "data": "2026-12-16",
+          "ora": "20:00",
+          "citta": "Ravenna",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-16 20:00, RAVENNA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/le-convenienze-ed-inconvenienze-teatrali/324613"
+          ]
+        },
+        {
+          "evento": "Il Barbiere di Siviglia",
+          "data": "2026-12-16",
+          "ora": "20:30",
+          "citta": "Bari",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-16 20:30, BARI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "6 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/il-barbiere-di-siviglia/290952"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-16/SHV_20261216_1230_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 50 serate in ShowViewLens.\n\n1. Biancaneve Turno Scuola 2 · Teatro Massimo · mer 16/12 · 18:30\n2. Il Lago dei Cigni · Teatro Filarmonico · mer 16/12 · 19:00\n3. Le Convenienze ed Inconvenienze Teatrali · Teatro Alighieri · mer 16/12 · 20:00\n4. Il Barbiere di Siviglia · Teatro Petruzzelli · mer 16/12 · 20:30\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+      "titolo_slide": "Danza e opera: 50 serate in arrivo",
+      "eventi": [
+        "Biancaneve Turno Scuola 2",
+        "Il Lago dei Cigni",
+        "Le Convenienze ed Inconvenienze Teatrali",
+        "Il Barbiere di Siviglia"
+      ],
+      "conteggio": 50,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1230_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261216_1230_VID",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 50 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/biancaneve-teatro-massimo-di-palermo-teatro-massimo-22391186/",
+          "https://www.vivaticket.com/it/ticket/il-lago-dei-cigni/289851",
+          "https://www.vivaticket.com/it/ticket/le-convenienze-ed-inconvenienze-teatrali/324613",
+          "https://www.vivaticket.com/it/ticket/il-barbiere-di-siviglia/290952"
+        ]
+      },
+      "anteprima": {
+        "testo": "🩰 Danza e opera in arrivo in Italia: 50 serate in ShowViewLens.\n\n1. Biancaneve Turno Scuola 2 · Teatro Massimo · mer 16/12 · 18:30\n2. Il Lago dei Cigni · Teatro Filarmonico · mer 16/12 · 19:00\n3. Le Convenienze ed Inconvenienze Teatrali · Teatro Alighieri · mer 16/12 · 20:00\n4. Il Barbiere di Siviglia · Teatro Petruzzelli · mer 16/12 · 20:30\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1230_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261216_1230_VID",
+      "ora_pubblicazione": "2026-12-16 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1230_VID/video.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261216_1900_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-16T19:00:00+01:00",
+      "tema": "chiaro",
+      "stato": "PRONTO",
+      "testo_finale": "✨ Salva gli spettacoli tra i preferiti. Con l’accesso Google o Apple li ritrovi su ogni telefono.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "titolo_slide": "I tuoi preferiti su ogni telefono",
+      "eventi": [],
+      "conteggio": 0,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1900_POST/01_gancio.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261216_1900_POST",
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "contenuto",
+            "esito": "ok",
+            "dettaglio": "testo statico da app_features.json: nessun dato esterno da controllare"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "✨ Salva gli spettacoli tra i preferiti. Con l’accesso Google o Apple li ritrovi su ogni telefono.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1900_POST/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "slot": "SHV_20261216_1900_POST",
+      "ora_pubblicazione": "2026-12-16 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-16/SHV_20261216_1900_POST/01_gancio.jpg"
+      ]
+    }
+  ]
+}
