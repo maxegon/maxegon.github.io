@@ -1,0 +1,108 @@
+{
+ "generato": "2026-12-15T14:37:22+00:00",
+ "data_pubblicazione": "2026-12-16",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-16",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261216_1830_VID",
+   "Formato": "Video",
+   "Piattaforma": "Instagram / FB + TikTok",
+   "Ora": "18:30",
+   "Categoria": "stasera_tv",
+   "Data_Evento": "2026-12-16",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261216_1830_VID",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "2 eventi verificati ok, 14 tolti, su 16 candidati dell'app"
+     },
+     {
+      "nome": "tolto «Developres Rzeszów – Igor Gorgonzola N» 18:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 18:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Rzeszow W – Conegliano W» 18:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per volley / «Champions League Volley Femminile»; nessun canale con due fonti: Sky Sport Max (solo palinsesto); Sky Sport Uno (solo palinsesto); Sky Sport (solo palinsesto); NOW (nessuna fonte); orario 18:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Chemnitz – Trento» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport 251 (solo palinsesto); NOW (nessuna fonte); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Girona – Alaves» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Reddis – Real Sociedad» 19:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 19:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Panathinaikos – Crvena Zvezda Meridian» 20:15",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: Sky Sport 252 (solo tv_rights); NOW (solo tv_rights); orario 20:15 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Maxima Roma – Tenerife» 20:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Basket (solo palinsesto); NOW (nessuna fonte); orario 20:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Novara W – Dresdner SC W» 20:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per volley / «Champions League Volley Femminile»; nessun canale con due fonti: Sky Sport Max (solo palinsesto); Sky Sport Uno (solo palinsesto); DAZN (nessuna fonte); Sky Sport (solo palinsesto); NOW (nessuna fonte); orario 20:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Arosa – Atletico Madrid» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Mirandes – Deportivo La Coruna» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Rayo Majadahonda – Osasuna» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Sant Andreu – Valencia» 21:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 21:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "minimo eventi",
+      "esito": "ko",
+      "dettaglio": "2 eventi verificati, ne servono almeno 3: la riga non esce"
+     }
+    ],
+    "fonti": [
+     "https://sport.sky.it/basket",
+     "supabase:tv_epg_cache?date=eq.2026-12-16",
+     "supabase:tv_rights?active=eq.true",
+     "https://www.mediaset.it"
+    ]
+   },
+   "Stato": "SALTATO_VERIFICA",
+   "motivo": "2 eventi verificati (minimo 3)",
+   "id": "SVL_20261216_1830_VID",
+   "stato": "SALTATO_VERIFICA",
+   "formato": "Video",
+   "piattaforma": "Instagram / FB + TikTok",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261216_1830_VID",
+   "pubblica_alle": "2026-12-16T18:30+01:00",
+   "slot": "SVL_20261216_1830_VID",
+   "ora_pubblicazione": "2026-12-16 18:30"
+  }
+ ]
+}
