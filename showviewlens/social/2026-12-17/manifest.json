@@ -1,6 +1,6 @@
 {
   "data": "2026-12-17",
-  "generato_il": "2026-12-16T08:55:16+00:00",
+  "generato_il": "2026-12-16T19:01:55+00:00",
   "piano": "marketing/piano_4_settimane.csv",
   "righe": [
     {
@@ -20,15 +20,7 @@
           "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
         ],
         [
-          "Narni Suona Walt Disney",
-          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
-        ],
-        [
           "Bardomagno",
-          "luogo mancante"
-        ],
-        [
-          "Nitro + Cuta + Loge",
           "luogo mancante"
         ],
         [
@@ -36,11 +28,19 @@
           "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
         ],
         [
-          "Termoli Jazz Podium – Inverno 2026",
-          "ora 00:00 prima di 11:00"
+          "Nitro + Cuta + Loge",
+          "luogo mancante"
+        ],
+        [
+          "Narni Suona Walt Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
         ],
         [
           "Banco del Mutuo Soccorso – Gezziamoci 2026",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Termoli Jazz Podium – Inverno 2026",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -60,14 +60,6 @@
           "senza biglietteria online"
         ],
         [
-          "Forgerons - la Musica Forgia le Comunità",
-          "senza biglietteria online"
-        ],
-        [
-          "Live New Candys",
-          "luogo mancante"
-        ],
-        [
           "Schiaccianoci Pocket",
           "luogo mancante"
         ],
@@ -76,15 +68,15 @@
           "luogo mancante"
         ],
         [
-          "Christmas Night",
-          "ora 00:00 prima di 11:00"
+          "Live New Candys",
+          "luogo mancante"
+        ],
+        [
+          "Forgerons - la Musica Forgia le Comunità",
+          "senza biglietteria online"
         ],
         [
           "Concerto di Natale della Form – Filarmonica Marchigiana",
-          "ora 00:00 prima di 11:00"
-        ],
-        [
-          "Wayward Thoughts — Associazione MusicaMente",
           "ora 00:00 prima di 11:00"
         ],
         [
@@ -92,12 +84,20 @@
           "ora 00:00 prima di 11:00"
         ],
         [
-          "Il Re Leone in Concert - Disney",
-          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+          "Wayward Thoughts — Associazione MusicaMente",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Christmas Night",
+          "ora 00:00 prima di 11:00"
         ],
         [
           "Stand Up",
           "fuori perimetro: circo/stand-up non sono categorie dell'app: usare 'cabaret e comicita a teatro'"
+        ],
+        [
+          "Il Re Leone in Concert - Disney",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
         ],
         [
           "C'era una Volta...Disney il Concerto",
@@ -132,7 +132,7 @@
           "luogo mancante"
         ]
       ],
-      "doppioni_rimossi": 53,
+      "doppioni_rimossi": 54,
       "verifica_eventi": [
         {
           "evento": "Arisa",
@@ -340,8 +340,8 @@
         }
       ],
       "stato": "PRONTO",
-      "testo_finale": "🎤 Questo weekend in Italia: 159 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Arisa · PalaUnical Arena · ven 18/12 · 21:00\n2. Max Pezzali · Vitrifrigo Arena · ven 18/12 · 21:00\n3. Cesare Cremonini · Unipol Forum · ven 18/12 · 21:00\n4. Suspiria in Concerto · Forum Music Village · ven 18/12 · 21:00\n5. Attack On Titan - Beyond the Walls · ChorusLife Arena · sab 19/12 · 20:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
-      "titolo_slide": "159 concerti in Italia questo weekend",
+      "testo_finale": "🎤 Questo weekend in Italia: 160 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Arisa · PalaUnical Arena · ven 18/12 · 21:00\n2. Max Pezzali · Vitrifrigo Arena · ven 18/12 · 21:00\n3. Cesare Cremonini · Unipol Forum · ven 18/12 · 21:00\n4. Suspiria in Concerto · Forum Music Village · ven 18/12 · 21:00\n5. Attack On Titan - Beyond the Walls · ChorusLife Arena · sab 19/12 · 20:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+      "titolo_slide": "160 concerti in Italia questo weekend",
       "eventi": [
         "Arisa",
         "Max Pezzali",
@@ -349,7 +349,7 @@
         "Suspiria in Concerto",
         "Attack On Titan - Beyond the Walls"
       ],
-      "conteggio": 159,
+      "conteggio": 160,
       "file": [
         "https://maxegon.github.io/showviewlens/social/2026-12-17/SHV_20261217_1800_CAR/01_gancio.jpg",
         "https://maxegon.github.io/showviewlens/social/2026-12-17/SHV_20261217_1800_CAR/02_dati.jpg",
@@ -363,7 +363,7 @@
           {
             "nome": "eventi nel post",
             "esito": "ok",
-            "dettaglio": "5 eventi verificati ok, 1 tolti, su 160 candidati"
+            "dettaglio": "5 eventi verificati ok, 1 tolti, su 161 candidati"
           },
           {
             "nome": "tolto «Live Lounge» sab 19/12",
@@ -380,7 +380,7 @@
         ]
       },
       "anteprima": {
-        "testo": "🎤 Questo weekend in Italia: 159 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Arisa · PalaUnical Arena · ven 18/12 · 21:00\n2. Max Pezzali · Vitrifrigo Arena · ven 18/12 · 21:00\n3. Cesare Cremonini · Unipol Forum · ven 18/12 · 21:00\n4. Suspiria in Concerto · Forum Music Village · ven 18/12 · 21:00\n5. Attack On Titan - Beyond the Walls · ChorusLife Arena · sab 19/12 · 20:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+        "testo": "🎤 Questo weekend in Italia: 160 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Arisa · PalaUnical Arena · ven 18/12 · 21:00\n2. Max Pezzali · Vitrifrigo Arena · ven 18/12 · 21:00\n3. Cesare Cremonini · Unipol Forum · ven 18/12 · 21:00\n4. Suspiria in Concerto · Forum Music Village · ven 18/12 · 21:00\n5. Attack On Titan - Beyond the Walls · ChorusLife Arena · sab 19/12 · 20:00\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
         "immagini": [
           "https://maxegon.github.io/showviewlens/social/2026-12-17/SHV_20261217_1800_CAR/01_gancio.jpg"
         ]
