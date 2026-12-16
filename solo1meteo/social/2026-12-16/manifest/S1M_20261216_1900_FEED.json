@@ -5,144 +5,14 @@
   "ora_pubblicazione": "2026-12-16 19:00",
   "data_evento": "2026-12-17",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w51&utm_content=S1M_20261216_1900_FEED",
-  "generato_il": "2026-12-15T20:02:24+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-16T06:32:12+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-16",
-  "tema": "clima",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "Nessun abbonamento, nessuna pubblicità. Per domani a Venezia 4 fonti su 7 indicano nuvoloso. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "S1 gancio: Domani a Venezia: nuvoloso per 4 fonti su 7 | S2 gratis: nessun abbonamento e nessuna pubblicità | S3 privacy: la posizione serve solo a chiedere la previsione | S4 screenshot: schermata Radar | S5 cta: Scarica gratis Solo1Meteo",
-  "immagini": [
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2a_temperature.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2b_temperature.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/3_pioggia.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png",
-    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
-  ],
-  "video_url": null,
-  "ig_media": [
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2a_temperature.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2b_temperature.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/3_pioggia.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png"
-    },
-    {
-      "media_type": "IMAGE",
-      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
-    }
-  ],
-  "fb_photos": [
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2a_temperature.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/2b_temperature.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/3_pioggia.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png"
-    },
-    {
-      "type": "url",
-      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
-    }
-  ],
-  "dati": {
-    "citta": "Venezia",
-    "data_label": "giovedì 17 dicembre",
-    "fonti_n": 7,
-    "fonti_elencate": 7,
-    "fonti_escluse": [],
-    "tmax_media": 8,
-    "tmax_min": 7,
-    "tmax_max": 10,
-    "tmin_media": 5,
-    "pioggia_media": 61,
-    "pioggia_min": 20,
-    "pioggia_max": 100,
-    "fonti_pioggia": 4,
-    "condizione": "nuvoloso",
-    "fonti_condizione": 4,
-    "giorno_piu_incerto": "sabato",
-    "scarto_tmax": 4,
-    "tmax_scarto_fonti": 3.0,
-    "tmax_disaccordo": false,
-    "pioggia_disaccordo": true,
-    "gancio_pioggia": "le fonti non sono d'accordo sulla pioggia, dal 20% al 100%"
-  },
-  "fonti": [
-    {
-      "fonte": "Open-Meteo",
-      "tmax": 8.7,
-      "pioggia": 65,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "OpenWeatherMap",
-      "tmax": 8.57,
-      "pioggia": 100,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "WeatherAPI",
-      "tmax": 8.3,
-      "pioggia": 72,
-      "pioggia_metodo": "orario"
-    },
-    {
-      "fonte": "MET Norway",
-      "tmax": 8.7,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "DWD",
-      "tmax": 6.9,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "7Timer!",
-      "tmax": 8,
-      "pioggia": null,
-      "pioggia_metodo": null
-    },
-    {
-      "fonte": "Tomorrow.io",
-      "tmax": 9.92,
-      "pioggia": 20,
-      "pioggia_metodo": "orario"
-    }
-  ],
+  "motivo_riserva": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post",
   "verifica": {
-    "esito": "ok",
+    "esito": "dubbio",
     "controlli": [
       {
         "nome": "backend",
@@ -152,7 +22,7 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-17 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-17 (minimo 6)"
       },
       {
         "nome": "freschezza",
@@ -172,7 +42,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 7-10° (scarto 3°), pioggia 20-100% (scarto 80) | disaccordo sulla pioggia: il gancio lo dice"
+        "dettaglio": "massime 7-11° (scarto 4°), pioggia 40-100% (scarto 60) | disaccordo sulla pioggia: il gancio lo dice"
       },
       {
         "nome": "giorno",
@@ -181,8 +51,8 @@
       },
       {
         "nome": "allerte",
-        "esito": "ok",
-        "dettaglio": "nessuna allerta meteo attiva per il giorno (WeatherAPI)"
+        "esito": "dubbio",
+        "dettaglio": "allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
       },
       {
         "nome": "posizione",
@@ -197,16 +67,78 @@
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-15T20:02:31+01:00",
-  "citta_usata": "Venezia",
+  "tentativi": [
+    {
+      "citta": "Venezia",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Roma",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Milano",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    },
+    {
+      "citta": "Napoli",
+      "esito": "verifica",
+      "motivo": "allerte: allerta meteo attiva (Giallo Nebbia Allerta; Giallo Nebbia Allerta; Giallo Nebbia Allerta) e nessun ente citato nel post"
+    }
+  ],
+  "testo_finale": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "post di riserva (allerta meteo)",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png",
+    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png",
+    "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
+  ],
+  "video_url": null,
+  "riserva": true,
+  "ig_media": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png"
+    },
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
+    }
+  ],
+  "fb_photos": [
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png"
+    },
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/4_screenshot.png"
+    },
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/5_cta.png"
+    }
+  ],
   "anteprima": {
-    "testo": "Nessun abbonamento, nessuna pubblicità. Per domani a Venezia 4 fonti su 7 indicano nuvoloso. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+    "testo": "Come funziona Solo1Meteo: per ogni giorno mette accanto le previsioni di 8 fonti meteo e ne calcola la media, con il numero di fonti sempre in vista. Verde quando le fonti sono d'accordo, giallo o rosso quando divergono. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-16/S1M_20261216_1900_FEED/1_copertina.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
