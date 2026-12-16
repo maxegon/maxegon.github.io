@@ -1,0 +1,91 @@
+{
+ "data_evento": "2026-12-17",
+ "data_lunga": "Giovedì 17 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 2,
+ "eventi": [
+  {
+   "data": "2026-12-17",
+   "ora": "18:25",
+   "titolo": "Salto con gli sci: Coppa del Mondo 2026/27 - Titisee-Neustadt gara 3",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "20:00",
+   "titolo": "Fenerbahce – Maccabi Tel Aviv",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "20:45",
+   "titolo": "Real Madrid – Valencia",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Sky Sport Mix"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "21:00",
+   "titolo": "Ajax – Getafe",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 254"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "21:00",
+   "titolo": "Atalanta – Mjallby AIF",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 252",
+    "Sky Sport 4K"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "21:00",
+   "titolo": "FC Lugano – St. Truiden",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "21:00",
+   "titolo": "Monaco – Lincoln Red Imps FC",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 255"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "21:00",
+   "titolo": "Panathinaikos – Brighton",
+   "competizione": "Conference League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 253",
+    "Sky Sport Calcio"
+   ]
+  }
+ ]
+}
