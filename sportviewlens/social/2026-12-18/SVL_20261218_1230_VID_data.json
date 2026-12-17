@@ -1,0 +1,42 @@
+{
+ "data_evento": "2026-12-18",
+ "data_lunga": "Venerdì 18 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-18",
+   "ora": "18:30",
+   "titolo": "Anadolu Efes – Olimpia Milano",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "18:30",
+   "titolo": "Frosinone – Lazio",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 4K",
+    "Sky Sport 251"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "20:30",
+   "titolo": "Bayern München – Werder Bremen",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport"
+   ]
+  }
+ ]
+}

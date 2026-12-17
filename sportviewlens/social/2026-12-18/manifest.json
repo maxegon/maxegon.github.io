@@ -1,0 +1,480 @@
+{
+ "generato": "2026-12-17T19:02:02+00:00",
+ "data_pubblicazione": "2026-12-18",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261218_1230_VID",
+   "Formato": "Video",
+   "Piattaforma": "Instagram / FB + TikTok",
+   "Ora": "12:30",
+   "Categoria": "stasera_tv",
+   "Data_Evento": "2026-12-18",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261218_1230_VID",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "3 eventi verificati ok, 7 tolti, su 10 candidati dell'app"
+     },
+     {
+      "nome": "tolto «Telstar – Willem II» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Hellas Verona – Cremonese» 20:30",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 20:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Barcelona – Virtus Bologna» 20:45",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: Sky Sport Basket (solo tv_rights); Sky Sport Uno (solo tv_rights); NOW (solo tv_rights); orario 20:45 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Lecce – Inter» 20:45",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 20:45 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Bayonne – Angers» 20:45",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (nessuna fonte); orario 20:45 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Feldi Eboli - Benevento» 20:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per futsal / «Serie A Futsal»; nessun canale con due fonti: Sky Sport 257 (solo palinsesto); orario 20:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «DeMoor v Arlovski: DeMoor vs. Arlovski» 23:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per boxing / «DeMoor v Arlovski»; nessun canale con due fonti: DAZN (nessuna fonte); orario 23:00 non confrontabile col palinsesto"
+     }
+    ],
+    "fonti": [
+     "https://sport.sky.it/basket",
+     "supabase:tv_epg_cache?date=eq.2026-12-18",
+     "supabase:tv_rights?active=eq.true",
+     "https://sport.sky.it/calcio"
+    ]
+   },
+   "tema": "ambra",
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "🎬 Sport in TV stasera: 3 dirette\n\n• 18:30 Anadolu Efes – Olimpia Milano · Sky Sport Uno, Sky Sport Basket\n• 18:30 Frosinone – Lazio · Sky Sport Calcio, Sky Sport 4K\n• 20:30 Bayern München – Werder Bremen · Sky Sport Arena, Sky Sport\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+   "eventi": [
+    "Anadolu Efes – Olimpia Milano",
+    "Frosinone – Lazio",
+    "Bayern München – Werder Bremen"
+   ],
+   "conteggio": 3,
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/video.mp4",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/frames/v1_gancio.png"
+   ],
+   "anteprima": {
+    "testo": "🎬 Sport in TV stasera: 3 dirette\n\n• 18:30 Anadolu Efes – Olimpia Milano · Sky Sport Uno, Sky Sport Basket\n• 18:30 Frosinone – Lazio · Sky Sport Calcio, Sky Sport 4K\n• 20:30 Bayern München – Werder Bremen · Sky Sport Arena, Sky Sport\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/frames/v1_gancio.png"
+    ]
+   },
+   "id": "SVL_20261218_1230_VID",
+   "stato": "PRONTO",
+   "formato": "Video",
+   "piattaforma": "Instagram / FB + TikTok",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=stasera_tv&utm_content=SVL_20261218_1230_VID",
+   "pubblica_alle": "2026-12-18T12:30+01:00",
+   "testo_finale": "🎬 Sport in TV stasera: 3 dirette\n\n• 18:30 Anadolu Efes – Olimpia Milano · Sky Sport Uno, Sky Sport Basket\n• 18:30 Frosinone – Lazio · Sky Sport Calcio, Sky Sport 4K\n• 20:30 Bayern München – Werder Bremen · Sky Sport Arena, Sky Sport\n\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV",
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/video.mp4"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/frames/v1_gancio.png"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/video.mp4"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/frames/v1_gancio.png"
+    }
+   ],
+   "slot": "SVL_20261218_1230_VID",
+   "ora_pubblicazione": "2026-12-18 12:30",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/video.mp4",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1230_VID/frames/v1_gancio.png"
+   ]
+  },
+  {
+   "Giorno_Slot": "SVL_20261218_1300_CAR",
+   "Formato": "Carosello",
+   "Piattaforma": "Instagram / FB",
+   "Ora": "13:00",
+   "Categoria": "weekend_sportivo",
+   "Data_Evento": "2026-12-19",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=carosello&utm_campaign=weekend&utm_content=SVL_20261218_1300_CAR",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "24 eventi verificati ok, 57 tolti, su 81 candidati dell'app"
+     },
+     {
+      "nome": "tolto «St. Moritz (SUI): Super G femminile» 10:20",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai 2 (solo palinsesto); Eurosport (solo palinsesto); DAZN (nessuna fonte); orario 10:20 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Ciclocross: Coppa del Mondo 2026/27 - » 13:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (nessuna fonte); Eurosport 5 (nessuna fonte); Eurosport (nessuna fonte); DAZN (nessuna fonte); orario 13:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Sevilla – Racing Santander» 14:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Sassuolo – Parma» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Benevento – Pisa» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Carrarese – Avellino» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Juve Stabia – Mantova» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Vicenza Virtus – Sudtirol» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Padova – Cesena» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Ciclocross: Coppa del Mondo 2026/27 - » 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (nessuna fonte); Eurosport 4 (nessuna fonte); Eurosport 5 (nessuna fonte); Eurosport (nessuna fonte); Rai Sport (nessuna fonte); DAZN (nessuna fonte); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Valencia – Espanyol» 16:15",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:15 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Excelsior – AZ Alkmaar» 16:30",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:30 non confrontabile col palinsesto"
+     }
+    ],
+    "fonti": [
+     "https://www.eurosport.it/sci-alpino/",
+     "supabase:tv_epg_cache?date=eq.2026-12-19",
+     "supabase:tv_rights?active=eq.true",
+     "https://www.raiplay.it/dirette/raisport",
+     "https://sport.sky.it/calcio",
+     "https://sport.sky.it/rugby",
+     "supabase:tv_epg_cache?date=eq.2026-12-20",
+     "https://www.dazn.com/it-IT/home",
+     "https://sport.sky.it/basket",
+     "https://sport.sky.it/nba"
+    ]
+   },
+   "tema": "notte",
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "📅 Sport in TV nel weekend\n\nSabato 19 dicembre:\n• 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\nDomenica 20 dicembre:\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\n• 15:00 Brighton – Ipswich · Sky Sport Calcio, Sky Sport\n\nSalva il post e attiva le notifiche: SportViewLens ti avvisa 30 minuti prima degli eventi che segui.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #WeekendSportivo",
+   "eventi": [
+    "FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross",
+    "FIS Sci alpino Coppa del Mondo: Val Gardena, Uomini: Discesa libera",
+    "Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile",
+    "Brentford – Newcastle",
+    "FIS Salto con gli sci Coppa del Mondo: Engelberg: Donne HS 140",
+    "Bayer Leverkusen – Eintracht Frankfurt",
+    "FIS Salto con gli sci Coppa del Mondo: Engelberg: uomini HS 140",
+    "Bournemouth – Coventry",
+    "Leeds – Fulham",
+    "Manchester City – Hull City",
+    "Liverpool – Tottenham",
+    "Zebre - Benetton Rugby",
+    "Alta Badia (ITA): Slalom Gigante maschile 1a manche",
+    "Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche",
+    "Torino – Cagliari",
+    "Brighton – Ipswich",
+    "Nottingham Forest – Everton",
+    "Sunderland – Crystal Palace",
+    "Umana Reyer Venezia – EA7 Emporio Armani Olimpia Milano",
+    "Arsenal – Manchester United",
+    "Union Berlin – 1899 Hoffenheim",
+    "Genoa – Udinese",
+    "FC Schalke 04 – Borussia Mönchengladbach",
+    "Toronto Raptors – Houston Rockets"
+   ],
+   "conteggio": 24,
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/01_copertina.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/02_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/03_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/04_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/05_screenshot.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/06_cta.png"
+   ],
+   "anteprima": {
+    "testo": "📅 Sport in TV nel weekend\n\nSabato 19 dicembre:\n• 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\nDomenica 20 dicembre:\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\n• 15:00 Brighton – Ipswich · Sky Sport Calcio, Sky Sport\n\nSalva il post e attiva le notifiche: SportViewLens ti avvisa 30 minuti prima degli eventi che segui.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #WeekendSportivo",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/01_copertina.png"
+    ]
+   },
+   "id": "SVL_20261218_1300_CAR",
+   "stato": "PRONTO",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=carosello&utm_campaign=weekend&utm_content=SVL_20261218_1300_CAR",
+   "pubblica_alle": "2026-12-18T13:00+01:00",
+   "testo_finale": "📅 Sport in TV nel weekend\n\nSabato 19 dicembre:\n• 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\nDomenica 20 dicembre:\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\n• 15:00 Brighton – Ipswich · Sky Sport Calcio, Sky Sport\n\nSalva il post e attiva le notifiche: SportViewLens ti avvisa 30 minuti prima degli eventi che segui.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #WeekendSportivo",
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/01_copertina.png"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/02_dati.png"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/03_dati.png"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/04_dati.png"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/05_screenshot.png"
+    },
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/06_cta.png"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/01_copertina.png"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/02_dati.png"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/03_dati.png"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/04_dati.png"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/05_screenshot.png"
+    },
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/06_cta.png"
+    }
+   ],
+   "slot": "SVL_20261218_1300_CAR",
+   "ora_pubblicazione": "2026-12-18 13:00",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/01_copertina.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/02_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/03_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/04_dati.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/05_screenshot.png",
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1300_CAR/06_cta.png"
+   ]
+  },
+  {
+   "Giorno_Slot": "SVL_20261218_1830_STO",
+   "Formato": "Storia",
+   "Piattaforma": "Instagram / FB Stories",
+   "Ora": "18:30",
+   "Categoria": "weekend_sportivo",
+   "Data_Evento": "2026-12-19",
+   "UTM": "",
+   "note": [],
+   "verifica": {
+    "esito": "dubbio",
+    "controlli": [
+     {
+      "nome": "eventi nel post",
+      "esito": "ok",
+      "dettaglio": "24 eventi verificati ok, 57 tolti, su 81 candidati dell'app"
+     },
+     {
+      "nome": "tolto «St. Moritz (SUI): Super G femminile» 10:20",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai 2 (solo palinsesto); Eurosport (solo palinsesto); DAZN (nessuna fonte); orario 10:20 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Ciclocross: Coppa del Mondo 2026/27 - » 13:30",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (nessuna fonte); Eurosport 5 (nessuna fonte); Eurosport (nessuna fonte); DAZN (nessuna fonte); orario 13:30 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Sevilla – Racing Santander» 14:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Sassuolo – Parma» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Benevento – Pisa» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Carrarese – Avellino» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Juve Stabia – Mantova» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Vicenza Virtus – Sudtirol» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Padova – Cesena» 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); Amazon Prime Video (solo tv_rights); OneFootball (solo tv_rights); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Ciclocross: Coppa del Mondo 2026/27 - » 15:00",
+      "esito": "dubbio",
+      "dettaglio": "nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 3 (nessuna fonte); Eurosport 4 (nessuna fonte); Eurosport 5 (nessuna fonte); Eurosport (nessuna fonte); Rai Sport (nessuna fonte); DAZN (nessuna fonte); orario 15:00 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Valencia – Espanyol» 16:15",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:15 non confrontabile col palinsesto"
+     },
+     {
+      "nome": "tolto «Excelsior – AZ Alkmaar» 16:30",
+      "esito": "dubbio",
+      "dettaglio": "nessun canale con due fonti: DAZN (solo tv_rights); orario 16:30 non confrontabile col palinsesto"
+     }
+    ],
+    "fonti": [
+     "https://www.eurosport.it/sci-alpino/",
+     "supabase:tv_epg_cache?date=eq.2026-12-19",
+     "supabase:tv_rights?active=eq.true",
+     "https://www.raiplay.it/dirette/raisport",
+     "https://sport.sky.it/calcio",
+     "https://sport.sky.it/rugby",
+     "supabase:tv_epg_cache?date=eq.2026-12-20",
+     "https://www.dazn.com/it-IT/home",
+     "https://sport.sky.it/basket",
+     "https://sport.sky.it/nba"
+    ]
+   },
+   "tema": "ambra",
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Sport in TV nel weekend: 24 dirette scelte. • 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+   "eventi": [
+    "FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross",
+    "FIS Sci alpino Coppa del Mondo: Val Gardena, Uomini: Discesa libera",
+    "Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile",
+    "Brentford – Newcastle",
+    "FIS Salto con gli sci Coppa del Mondo: Engelberg: Donne HS 140",
+    "Bayer Leverkusen – Eintracht Frankfurt",
+    "FIS Salto con gli sci Coppa del Mondo: Engelberg: uomini HS 140",
+    "Bournemouth – Coventry",
+    "Leeds – Fulham",
+    "Manchester City – Hull City",
+    "Liverpool – Tottenham",
+    "Zebre - Benetton Rugby",
+    "Alta Badia (ITA): Slalom Gigante maschile 1a manche",
+    "Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche",
+    "Torino – Cagliari",
+    "Brighton – Ipswich",
+    "Nottingham Forest – Everton",
+    "Sunderland – Crystal Palace",
+    "Umana Reyer Venezia – EA7 Emporio Armani Olimpia Milano",
+    "Arsenal – Manchester United",
+    "Union Berlin – 1899 Hoffenheim",
+    "Genoa – Udinese",
+    "FC Schalke 04 – Borussia Mönchengladbach",
+    "Toronto Raptors – Houston Rockets"
+   ],
+   "conteggio": 24,
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1830_STO/story.jpg"
+   ],
+   "anteprima": {
+    "testo": "Sport in TV nel weekend: 24 dirette scelte. • 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1830_STO/story.jpg"
+    ]
+   },
+   "id": "SVL_20261218_1830_STO",
+   "stato": "PRONTO",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "utm": "",
+   "pubblica_alle": "2026-12-18T18:30+01:00",
+   "testo_finale": "Sport in TV nel weekend: 24 dirette scelte. • 10:05 FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross · Eurosport 3\n• 13:30 Brentford – Newcastle · Sky Sport Uno, Sky Sport 4K\n• 14:30 Zebre - Benetton Rugby · Sky Sport Arena\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2\n• 15:00 Torino – Cagliari · DAZN\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.",
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1830_STO/story.jpg"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1830_STO/story.jpg"
+    }
+   ],
+   "slot": "SVL_20261218_1830_STO",
+   "ora_pubblicazione": "2026-12-18 18:30",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-18/SVL_20261218_1830_STO/story.jpg"
+   ]
+  }
+ ]
+}

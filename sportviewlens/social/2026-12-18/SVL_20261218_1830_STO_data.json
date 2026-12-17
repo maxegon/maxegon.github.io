@@ -1,0 +1,274 @@
+{
+ "data_evento": "2026-12-19",
+ "data_lunga": "Sabato 19 dicembre",
+ "categoria": "weekend_sportivo",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-19",
+   "ora": "10:05",
+   "titolo": "FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 3"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "11:45",
+   "titolo": "FIS Sci alpino Coppa del Mondo: Val Gardena, Uomini: Discesa libera",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport",
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "13:00",
+   "titolo": "Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport",
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "13:30",
+   "titolo": "Brentford – Newcastle",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "14:00",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Engelberg: Donne HS 140",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "15:30",
+   "titolo": "Bayer Leverkusen – Eintracht Frankfurt",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "15:50",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Engelberg: uomini HS 140",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Bournemouth – Coventry",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Leeds – Fulham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Manchester City – Hull City",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "18:30",
+   "titolo": "Liverpool – Tottenham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "14:30",
+   "titolo": "Zebre - Benetton Rugby",
+   "competizione": "United Rugby Championship",
+   "sport": "rugby",
+   "canali": [
+    "Sky Sport Arena"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "10:30",
+   "titolo": "Alta Badia (ITA): Slalom Gigante maschile 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "13:25",
+   "titolo": "Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Rai 2"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Torino – Cagliari",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Brighton – Ipswich",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Nottingham Forest – Everton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Sunderland – Crystal Palace",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "16:00",
+   "titolo": "Umana Reyer Venezia – EA7 Emporio Armani Olimpia Milano",
+   "competizione": "Serie A Basket",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Cielo"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "17:30",
+   "titolo": "Arsenal – Manchester United",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "17:30",
+   "titolo": "Union Berlin – 1899 Hoffenheim",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "titolo": "Genoa – Udinese",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 4K",
+    "Sky Sport 251"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "19:30",
+   "titolo": "FC Schalke 04 – Borussia Mönchengladbach",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "21:30",
+   "titolo": "Toronto Raptors – Houston Rockets",
+   "competizione": "NBA",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Sky Sport Uno"
+   ]
+  }
+ ]
+}
