@@ -5,14 +5,14 @@
   "ora_pubblicazione": "2026-12-18 18:30",
   "data_evento": "2026-12-19",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w51&utm_content=S1M_20261218_1830_FEED",
-  "generato_il": "2026-12-17T20:03:00+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-18T06:32:43+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-18",
   "tema": "cielo",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "Il weekend a Palermo, fonte per fonte. Sabato massima media 18°, pioggia 23%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "S1 gancio: Sabato a Palermo: 18°, pioggia 23% | S2 confronto: massime da 17° a 20° tra 7 fonti | S3 pioggia: tra 0% e 27% secondo 4 fonti | S4 screenshot: schermata Previsioni | S5 cta: Scarica gratis Solo1Meteo",
+  "testo_finale": "Il weekend a Palermo, fonte per fonte. Sabato massima media 19° (le fonti non sono d'accordo: da 16° a 23°), pioggia 5%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "S1 gancio: Sabato a Palermo: 19°, pioggia 5% | S2 confronto: massime da 16° a 23° tra 8 fonti | S3 pioggia: tra 0% e 26% secondo 5 fonti | S4 screenshot: schermata Previsioni | S5 cta: Scarica gratis Solo1Meteo",
   "immagini": [
     "https://maxegon.github.io/solo1meteo/social/2026-12-18/S1M_20261218_1830_FEED/1_copertina.png",
     "https://maxegon.github.io/solo1meteo/social/2026-12-18/S1M_20261218_1830_FEED/2a_temperature.png",
@@ -77,43 +77,43 @@
   "dati": {
     "citta": "Palermo",
     "data_label": "sabato 19 dicembre",
-    "fonti_n": 7,
-    "fonti_elencate": 7,
+    "fonti_n": 8,
+    "fonti_elencate": 8,
     "fonti_escluse": [],
-    "tmax_media": 18,
-    "tmax_min": 17,
-    "tmax_max": 20,
-    "tmin_media": 14,
-    "pioggia_media": 23,
+    "tmax_media": 19,
+    "tmax_min": 16,
+    "tmax_max": 23,
+    "tmin_media": 13,
+    "pioggia_media": 5,
     "pioggia_min": 0,
-    "pioggia_max": 27,
-    "fonti_pioggia": 4,
-    "condizione": "sereno",
-    "fonti_condizione": 4,
-    "giorno_piu_incerto": "lunedì",
-    "scarto_tmax": 5,
-    "tmax_scarto_fonti": 3.8,
-    "tmax_disaccordo": false,
+    "pioggia_max": 26,
+    "fonti_pioggia": 5,
+    "condizione": "nuvoloso",
+    "fonti_condizione": 5,
+    "giorno_piu_incerto": "sabato",
+    "scarto_tmax": 7,
+    "tmax_scarto_fonti": 6.5,
+    "tmax_disaccordo": true,
     "pioggia_disaccordo": false,
-    "gancio_pioggia": "pioggia 23%"
+    "gancio_pioggia": "pioggia 5%"
   },
   "fonti": [
     {
       "fonte": "Open-Meteo",
-      "tmax": 20.4,
+      "tmax": 19.8,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "OpenWeatherMap",
-      "tmax": 18.07,
-      "pioggia": 20,
+      "tmax": 23.02,
+      "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "WeatherAPI",
       "tmax": 18.3,
-      "pioggia": 27,
+      "pioggia": 26,
       "pioggia_metodo": "orario"
     },
     {
@@ -124,19 +124,25 @@
     },
     {
       "fonte": "DWD",
-      "tmax": 19.2,
+      "tmax": 19.3,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
+      "fonte": "Visual Crossing",
+      "tmax": 18,
+      "pioggia": 0,
+      "pioggia_metodo": "orario"
+    },
+    {
       "fonte": "7Timer!",
-      "tmax": 17,
+      "tmax": 18,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "Tomorrow.io",
-      "tmax": 16.64,
+      "tmax": 16.48,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     }
@@ -152,12 +158,12 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-19 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-19 (minimo 6)"
       },
       {
         "nome": "fonti_pioggia",
         "esito": "ok",
-        "dettaglio": "4 fonti con il dato di pioggia (minimo 3)"
+        "dettaglio": "5 fonti con il dato di pioggia (minimo 3)"
       },
       {
         "nome": "freschezza",
@@ -177,7 +183,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 17-20° (scarto 3°), pioggia 0-27% (scarto 27)"
+        "dettaglio": "massime 16-23° (scarto 7°), pioggia 0-26% (scarto 26) | disaccordo sulle massime: il gancio mostra l'intervallo"
       },
       {
         "nome": "giorno",
@@ -202,16 +208,48 @@
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-17T20:03:01+01:00",
+  "scaricato_il": "2026-12-18T06:32:45+01:00",
   "citta_usata": "Palermo",
   "anteprima": {
-    "testo": "Il weekend a Palermo, fonte per fonte. Sabato massima media 18°, pioggia 23%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
+    "testo": "Il weekend a Palermo, fonte per fonte. Sabato massima media 19° (le fonti non sono d'accordo: da 16° a 23°), pioggia 5%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-18/S1M_20261218_1830_FEED/1_copertina.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "cambiata",
+    "motivo": "condizione: sereno -> nuvoloso",
+    "prima": {
+      "stato": "MEDIA_PRONTA",
+      "dati": {
+        "citta": "Palermo",
+        "data_label": "sabato 19 dicembre",
+        "fonti_n": 7,
+        "fonti_elencate": 7,
+        "fonti_escluse": [],
+        "tmax_media": 18,
+        "tmax_min": 17,
+        "tmax_max": 20,
+        "tmin_media": 14,
+        "pioggia_media": 23,
+        "pioggia_min": 0,
+        "pioggia_max": 27,
+        "fonti_pioggia": 4,
+        "condizione": "sereno",
+        "fonti_condizione": 4,
+        "giorno_piu_incerto": "lunedì",
+        "scarto_tmax": 5,
+        "tmax_scarto_fonti": 3.8,
+        "tmax_disaccordo": false,
+        "pioggia_disaccordo": false,
+        "gancio_pioggia": "pioggia 23%"
+      },
+      "generato_il": "2026-12-17T20:03:00+01:00"
+    }
   }
 }
