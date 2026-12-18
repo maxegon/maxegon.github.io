@@ -11,7 +11,7 @@
    "decisione": null,
    "alle": "",
    "correzioni": [],
-   "messaggio_id": 1077
+   "messaggio_id": 1085
   }
  },
  "messaggi": {
@@ -21,9 +21,16 @@
     "S1M_20261218_1830_FEED"
    ],
    "base": "<b>18:30 · Carosello · Instagram / FB</b>\nID <code>S1M_20261218_1830_FEED</code>\n✅ Verifica ok · 8 fonti\n<pre>Il weekend a Palermo, fonte per fonte. Sabato massima media 18°, pioggia 23%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "1085": {
+   "chat_id": "1614787945",
+   "righe": [
+    "S1M_20261218_1830_FEED"
+   ],
+   "base": "🔄 Dati cambiati dalla sera (ora definitivi): condizione: sereno -&gt; nuvoloso. Il post esce con i dati freschi; conferma o salta.\n<b>18:30 · Carosello · Instagram / FB</b>\nID <code>S1M_20261218_1830_FEED</code>\n✅ Verifica ok · 9 fonti\n<pre>Il weekend a Palermo, fonte per fonte. Sabato massima media 19° (le fonti non sono d&#x27;accordo: da 16° a 23°), pioggia 5%. Quando le fonti divergono, ricontrolla sabato mattina. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
   }
  },
  "ultimo_update_id": null,
- "anteprima_inviata_il": "2026-12-17T20:03:41+01:00",
- "provvisorio": true
+ "anteprima_inviata_il": "2026-12-18T06:33:16+01:00",
+ "provvisorio": false
 }
