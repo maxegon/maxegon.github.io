@@ -1,0 +1,161 @@
+{
+ "data_evento": "2026-12-19",
+ "data_lunga": "Sabato 19 dicembre",
+ "categoria": "oggi_in_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-12-19",
+   "ora": "10:05",
+   "titolo": "FIS Sci Freestyle Coppa del Mondo: San Candido: Ski Cross",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 3"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "11:50",
+   "titolo": "Val Gardena (ITA): Discesa maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Rai 2",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "13:00",
+   "titolo": "Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Rai 2",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "13:30",
+   "titolo": "Brentford – Newcastle",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 4K",
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "14:00",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Engelberg: Donne HS 140",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "15:30",
+   "titolo": "Bayer Leverkusen – Eintracht Frankfurt",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Mix",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "15:50",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Engelberg: uomini HS 140",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Bournemouth – Coventry",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Max",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Leeds – Fulham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "16:00",
+   "titolo": "Manchester City – Hull City",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "18:00",
+   "titolo": "AC Milan – Como",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "18:30",
+   "titolo": "Liverpool – Tottenham",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "20:30",
+   "titolo": "Brescia W – Chieri '76 W",
+   "competizione": "Superlega Volley Femminile",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "14:30",
+   "titolo": "Zebre – Benetton",
+   "competizione": "United Rugby Championship",
+   "sport": "rugby",
+   "canali": [
+    "Sky Sport Arena"
+   ]
+  }
+ ]
+}
