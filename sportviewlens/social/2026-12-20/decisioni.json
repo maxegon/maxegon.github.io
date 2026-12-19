@@ -1,0 +1,47 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-20",
+ "righe": {
+  "SVL_20261220_1000_CAR": {
+   "pubblica_alle": "2026-12-20T10:00:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261220_1000_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 842
+  },
+  "SVL_20261220_1100_STO": {
+   "pubblica_alle": "2026-12-20T11:00:00+01:00",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "sempreverde": false,
+   "chiave": "SVL_20261220_1100_STO",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 844
+  }
+ },
+ "messaggi": {
+  "842": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261220_1000_CAR"
+   ],
+   "base": "<b>10:00 · Carosello · Instagram / FB</b>\nID <code>SVL_20261220_1000_CAR</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «St. Moritz (SUI): Slalom Gigante femmi» 09:30: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai 2 (solo palinsesto); Eurosport (solo palinsesto); DA\n  • tolto «NEC Nijmegen – ADO Den Haag» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Fiorentina – Bologna» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «St. Moritz (SUI): Slalom Gigante femmi» 12:30: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai Sport (solo palinsesto); Rai 2 (solo palinsesto); Eu\n  • tolto «Ciclocross. Coppa del Mondo Koksijde -» 13:30: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 5 (solo\n  • tolto «Rayo Vallecano – Malaga» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>📺 Il palinsesto sportivo di oggi: 20 dirette\n\n• 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2, Eurosport\n• 15:00 Torino – Cagliari · DAZN\n• 15:00 Brighton – Ipswich · Sky Sport Calcio, Sky Sport\n• 16:00 Venezia – Olimpia Milano · Sky Sport Basket, Cielo\n• 16:00 Trentino – Cuneo Volley · DAZN, VBTV\n\nCerca la tua squadra e scegli le tue piattaforme in SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #OggiInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "844": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261220_1100_STO"
+   ],
+   "base": "<b>11:00 · Storia · Instagram / FB Stories</b>\nID <code>SVL_20261220_1100_STO</code>\n⚠️ Verifica ok · 9 fonti, tolti perché incerti:\n  • tolto «St. Moritz (SUI): Slalom Gigante femmi» 09:30: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai 2 (solo palinsesto); Eurosport (solo palinsesto); DA\n  • tolto «NEC Nijmegen – ADO Den Haag» 12:15: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:15 non confrontabile col palinsesto\n  • tolto «Fiorentina – Bologna» 12:30: nessun canale con due fonti: DAZN (solo tv_rights); orario 12:30 non confrontabile col palinsesto\n  • tolto «St. Moritz (SUI): Slalom Gigante femmi» 12:30: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai Sport (solo palinsesto); Rai 2 (solo palinsesto); Eu\n  • tolto «Ciclocross. Coppa del Mondo Koksijde -» 13:30: nessuna riga di tv_rights per cycling / «Coppa del Mondo»; nessun canale con due fonti: RaiPlay Sport 1 (solo palinsesto); Eurosport 5 (solo\n  • tolto «Rayo Vallecano – Malaga» 14:00: nessun canale con due fonti: DAZN (solo tv_rights); orario 14:00 non confrontabile col palinsesto\n  • … altri 6\n<pre>Il palinsesto di oggi: 20 dirette. • 10:30 Alta Badia (ITA): Slalom Gigante maschile 1a manche · Rai 2, Eurosport\n• 15:00 Torino – Cagliari · DAZN\n• 15:00 Brighton – Ipswich · Sky Sport Calcio, Sky Sport\n• 16:00 Venezia – Olimpia Milano · Sky Sport Basket, Cielo\n• 16:00 Trentino – Cuneo Volley · DAZN, VBTV\nCerca «SportViewLens» su App Store e Google Play.\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-19T20:03:10+01:00",
+ "provvisorio": false
+}
