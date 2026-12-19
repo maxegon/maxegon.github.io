@@ -1,0 +1,323 @@
+{
+  "data": "2026-12-20",
+  "generato_il": "2026-12-19T19:02:25+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261220_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "opera+danza",
+      "pubblica_alle": "2026-12-20T18:00:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "Tosca",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Russian Classical Ballet – Romeo e Giulietta",
+          "senza biglietteria online"
+        ],
+        [
+          "Dicembre al Lirico",
+          "senza biglietteria online"
+        ],
+        [
+          "Lo Schiaccianoci",
+          "senza biglietteria online"
+        ],
+        [
+          "Dicembre al Lirico",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 45,
+      "verifica_eventi": [
+        {
+          "evento": "Natale in Danza",
+          "data": "2026-12-21",
+          "ora": "19:30",
+          "citta": "Ancona",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 19:30, ANCONA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/natale-in-danza/328555"
+          ]
+        },
+        {
+          "evento": "Lo Schiaccianoci",
+          "data": "2026-12-21",
+          "ora": "20:00",
+          "citta": "Torino",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 20:00, TORINO)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "8 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/lo-schiaccianoci/307845"
+          ]
+        },
+        {
+          "evento": "Lif / Love Parade",
+          "data": "2026-12-21",
+          "ora": "20:30",
+          "citta": "Milazzo",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 20:30, MILAZZO)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/lif-love-parade/325555"
+          ]
+        },
+        {
+          "evento": "Schiaccianoci",
+          "data": "2026-12-21",
+          "ora": "20:45",
+          "citta": "Torino",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": true,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:45"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "8 date della produzione, nessuna anomalia in testa alla serie"
+            },
+            {
+              "nome": "conferma",
+              "esito": "ok",
+              "dettaglio": "stessa produzione e stesso giorno su due biglietterie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/roma-city-ballet-company-lo-schiaccianoci-compagnia-roma-city-ballet-teatro-alfieri-21758527/"
+          ]
+        },
+        {
+          "evento": "Voci D'Italia — An Enveloping Opera Night",
+          "data": "2026-12-21",
+          "ora": "20:30",
+          "citta": "Firenze",
+          "fonte": "vivaticket",
+          "esito": "ko",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ko",
+              "dettaglio": "la replica del 2026-12-21 20:30 non e sulla pagina (https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14211222&tcode=vt0021949)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "37 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14211222&tcode=vt0021949"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎼 La prossima settimana tra opera e balletto: 22 serate in ShowViewLens.\n\n1. Natale in Danza · Teatro Panettone · lun 21/12 · 19:30\n2. Lo Schiaccianoci · Teatro Regio · lun 21/12 · 20:00\n3. Lif / Love Parade · Teatro Trifiletti · lun 21/12 · 20:30\n4. Schiaccianoci · Teatro Alfieri · lun 21/12 · 20:45\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+      "titolo_slide": "Opera e balletto: 22 serate la prossima settimana",
+      "eventi": [
+        "Natale in Danza",
+        "Lo Schiaccianoci",
+        "Lif / Love Parade",
+        "Schiaccianoci"
+      ],
+      "conteggio": 22,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/03_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/04_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261220_1800_CAR",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 23 candidati, 1 confermati da due biglietterie"
+          },
+          {
+            "nome": "tolto «Voci D'Italia — An Enveloping Opera…» lun 21/12",
+            "esito": "ko",
+            "dettaglio": "la replica del 2026-12-21 20:30 non e sulla pagina (https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14211222&tcode=vt0021949)"
+          }
+        ],
+        "fonti": [
+          "https://www.vivaticket.com/it/ticket/natale-in-danza/328555",
+          "https://www.vivaticket.com/it/ticket/lo-schiaccianoci/307845",
+          "https://www.vivaticket.com/it/ticket/lif-love-parade/325555",
+          "https://www.ticketone.it/event/roma-city-ballet-company-lo-schiaccianoci-compagnia-roma-city-ballet-teatro-alfieri-21758527/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎼 La prossima settimana tra opera e balletto: 22 serate in ShowViewLens.\n\n1. Natale in Danza · Teatro Panettone · lun 21/12 · 19:30\n2. Lo Schiaccianoci · Teatro Regio · lun 21/12 · 20:00\n3. Lif / Love Parade · Teatro Trifiletti · lun 21/12 · 20:30\n4. Schiaccianoci · Teatro Alfieri · lun 21/12 · 20:45\n\nSalva il post e scegli la tua serata. Su ShowViewLens c’è il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #OperaLirica #Balletto #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/03_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/04_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/03_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/04_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261220_1800_CAR",
+      "ora_pubblicazione": "2026-12-20 18:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/03_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-20/SHV_20261220_1800_CAR/04_cta.jpg"
+      ]
+    }
+  ]
+}
