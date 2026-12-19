@@ -1,0 +1,227 @@
+{
+ "data_evento": "2026-12-20",
+ "data_lunga": "Domenica 20 dicembre",
+ "categoria": "oggi_in_tv",
+ "tema": 0,
+ "eventi": [
+  {
+   "data": "2026-12-20",
+   "ora": "10:30",
+   "titolo": "Alta Badia (ITA): Slalom Gigante maschile 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai 2",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "12:15",
+   "titolo": "FIS Sci alpino Coppa del Mondo",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "13:25",
+   "titolo": "Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Rai 2",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Torino – Cagliari",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "DAZN"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Brighton – Ipswich",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Nottingham Forest – Everton",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 4K",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:00",
+   "titolo": "Sunderland – Crystal Palace",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "15:45",
+   "titolo": "FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "16:00",
+   "titolo": "Venezia – Olimpia Milano",
+   "competizione": "Serie A Basket",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Cielo"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "16:00",
+   "titolo": "Trentino – Cuneo Volley",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN",
+    "VBTV"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "17:30",
+   "titolo": "Arsenal – Manchester United",
+   "competizione": "Premier League",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "17:30",
+   "titolo": "Union Berlin – 1899 Hoffenheim",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport 256",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "titolo": "Modena – Milano",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "Rai Sport",
+    "VBTV"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "titolo": "Piacenza – Pordenone",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "VBTV"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "titolo": "Verona – Cisterna",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "VBTV"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "titolo": "Genoa – Udinese",
+   "competizione": "Serie A",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Calcio",
+    "Sky Sport 4K",
+    "Sky Sport 251"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "19:00",
+   "titolo": "Monza – Lube Civitanova",
+   "competizione": "Superlega Volley",
+   "sport": "volley",
+   "canali": [
+    "DAZN",
+    "VBTV"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "19:30",
+   "titolo": "FC Schalke 04 – Borussia Mönchengladbach",
+   "competizione": "Bundesliga",
+   "sport": "soccer",
+   "canali": [
+    "Sky Sport Arena",
+    "Sky Sport 257",
+    "Sky Sport"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "19:45",
+   "titolo": "FIS Sci Freestyle Coppa del Mondo: Copper Mountain: Halfpipe",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Eurosport 2"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "21:30",
+   "titolo": "Toronto Raptors – Houston Rockets",
+   "competizione": "NBA",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Uno",
+    "Sky Sport Basket"
+   ]
+  }
+ ]
+}
