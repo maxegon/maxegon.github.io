@@ -1,0 +1,689 @@
+{
+  "data": "2026-12-21",
+  "generato_il": "2026-12-20T19:02:50+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261221_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "concerti+teatro",
+      "pubblica_alle": "2026-12-21T12:30:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "Masterclass di Alto Perfezionamento con Alessandro Deljavan e Cecilia Ziano",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Snow White, Musica di Sergej Rachmaninov",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Dramma, Amore e Libertà: Verdi a 125 Anni dalla Morte",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Concerto di Natale della Form – Filarmonica Marchigiana",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Concerto Indicato nel Calendario Concerti di Dicembre",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Natale in Salotto Nell’800",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Yule la Luce del Natale",
+          "ora 10:00 prima di 11:00"
+        ],
+        [
+          "Il Folletto Ciabattino e gli Stivali di Babbo Natale",
+          "ora 10:30 prima di 11:00"
+        ],
+        [
+          "Buon Natale Signor Scrugio!",
+          "senza biglietteria online"
+        ],
+        [
+          "Cassandra, Medea, Penelope – Reading in Tre Atti",
+          "senza biglietteria online"
+        ],
+        [
+          "Diario Sentimentale di una Donna Libera - Ornella Vanoni",
+          "senza biglietteria online"
+        ],
+        [
+          "Concerto di Natale Dell’Orchestra della Toscana, Diego Ceretta",
+          "senza biglietteria online"
+        ],
+        [
+          "Harakiri di Natale",
+          "luogo mancante"
+        ]
+      ],
+      "doppioni_rimossi": 11,
+      "verifica_eventi": [
+        {
+          "evento": "Luttazzi Legacy Trio",
+          "data": "2026-12-21",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/luttazzi-legacy-trio-auditorium-parco-della-musica-ennio-morricone-22311904/"
+          ]
+        },
+        {
+          "evento": "Florida Inspirational Singers",
+          "data": "2026-12-21",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/roma-gospel-festival-2026-2027-auditorium-parco-della-musica-ennio-morricone-22172818/"
+          ]
+        },
+        {
+          "evento": "Maccio Capatonda",
+          "data": "2026-12-21",
+          "ora": "20:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "4 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/maccio-capatonda-spettacolo-teatrale-teatro-olimpico-21578363/"
+          ]
+        },
+        {
+          "evento": "Irama",
+          "data": "2026-12-21",
+          "ora": "21:00",
+          "citta": "Torino",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/irama-a-chi-ci-sara-sempre-palasport-2026-inalpi-arena-21793168/"
+          ]
+        },
+        {
+          "evento": "Live Lounge | Brezza Mediterranea",
+          "data": "2026-12-21",
+          "ora": "19:00",
+          "citta": "Torino",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/live-lounge-sotto-le-grandi-volte-torino-21-12-2026/event/dw1uq80sfs4i"
+          ]
+        },
+        {
+          "evento": "Antonio Scurati",
+          "data": "2026-12-21",
+          "ora": "20:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None"
+            },
+            {
+              "nome": "freschezza",
+              "esito": "dubbio",
+              "dettaglio": "fonte ticketone ferma: ultimo giro None"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/antonio-scurati-democrazia-storie-di-donne-e-uomini-auditorium-parco-della-musica-ennio-morricone-21926039/"
+          ]
+        },
+        {
+          "evento": "Samuele Rizzuto - Note di Lavanda",
+          "data": "2026-12-21",
+          "ora": "20:30",
+          "citta": "Padova",
+          "fonte": "Ticketmaster",
+          "esito": "dubbio",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "dubbio",
+              "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            },
+            {
+              "nome": "conferma",
+              "esito": "ok",
+              "dettaglio": "stessa produzione e stesso giorno su due biglietterie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketmaster.it/biglietti/samuele-rizzuto-note-di-lavanda-padova-21-12-2026/event/7q5kgomapthi",
+            "https://www.ticketone.it/event/samuele-rizzuto-note-di-lavanda-sala-dei-giganti-palazzo-liviano-22323641/"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-21/SHV_20261221_1230_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🎶 Stasera in Italia: 59 serate dal vivo in ShowViewLens.\n\n1. Luttazzi Legacy Trio · Auditorium Parco della Musica Ennio Morricone · lun 21/12 · 20:00\n2. Florida Inspirational Singers · Auditorium Parco della Musica Ennio Morricone · lun 21/12 · 20:00\n3. Maccio Capatonda · Teatro Olimpico · lun 21/12 · 20:30\n4. Irama · Inalpi Arena · lun 21/12 · 21:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+      "titolo_slide": "Stasera in Italia: 59 serate dal vivo",
+      "eventi": [
+        "Luttazzi Legacy Trio",
+        "Florida Inspirational Singers",
+        "Maccio Capatonda",
+        "Irama"
+      ],
+      "conteggio": 59,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1230_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261221_1230_VID",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 3 tolti, su 62 candidati"
+          },
+          {
+            "nome": "tolto «Live Lounge» lun 21/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          },
+          {
+            "nome": "tolto «Antonio Scurati» lun 21/12",
+            "esito": "dubbio",
+            "dettaglio": "TicketOne: missing_count=0, ultimo giro della fonte None; fonte ticketone ferma: ultimo giro None"
+          },
+          {
+            "nome": "tolto «Samuele Rizzuto - Note di Lavanda» lun 21/12",
+            "esito": "dubbio",
+            "dettaglio": "Ticketmaster: pagina non leggibile (HTTP 403)"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/luttazzi-legacy-trio-auditorium-parco-della-musica-ennio-morricone-22311904/",
+          "https://www.ticketone.it/event/roma-gospel-festival-2026-2027-auditorium-parco-della-musica-ennio-morricone-22172818/",
+          "https://www.ticketone.it/event/maccio-capatonda-spettacolo-teatrale-teatro-olimpico-21578363/",
+          "https://www.ticketone.it/event/irama-a-chi-ci-sara-sempre-palasport-2026-inalpi-arena-21793168/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎶 Stasera in Italia: 59 serate dal vivo in ShowViewLens.\n\n1. Luttazzi Legacy Trio · Auditorium Parco della Musica Ennio Morricone · lun 21/12 · 20:00\n2. Florida Inspirational Singers · Auditorium Parco della Musica Ennio Morricone · lun 21/12 · 20:00\n3. Maccio Capatonda · Teatro Olimpico · lun 21/12 · 20:30\n4. Irama · Inalpi Arena · lun 21/12 · 21:00\n\nOrari e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Concerti #Teatro #CosaFareStasera",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1230_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261221_1230_VID",
+      "ora_pubblicazione": "2026-12-21 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1230_VID/video.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261221_1900_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "teatro",
+      "pubblica_alle": "2026-12-21T19:00:00+01:00",
+      "tema": "notte",
+      "scartati": [
+        [
+          "Storia di uno Schiaccianoci",
+          "ora 10:30 prima di 11:00"
+        ]
+      ],
+      "doppioni_rimossi": 29,
+      "verifica_eventi": [
+        {
+          "evento": "Educazione Sentimentale",
+          "data": "2026-12-21",
+          "ora": "17:30",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "17:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 17:30, NAPOLI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14477227&tcode=vt0006161"
+          ]
+        },
+        {
+          "evento": "Accabadora",
+          "data": "2026-12-21",
+          "ora": "20:45",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "20:45"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 20:45, NAPOLI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/accabadora/298144"
+          ]
+        },
+        {
+          "evento": "Giusti?",
+          "data": "2026-12-21",
+          "ora": "21:00",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-21 21:00, NAPOLI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "3 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14668722&tcode=vt0021656"
+          ]
+        },
+        {
+          "evento": "C'era una Volta... Scugnizzi",
+          "data": "2026-12-21",
+          "ora": "21:00",
+          "citta": "Napoli",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "8 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/cera-una-volta-scugnizzi-teatro-augusteo-21750964/"
+          ]
+        },
+        {
+          "evento": "Cafe' Chantant My World",
+          "data": "2026-12-21",
+          "ora": "21:00",
+          "citta": "Napoli",
+          "fonte": "vivaticket",
+          "esito": "ko",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ko",
+              "dettaglio": "ora pagina 19:00 invece di 21:00"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "10 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/cafe-chantant-my-world/318156"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎭 Questa settimana a teatro a Napoli: 15 spettacoli in ShowViewLens. Eccone alcuni:\n\n1. Educazione Sentimentale · Teatro Diana · lun 21/12 · 17:30\n2. Accabadora · Teatro Bellini · lun 21/12 · 20:45\n3. Giusti? · SALA ASSOLI · lun 21/12 · 21:00\n4. C'era una Volta... Scugnizzi · Teatro Augusteo · lun 21/12 · 21:00\n\nSalva il post. Su ShowViewLens trovi date, orari e il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #TeatroNapoli #TeatroItalia #SpettacoliDalVivo",
+      "titolo_slide": "15 spettacoli a teatro a Napoli questa settimana",
+      "eventi": [
+        "Educazione Sentimentale",
+        "Accabadora",
+        "Giusti?",
+        "C'era una Volta... Scugnizzi"
+      ],
+      "conteggio": 15,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/03_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/04_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261221_1900_CAR",
+      "verifica": {
+        "esito": "dubbio",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 1 tolti, su 16 candidati"
+          },
+          {
+            "nome": "tolto «Cafe' Chantant My World» lun 21/12",
+            "esito": "ko",
+            "dettaglio": "ora pagina 19:00 invece di 21:00"
+          }
+        ],
+        "fonti": [
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14477227&tcode=vt0006161",
+          "https://www.vivaticket.com/it/ticket/accabadora/298144",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14668722&tcode=vt0021656",
+          "https://www.ticketone.it/event/cera-una-volta-scugnizzi-teatro-augusteo-21750964/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎭 Questa settimana a teatro a Napoli: 15 spettacoli in ShowViewLens. Eccone alcuni:\n\n1. Educazione Sentimentale · Teatro Diana · lun 21/12 · 17:30\n2. Accabadora · Teatro Bellini · lun 21/12 · 20:45\n3. Giusti? · SALA ASSOLI · lun 21/12 · 21:00\n4. C'era una Volta... Scugnizzi · Teatro Augusteo · lun 21/12 · 21:00\n\nSalva il post. Su ShowViewLens trovi date, orari e il link alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #TeatroNapoli #TeatroItalia #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/03_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/04_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/03_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/04_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261221_1900_CAR",
+      "ora_pubblicazione": "2026-12-21 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/03_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-21/SHV_20261221_1900_CAR/04_cta.jpg"
+      ]
+    }
+  ]
+}
