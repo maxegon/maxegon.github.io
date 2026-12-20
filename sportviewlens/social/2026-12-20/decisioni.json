@@ -23,11 +23,13 @@
    "alle": "",
    "correzioni": [],
    "messaggio_id": 844,
-   "storia_in_corso": "2026-12-20T11:05:47+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18032064836924176"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-20T11:05:47+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {
