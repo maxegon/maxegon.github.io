@@ -11,7 +11,7 @@
    "decisione": null,
    "alle": "",
    "correzioni": [],
-   "messaggio_id": 1119
+   "messaggio_id": 1127
   }
  },
  "messaggi": {
@@ -21,9 +21,16 @@
     "S1M_20261221_1900_FEED"
    ],
    "base": "<b>19:00 · Carosello · Instagram / FB</b>\nID <code>S1M_20261221_1900_FEED</code>\n✅ Verifica ok · 8 fonti\n<pre>Un solo numero, più fonti: ecco cosa c’è dietro. Domani a Milano le fonti indicano in media 7° di massima (da 6° a 8°). Scorri per capire come leggiamo i numeri. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  },
+  "1127": {
+   "chat_id": "1614787945",
+   "righe": [
+    "S1M_20261221_1900_FEED"
+   ],
+   "base": "🔄 Dati cambiati dalla sera (ora definitivi): condizione: nebbia -&gt; nuvoloso. Il post esce con i dati freschi; conferma o salta.\n<b>19:00 · Carosello · Instagram / FB</b>\nID <code>S1M_20261221_1900_FEED</code>\n✅ Verifica ok · 9 fonti\n<pre>Un solo numero, più fonti: ecco cosa c’è dietro. Domani a Milano le fonti indicano in media 8° di massima (da 7° a 10°). Scorri per capire come leggiamo i numeri. Scarica Solo1Meteo gratis: link in bio. #solo1meteo #meteo #previsionimeteo #meteoitalia</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
   }
  },
  "ultimo_update_id": null,
- "anteprima_inviata_il": "2026-12-20T20:03:26+01:00",
- "provvisorio": true
+ "anteprima_inviata_il": "2026-12-21T06:33:21+01:00",
+ "provvisorio": false
 }
