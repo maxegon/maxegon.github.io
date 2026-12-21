@@ -1,0 +1,29 @@
+{
+ "app": "SportViewLens",
+ "data": "2026-12-22",
+ "righe": {
+  "SVL_20261222_1830_CAR": {
+   "pubblica_alle": "2026-12-22T18:30:00+01:00",
+   "formato": "Carosello",
+   "piattaforma": "Instagram / FB",
+   "sempreverde": false,
+   "chiave": "SVL_20261222_1830_CAR",
+   "decisione": null,
+   "alle": "",
+   "correzioni": [],
+   "messaggio_id": 852
+  }
+ },
+ "messaggi": {
+  "852": {
+   "chat_id": "1614787945",
+   "righe": [
+    "SVL_20261222_1830_CAR"
+   ],
+   "base": "<b>18:30 · Carosello · Instagram / FB</b>\nID <code>SVL_20261222_1830_CAR</code>\n⚠️ Verifica ok · 6 fonti, tolti perché incerti:\n  • tolto «Trento – JL Bourg» 19:00: nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Max (solo palinsesto); NOW (nessuna fonte); \n  • tolto «San Pablo Burgos – Tortona» 20:30: nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Mix (solo palinsesto); NOW (nessuna fonte); \n  • tolto «Sci Alpino. Coppa del Mondo Courchevel» 20:45: nessuna riga di tv_rights per ski / «Coppa del Mondo»; nessun canale con due fonti: Rai Sport (solo palinsesto); Eurosport (solo palinsesto)\n  • tolto «BC Roma – Manresa» 21:00: nessuna riga di tv_rights per basket / «Eurocup Basket»; nessun canale con due fonti: Sky Sport Max (solo palinsesto); NOW (nessuna fonte); \n  • tolto «Sporting CP – Estoril» 21:45: nessun canale con due fonti: DAZN (solo tv_rights); orario 21:45 non confrontabile col palinsesto\n  • tolto «Finale Masch. Cassano M. - Siracusa» 20:15: nessuna riga di tv_rights per handball / «Coppa Italia»; nessun canale con due fonti: Sky Sport Arena (solo palinsesto); orario 20:15 non co\n<pre>📺 Cosa guardi stasera: 5 dirette sport in TV\n\n• 18:00 Besiktas – Fenerbahce · Sky Sport Basket\n• 20:30 Virtus Bologna – Real Madrid · Sky Sport Basket, Sky Sport Uno\n• 21:00 Inter – Lazio · Canale 5\n• 21:55 Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 1a manche · Rai Sport, Eurosport\n• 23:00 Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 2a manche · Rai Sport\n\nOrari e canali della serata, sport per sport, su SportViewLens.\n📲 Scarica gratis SportViewLens: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA dai palinsesti TV ufficiali.\n\n#SportViewLens #SportInTV #StaseraInTV</pre>\n\n<i>✅ OK: esce all'orario · ⏭️ Salta: non esce, contenuto legato a quella data · ✏️ Correggi: mi scrivi cosa cambiare · ↩️ Annulla: torna come prima. Nessun click = esce. Leggo i pulsanti ogni 15 minuti: decidi almeno 30 minuti prima.</i>"
+  }
+ },
+ "ultimo_update_id": null,
+ "anteprima_inviata_il": "2026-12-21T20:02:55+01:00",
+ "provvisorio": false
+}
