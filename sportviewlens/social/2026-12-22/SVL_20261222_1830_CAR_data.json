@@ -1,0 +1,60 @@
+{
+ "data_evento": "2026-12-22",
+ "data_lunga": "Martedì 22 dicembre",
+ "categoria": "stasera_tv",
+ "tema": 1,
+ "eventi": [
+  {
+   "data": "2026-12-22",
+   "ora": "18:00",
+   "titolo": "Besiktas – Fenerbahce",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket"
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "20:30",
+   "titolo": "Virtus Bologna – Real Madrid",
+   "competizione": "Eurolega",
+   "sport": "basket",
+   "canali": [
+    "Sky Sport Basket",
+    "Sky Sport Uno"
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "21:00",
+   "titolo": "Inter – Lazio",
+   "competizione": "Supercoppa Italiana",
+   "sport": "soccer",
+   "canali": [
+    "Canale 5"
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "21:55",
+   "titolo": "Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 1a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport",
+    "Eurosport"
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "23:00",
+   "titolo": "Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 2a manche",
+   "competizione": "Coppa del Mondo",
+   "sport": "ski",
+   "canali": [
+    "Rai Sport"
+   ]
+  }
+ ]
+}
