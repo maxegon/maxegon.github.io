@@ -5,14 +5,14 @@
   "ora_pubblicazione": "2026-12-21 12:00",
   "data_evento": "2026-12-22",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261221_1200_VIDEO",
-  "generato_il": "2026-12-20T20:02:28+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-21T06:32:16+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-21",
   "tema": "cielo",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "Torino, domani: massima media 5° su 7 fonti, da 4° a 6°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "S1 gancio: Domani a Torino: 4°-6° | S2 confronto: le 7 fonti una per una | S3 screenshot: schermata Previsioni | S4 cta: Scarica gratis Solo1Meteo",
+  "testo_finale": "Torino, domani: massima media 6° su 8 fonti, da 5° a 7°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "S1 gancio: Domani a Torino: 5°-7° | S2 confronto: le 8 fonti una per una | S3 screenshot: schermata Previsioni | S4 cta: Scarica gratis Solo1Meteo",
   "immagini": [
     "https://maxegon.github.io/solo1meteo/social/2026-12-21/S1M_20261221_1200_VIDEO/v1_gancio.png"
   ],
@@ -22,36 +22,36 @@
   "dati": {
     "citta": "Torino",
     "data_label": "martedì 22 dicembre",
-    "fonti_n": 7,
-    "fonti_elencate": 7,
+    "fonti_n": 8,
+    "fonti_elencate": 8,
     "fonti_escluse": [],
-    "tmax_media": 5,
-    "tmax_min": 4,
-    "tmax_max": 6,
-    "tmin_media": 0,
-    "pioggia_media": 33,
+    "tmax_media": 6,
+    "tmax_min": 5,
+    "tmax_max": 7,
+    "tmin_media": 1,
+    "pioggia_media": 19,
     "pioggia_min": 0,
-    "pioggia_max": 60,
-    "fonti_pioggia": 4,
+    "pioggia_max": 58,
+    "fonti_pioggia": 5,
     "condizione": "nuvoloso",
     "fonti_condizione": 5,
-    "giorno_piu_incerto": "venerdì",
-    "scarto_tmax": 6,
-    "tmax_scarto_fonti": 1.8,
+    "giorno_piu_incerto": "sabato",
+    "scarto_tmax": 8,
+    "tmax_scarto_fonti": 1.7,
     "tmax_disaccordo": false,
     "pioggia_disaccordo": true,
-    "gancio_pioggia": "le fonti non sono d'accordo sulla pioggia, dal 0% al 60%"
+    "gancio_pioggia": "le fonti non sono d'accordo sulla pioggia, dal 0% al 58%"
   },
   "fonti": [
     {
       "fonte": "Open-Meteo",
-      "tmax": 5.8,
-      "pioggia": 60,
+      "tmax": 6.7,
+      "pioggia": 58,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "OpenWeatherMap",
-      "tmax": 5.69,
+      "tmax": 6.22,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
@@ -63,25 +63,31 @@
     },
     {
       "fonte": "MET Norway",
-      "tmax": 5.1,
+      "tmax": 6,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "DWD",
-      "tmax": 5.5,
+      "tmax": 5.6,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
+      "fonte": "Visual Crossing",
+      "tmax": 5.6,
+      "pioggia": 13,
+      "pioggia_metodo": "orario"
+    },
+    {
       "fonte": "7Timer!",
-      "tmax": 4,
+      "tmax": 5,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "Tomorrow.io",
-      "tmax": 4.45,
+      "tmax": 6.01,
       "pioggia": 20,
       "pioggia_metodo": "orario"
     }
@@ -97,7 +103,7 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-22 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-22 (minimo 6)"
       },
       {
         "nome": "freschezza",
@@ -117,7 +123,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 4-6° (scarto 2°), pioggia 0-60% (scarto 60) | disaccordo sulla pioggia: il gancio lo dice"
+        "dettaglio": "massime 5-7° (scarto 2°), pioggia 0-58% (scarto 58) | disaccordo sulla pioggia: il gancio lo dice"
       },
       {
         "nome": "giorno",
@@ -142,16 +148,21 @@
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-20T20:02:29+01:00",
+  "scaricato_il": "2026-12-21T06:32:18+01:00",
   "citta_usata": "Torino",
   "anteprima": {
-    "testo": "Torino, domani: massima media 5° su 7 fonti, da 4° a 6°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+    "testo": "Torino, domani: massima media 6° su 8 fonti, da 5° a 7°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-21/S1M_20261221_1200_VIDEO/v1_gancio.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
