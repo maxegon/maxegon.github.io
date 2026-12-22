@@ -1,0 +1,288 @@
+{
+  "data": "2026-12-23",
+  "generato_il": "2026-12-22T19:02:40+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261223_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "danza+opera",
+      "pubblica_alle": "2026-12-23T12:30:00+01:00",
+      "tema": "chiaro",
+      "scartati": [
+        [
+          "Dicembre al Lirico",
+          "senza biglietteria online"
+        ],
+        [
+          "Gran Concerto di Fine Anno (Musica Lirica)",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 80,
+      "verifica_eventi": [
+        {
+          "evento": "Natale in Danza (Ore 18.00)",
+          "data": "2026-12-23",
+          "ora": "18:00",
+          "citta": "Udine",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-23 18:00, UDINE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/natale-in-danza-ore-18-00/325919"
+          ]
+        },
+        {
+          "evento": "Natale in Danza (Ore 21.00)",
+          "data": "2026-12-23",
+          "ora": "21:00",
+          "citta": "Udine",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-23 21:00, UDINE)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/natale-in-danza-ore-21-00/325920"
+          ]
+        },
+        {
+          "evento": "Lo Schiaccianoci",
+          "data": "2026-12-23",
+          "ora": "15:30",
+          "citta": "Cagliari",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "15:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-23 15:30, CAGLIARI)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14663583&tcode=tl015813"
+          ]
+        },
+        {
+          "evento": "Il Piccolo Spazzacamino",
+          "data": "2026-12-23",
+          "ora": "16:00",
+          "citta": "Torino",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "16:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-23 16:00, TORINO)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14095451&tcode=tl015938"
+          ]
+        }
+      ],
+      "video": {
+        "file": "marketing/out/2026-12-23/SHV_20261223_1230_VID/video.mp4",
+        "durata_s": 12.0,
+        "video": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p"
+        },
+        "slide": 4,
+        "ok": true
+      },
+      "stato": "PRONTO",
+      "testo_finale": "🩰 Danza e opera in arrivo in Italia: 30 serate in ShowViewLens.\n\n1. Natale in Danza (Ore 18.00) · Teatro PalaMostre · mer 23/12 · 18:00\n2. Natale in Danza (Ore 21.00) · Teatro PalaMostre · mer 23/12 · 21:00\n3. Lo Schiaccianoci · Teatro Lirico · mer 23/12 · 15:30\n4. Il Piccolo Spazzacamino · Piccolo Regio G.Puccini · mer 23/12 · 16:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+      "titolo_slide": "Danza e opera: 30 serate in arrivo",
+      "eventi": [
+        "Natale in Danza (Ore 18.00)",
+        "Natale in Danza (Ore 21.00)",
+        "Lo Schiaccianoci",
+        "Il Piccolo Spazzacamino"
+      ],
+      "conteggio": 30,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1230_VID/video.mp4"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261223_1230_VID",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "4 eventi verificati ok, 0 tolti, su 30 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.vivaticket.com/it/ticket/natale-in-danza-ore-18-00/325919",
+          "https://www.vivaticket.com/it/ticket/natale-in-danza-ore-21-00/325920",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14663583&tcode=tl015813",
+          "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14095451&tcode=tl015938"
+        ]
+      },
+      "anteprima": {
+        "testo": "🩰 Danza e opera in arrivo in Italia: 30 serate in ShowViewLens.\n\n1. Natale in Danza (Ore 18.00) · Teatro PalaMostre · mer 23/12 · 18:00\n2. Natale in Danza (Ore 21.00) · Teatro PalaMostre · mer 23/12 · 21:00\n3. Lo Schiaccianoci · Teatro Lirico · mer 23/12 · 15:30\n4. Il Piccolo Spazzacamino · Piccolo Regio G.Puccini · mer 23/12 · 16:00\n\nTrovi date e biglietteria ufficiale su ShowViewLens. Scaricala gratis: link in bio.\n\n#ShowViewLens #Danza #OperaLirica #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1230_VID/cover.jpg"
+        ]
+      },
+      "slot": "SHV_20261223_1230_VID",
+      "ora_pubblicazione": "2026-12-23 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1230_VID/video.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261223_1900_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-23T19:00:00+01:00",
+      "tema": "oro",
+      "stato": "PRONTO",
+      "testo_finale": "✨ Aggiungi lo spettacolo al calendario del telefono con un tocco: la serata resta segnata.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "titolo_slide": "Aggiungi la serata al calendario",
+      "eventi": [],
+      "conteggio": 0,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1900_POST/01_gancio.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261223_1900_POST",
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "contenuto",
+            "esito": "ok",
+            "dettaglio": "testo statico da app_features.json: nessun dato esterno da controllare"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "✨ Aggiungi lo spettacolo al calendario del telefono con un tocco: la serata resta segnata.\n\nShowViewLens: concerti, teatro, danza e opera in Italia, con il link diretto alla biglietteria ufficiale.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1900_POST/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1900_POST/01_gancio.jpg"
+        }
+      ],
+      "slot": "SHV_20261223_1900_POST",
+      "ora_pubblicazione": "2026-12-23 19:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-23/SHV_20261223_1900_POST/01_gancio.jpg"
+      ]
+    }
+  ]
+}
