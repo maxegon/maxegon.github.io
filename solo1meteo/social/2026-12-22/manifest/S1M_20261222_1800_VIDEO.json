@@ -5,14 +5,14 @@
   "ora_pubblicazione": "2026-12-22 18:00",
   "data_evento": "2026-12-23",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261222_1800_VIDEO",
-  "generato_il": "2026-12-21T20:02:15+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-22T06:32:14+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-22",
   "tema": "notte",
   "stato": "MEDIA_PRONTA",
   "motivo": null,
-  "testo_finale": "Genova, domani: massima media 11° su 7 fonti, da 8° a 14°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
-  "concept_finale": "S1 gancio: Domani a Genova: 8°-14° | S2 confronto: le 7 fonti una per una | S3 screenshot: schermata Previsioni | S4 cta: Scarica gratis Solo1Meteo",
+  "testo_finale": "Genova, domani: massima media 12° su 8 fonti, da 8° a 15°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+  "concept_finale": "S1 gancio: Domani a Genova: 8°-15° | S2 confronto: le 8 fonti una per una | S3 screenshot: schermata Previsioni | S4 cta: Scarica gratis Solo1Meteo",
   "immagini": [
     "https://maxegon.github.io/solo1meteo/social/2026-12-22/S1M_20261222_1800_VIDEO/v1_gancio.png"
   ],
@@ -22,56 +22,62 @@
   "dati": {
     "citta": "Genova",
     "data_label": "mercoledì 23 dicembre",
-    "fonti_n": 7,
-    "fonti_elencate": 7,
+    "fonti_n": 8,
+    "fonti_elencate": 8,
     "fonti_escluse": [],
-    "tmax_media": 11,
+    "tmax_media": 12,
     "tmax_min": 8,
-    "tmax_max": 14,
-    "tmin_media": 5,
-    "pioggia_media": 6,
+    "tmax_max": 15,
+    "tmin_media": 7,
+    "pioggia_media": 4,
     "pioggia_min": 0,
-    "pioggia_max": 21,
-    "fonti_pioggia": 4,
+    "pioggia_max": 22,
+    "fonti_pioggia": 5,
     "condizione": "nuvoloso",
     "fonti_condizione": 4,
-    "giorno_piu_incerto": "giovedì",
-    "scarto_tmax": 8,
-    "tmax_scarto_fonti": 5.7,
+    "giorno_piu_incerto": "lunedì",
+    "scarto_tmax": 9,
+    "tmax_scarto_fonti": 6.8,
     "tmax_disaccordo": true,
     "pioggia_disaccordo": false,
-    "gancio_pioggia": "pioggia 6%"
+    "gancio_pioggia": "pioggia 4%"
   },
   "fonti": [
     {
       "fonte": "Open-Meteo",
-      "tmax": 13.7,
+      "tmax": 13.6,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "OpenWeatherMap",
-      "tmax": 12.21,
+      "tmax": 14.8,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "WeatherAPI",
-      "tmax": 10.7,
-      "pioggia": 21,
+      "tmax": 10.6,
+      "pioggia": 22,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "MET Norway",
-      "tmax": 12.7,
+      "tmax": 12.5,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "DWD",
-      "tmax": 12.9,
+      "tmax": 13.3,
       "pioggia": null,
       "pioggia_metodo": null
+    },
+    {
+      "fonte": "Visual Crossing",
+      "tmax": 11.2,
+      "pioggia": 0,
+      "pioggia_metodo": "orario"
     },
     {
       "fonte": "7Timer!",
@@ -81,7 +87,7 @@
     },
     {
       "fonte": "Tomorrow.io",
-      "tmax": 12.8,
+      "tmax": 12.5,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     }
@@ -97,7 +103,7 @@
       {
         "nome": "fonti",
         "esito": "ok",
-        "dettaglio": "7 fonti su 8 per 2026-12-23 (minimo 6)"
+        "dettaglio": "8 fonti su 8 per 2026-12-23 (minimo 6)"
       },
       {
         "nome": "freschezza",
@@ -117,7 +123,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 8-14° (scarto 6°), pioggia 0-21% (scarto 21) | disaccordo sulle massime: il gancio mostra l'intervallo"
+        "dettaglio": "massime 8-15° (scarto 7°), pioggia 0-22% (scarto 22) | disaccordo sulle massime: il gancio mostra l'intervallo"
       },
       {
         "nome": "giorno",
@@ -142,16 +148,21 @@
       "https://www.weatherapi.com",
       "https://api.met.no",
       "https://brightsky.dev",
+      "https://www.visualcrossing.com",
       "http://www.7timer.info",
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-21T20:02:17+01:00",
+  "scaricato_il": "2026-12-22T06:32:22+01:00",
   "citta_usata": "Genova",
   "anteprima": {
-    "testo": "Genova, domani: massima media 11° su 7 fonti, da 8° a 14°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
+    "testo": "Genova, domani: massima media 12° su 8 fonti, da 8° a 15°. Tutti i numeri del video arrivano dai dati del giorno. Scarica Solo1Meteo: link in bio. #meteo #solo1meteo #previsionimeteo #meteoitalia",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-22/S1M_20261222_1800_VIDEO/v1_gancio.png"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }

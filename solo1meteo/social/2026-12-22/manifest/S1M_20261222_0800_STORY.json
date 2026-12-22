@@ -5,8 +5,8 @@
   "ora_pubblicazione": "2026-12-22 08:00",
   "data_evento": "2026-12-22",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261222_0800_STORY",
-  "generato_il": "2026-12-21T20:02:14+01:00",
-  "provvisorio": true,
+  "generato_il": "2026-12-22T06:32:11+01:00",
+  "provvisorio": false,
   "giorno": "2026-12-22",
   "tema": "cielo",
   "stato": "MEDIA_PRONTA",
@@ -41,13 +41,13 @@
     "tmin_media": 4,
     "pioggia_media": 6,
     "pioggia_min": 0,
-    "pioggia_max": 29,
+    "pioggia_max": 30,
     "fonti_pioggia": 5,
-    "condizione": "nuvoloso",
+    "condizione": "nebbia",
     "fonti_condizione": 4,
-    "giorno_piu_incerto": "giovedì",
+    "giorno_piu_incerto": "domenica",
     "scarto_tmax": 6,
-    "tmax_scarto_fonti": 2.3,
+    "tmax_scarto_fonti": 2.2,
     "tmax_disaccordo": false,
     "pioggia_disaccordo": false,
     "gancio_pioggia": "pioggia 6%"
@@ -55,37 +55,37 @@
   "fonti": [
     {
       "fonte": "Open-Meteo",
-      "tmax": 8.6,
+      "tmax": 7.5,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "OpenWeatherMap",
-      "tmax": 10.03,
+      "tmax": 9.69,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "WeatherAPI",
-      "tmax": 7.9,
-      "pioggia": 29,
+      "tmax": 8.3,
+      "pioggia": 30,
       "pioggia_metodo": "orario"
     },
     {
       "fonte": "MET Norway",
-      "tmax": 7.7,
+      "tmax": 8,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "DWD",
-      "tmax": 7.7,
+      "tmax": 7.8,
       "pioggia": null,
       "pioggia_metodo": null
     },
     {
       "fonte": "Visual Crossing",
-      "tmax": 7.9,
+      "tmax": 8.2,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     },
@@ -97,7 +97,7 @@
     },
     {
       "fonte": "Tomorrow.io",
-      "tmax": 8.21,
+      "tmax": 8.02,
       "pioggia": 0,
       "pioggia_metodo": "orario"
     }
@@ -138,7 +138,7 @@
       {
         "nome": "scarto",
         "esito": "ok",
-        "dettaglio": "massime 8-10° (scarto 2°), pioggia 0-29% (scarto 29)"
+        "dettaglio": "massime 8-10° (scarto 2°), pioggia 0-30% (scarto 30)"
       },
       {
         "nome": "giorno",
@@ -158,7 +158,7 @@
       {
         "nome": "citta",
         "esito": "ok",
-        "dettaglio": "Roma sostituita con Milano: allerte: allerta meteo attiva (Giallo Vento Allerta; Giallo Pioggia Allerta; Giallo Temporali Allerta) e nessun ente citato nel post"
+        "dettaglio": "Roma sostituita con Milano: allerte: allerta meteo attiva (Giallo Vento Allerta; Arancione Pioggia Allerta; Giallo Temporali Allerta) e nessun ente citato nel post"
       }
     ],
     "fonti": [
@@ -173,12 +173,43 @@
       "https://www.tomorrow.io"
     ]
   },
-  "scaricato_il": "2026-12-21T20:02:14+01:00",
+  "scaricato_il": "2026-12-22T06:32:13+01:00",
   "citta_usata": "Milano",
   "anteprima": {
     "testo": "Milano, oggi: pioggia 6%, massima media 8°. Cerca «Solo1Meteo» su App Store e Google Play",
     "immagini": [
       "https://maxegon.github.io/solo1meteo/social/2026-12-22/S1M_20261222_0800_STORY/storia.jpg"
     ]
+  },
+  "cambio_serale": {
+    "tipo": "cambiata",
+    "motivo": "condizione: nuvoloso -> nebbia",
+    "prima": {
+      "stato": "MEDIA_PRONTA",
+      "dati": {
+        "citta": "Milano",
+        "data_label": "martedì 22 dicembre",
+        "fonti_n": 8,
+        "fonti_elencate": 8,
+        "fonti_escluse": [],
+        "tmax_media": 8,
+        "tmax_min": 8,
+        "tmax_max": 10,
+        "tmin_media": 4,
+        "pioggia_media": 6,
+        "pioggia_min": 0,
+        "pioggia_max": 29,
+        "fonti_pioggia": 5,
+        "condizione": "nuvoloso",
+        "fonti_condizione": 4,
+        "giorno_piu_incerto": "giovedì",
+        "scarto_tmax": 6,
+        "tmax_scarto_fonti": 2.3,
+        "tmax_disaccordo": false,
+        "pioggia_disaccordo": false,
+        "gancio_pioggia": "pioggia 6%"
+      },
+      "generato_il": "2026-12-21T20:02:14+01:00"
+    }
   }
 }
