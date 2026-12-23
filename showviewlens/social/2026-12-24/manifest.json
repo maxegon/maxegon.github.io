@@ -1,0 +1,358 @@
+{
+  "data": "2026-12-24",
+  "generato_il": "2026-12-23T19:02:02+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261224_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "concerti",
+      "pubblica_alle": "2026-12-24T18:00:00+01:00",
+      "tema": "oro",
+      "scartati": [
+        [
+          "The Gospel Sound and Christmas Songs – John Lakin & Friends",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Vincent Tharpe & Kenosis – Giordano in Jazz",
+          "senza biglietteria online"
+        ],
+        [
+          "Ivan Segreto – Mosaic Music Festival",
+          "senza biglietteria online"
+        ],
+        [
+          "Vicoli in Festival",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Demdike Stare, Nothus, Rodja e Nothus & Visiomorfosi",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Amarcord – Concerto della Banda Pistilli Feat. Flavio Brunetti",
+          "senza biglietteria online"
+        ],
+        [
+          "Fabrizio Moro in Concerto",
+          "senza biglietteria online"
+        ],
+        [
+          "Briga in Concerto",
+          "senza biglietteria online"
+        ],
+        [
+          "Adrian Sherwood, Atoloi e Stefania Vos B2b Strada B2b Atra Bilis",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "La Notte del Gospel – Vincent Bohanan & the Victorious Army",
+          "ora 00:00 prima di 11:00"
+        ],
+        [
+          "Gressoney Winter Festival – Opening Live & DJ Set",
+          "senza biglietteria online"
+        ],
+        [
+          "Into the Magic - Disney Tribute",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Natale a Ritmo di Gospel – Quincy Blue Choir",
+          "senza biglietteria online"
+        ],
+        [
+          "Le Grandi Colonne Sonore del Cinema",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Peppe Servillo in «Napulitanata»",
+          "senza biglietteria online"
+        ],
+        [
+          "Orchestra De Falla - i Grandi Temi del Cinema Internazionale",
+          "fuori perimetro: cinema/film/streaming/TV: fuori perimetro (o altra app)"
+        ],
+        [
+          "Marina Rei in Concerto",
+          "senza biglietteria online"
+        ]
+      ],
+      "doppioni_rimossi": 23,
+      "verifica_eventi": [
+        {
+          "evento": "Harlem Gospel Choir",
+          "data": "2026-12-25",
+          "ora": "17:30",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "17:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/roma-gospel-festival-2026-2027-auditorium-parco-della-musica-ennio-morricone-22172887/"
+          ]
+        },
+        {
+          "evento": "Nomadi",
+          "data": "2026-12-25",
+          "ora": "21:00",
+          "citta": "Brendola",
+          "fonte": "vivaticket",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "Vivaticket: replica letta dall API pubblica"
+            },
+            {
+              "nome": "pagina",
+              "esito": "ok",
+              "dettaglio": "titolo, citta, data e ora coincidono (2026-12-25 21:00, BRENDOLA)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.vivaticket.com/it/ticket/nomadi/311387"
+          ]
+        },
+        {
+          "evento": "Nomadi - Natale Insieme",
+          "data": "2026-12-25",
+          "ora": "21:00",
+          "citta": "Brendola",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "21:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/nomadi-palazzetto-dello-sport-21990497/"
+          ]
+        },
+        {
+          "evento": "Giovanni Allevi",
+          "data": "2026-12-26",
+          "ora": "18:00",
+          "citta": "Roma",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "18:00"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "1 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/giovanni-allevi-christmas-concert-auditorium-parco-della-musica-ennio-morricone-22284221/"
+          ]
+        },
+        {
+          "evento": "Archi e Bacchette",
+          "data": "2026-12-26",
+          "ora": "19:30",
+          "citta": "Agrigento",
+          "fonte": "ticketone",
+          "esito": "ok",
+          "rinforzato": false,
+          "controlli": [
+            {
+              "nome": "orario",
+              "esito": "ok",
+              "dettaglio": "19:30"
+            },
+            {
+              "nome": "titolo",
+              "esito": "ok",
+              "dettaglio": "nessuna etichetta di abbonamento"
+            },
+            {
+              "nome": "biglietteria",
+              "esito": "ok",
+              "dettaglio": "TicketOne (blocca i bot): URL ben formato, visto nell ultimo giro (missing_count=0, fonte aggiornata da meno di 36 h)"
+            },
+            {
+              "nome": "serie",
+              "esito": "ok",
+              "dettaglio": "2 date della produzione, nessuna anomalia in testa alla serie"
+            }
+          ],
+          "fonti": [
+            "https://www.ticketone.it/event/archi-e-bacchette-palacongressi-22339468/"
+          ]
+        }
+      ],
+      "stato": "PRONTO",
+      "testo_finale": "🎤 Questo weekend in Italia: 58 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Harlem Gospel Choir · Auditorium Parco della Musica Ennio Morricone · ven 25/12 · 17:30\n2. Nomadi · Palazzetto dello Sport · ven 25/12 · 21:00\n3. Nomadi - Natale Insieme · Palazzetto dello Sport · ven 25/12 · 21:00\n4. Giovanni Allevi · Auditorium Parco della Musica Ennio Morricone · sab 26/12 · 18:00\n5. Archi e Bacchette · Palacongressi · sab 26/12 · 19:30\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+      "titolo_slide": "58 concerti in Italia questo weekend",
+      "eventi": [
+        "Harlem Gospel Choir",
+        "Nomadi",
+        "Nomadi - Natale Insieme",
+        "Giovanni Allevi",
+        "Archi e Bacchette"
+      ],
+      "conteggio": 58,
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/05_cta.jpg"
+      ],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261224_1800_CAR",
+      "verifica": {
+        "esito": "ok",
+        "controlli": [
+          {
+            "nome": "eventi nel post",
+            "esito": "ok",
+            "dettaglio": "5 eventi verificati ok, 0 tolti, su 58 candidati"
+          }
+        ],
+        "fonti": [
+          "https://www.ticketone.it/event/roma-gospel-festival-2026-2027-auditorium-parco-della-musica-ennio-morricone-22172887/",
+          "https://www.vivaticket.com/it/ticket/nomadi/311387",
+          "https://www.ticketone.it/event/nomadi-palazzetto-dello-sport-21990497/",
+          "https://www.ticketone.it/event/giovanni-allevi-christmas-concert-auditorium-parco-della-musica-ennio-morricone-22284221/",
+          "https://www.ticketone.it/event/archi-e-bacchette-palacongressi-22339468/"
+        ]
+      },
+      "anteprima": {
+        "testo": "🎤 Questo weekend in Italia: 58 concerti in ShowViewLens. Alcuni da segnare:\n\n1. Harlem Gospel Choir · Auditorium Parco della Musica Ennio Morricone · ven 25/12 · 17:30\n2. Nomadi · Palazzetto dello Sport · ven 25/12 · 21:00\n3. Nomadi - Natale Insieme · Palazzetto dello Sport · ven 25/12 · 21:00\n4. Giovanni Allevi · Auditorium Parco della Musica Ennio Morricone · sab 26/12 · 18:00\n5. Archi e Bacchette · Palacongressi · sab 26/12 · 19:30\n\nSalva e condividi con chi viene con te. Date, orari e biglietteria ufficiale su ShowViewLens.\n\n📲 Scarica ShowViewLens gratis: link in bio (App Store e Google Play).\n\n#ShowViewLens #ConcertiItalia #MusicaLive #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/01_gancio.jpg"
+        ]
+      },
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/02_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/03_dati.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/01_gancio.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/02_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/03_dati.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/04_screenshot.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/05_cta.jpg"
+        }
+      ],
+      "slot": "SHV_20261224_1800_CAR",
+      "ora_pubblicazione": "2026-12-24 18:00",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/01_gancio.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/02_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/03_dati.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/04_screenshot.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-24/SHV_20261224_1800_CAR/05_cta.jpg"
+      ]
+    }
+  ]
+}
