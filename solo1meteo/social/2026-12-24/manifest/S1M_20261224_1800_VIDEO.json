@@ -1,0 +1,38 @@
+{
+  "slot": "S1M_20261224_1800_VIDEO",
+  "piattaforma": "TikTok",
+  "formato": "Video",
+  "ora_pubblicazione": "2026-12-24 18:00",
+  "data_evento": "",
+  "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261224_1800_VIDEO",
+  "generato_il": "2026-12-23T20:02:25+01:00",
+  "libreria": true,
+  "giorno": "2026-12-24",
+  "provvisorio": true,
+  "stato": "MEDIA_PRONTA",
+  "motivo": null,
+  "contenuto": "T4-VIDEO",
+  "versione": 5,
+  "sempreverde": false,
+  "testo_finale": "Qui non ci sono annunci pubblicitari, e non paghi. La apri, guardi la media delle fonti e hai finito.\nScarica Solo1Meteo gratis: link in bio.\n\n#solo1meteo #meteo #appmeteo #appgratis #meteoitalia",
+  "concept_finale": "Libreria T4-VIDEO",
+  "immagini": [],
+  "video_url": "https://maxegon.github.io/solo1meteo/social/2026-12-24/S1M_20261224_1800_VIDEO/T4-VIDEO.mp4",
+  "ig_media": [],
+  "fb_photos": [],
+  "anteprima": {
+    "testo": "Qui non ci sono annunci pubblicitari, e non paghi. La apri, guardi la media delle fonti e hai finito.\nScarica Solo1Meteo gratis: link in bio.\n\n#solo1meteo #meteo #appmeteo #appgratis #meteoitalia",
+    "immagini": []
+  },
+  "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+      {
+        "nome": "libreria",
+        "esito": "ok",
+        "dettaglio": "T4-VIDEO v5: file e testo come approvati"
+      }
+    ]
+  }
+}
