@@ -1,0 +1,69 @@
+{
+ "generato": "2026-12-23T19:01:56+00:00",
+ "data_pubblicazione": "2026-12-24",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-24",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261224_1830_STO",
+   "Formato": "Storia",
+   "Piattaforma": "Instagram / FB Stories",
+   "Ora": "18:30",
+   "Categoria": "funzione_app",
+   "Data_Evento": "",
+   "UTM": "",
+   "note": [],
+   "libreria": true,
+   "contenuto": "T4-STORIA",
+   "versione": 1,
+   "sempreverde": false,
+   "testo_finale": "Gratis e senza account. La scarichi e inizi a cercare.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #AppSport #AppGratis",
+   "concept_finale": "Libreria T4-STORIA",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-24/SVL_20261224_1830_STO/T4-STORIA.jpg"
+   ],
+   "video_url": null,
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-24/SVL_20261224_1830_STO/T4-STORIA.jpg"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-24/SVL_20261224_1830_STO/T4-STORIA.jpg"
+    }
+   ],
+   "anteprima": {
+    "testo": "Gratis e senza account. La scarichi e inizi a cercare.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #AppSport #AppGratis",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-24/SVL_20261224_1830_STO/T4-STORIA.jpg"
+    ]
+   },
+   "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+     {
+      "nome": "libreria",
+      "esito": "ok",
+      "dettaglio": "T4-STORIA v1: file e testo come approvati"
+     }
+    ]
+   },
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Gratis e senza account. La scarichi e inizi a cercare.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #AppSport #AppGratis",
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-24/SVL_20261224_1830_STO/T4-STORIA.jpg"
+   ],
+   "id": "SVL_20261224_1830_STO",
+   "stato": "PRONTO",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "utm": "",
+   "pubblica_alle": "2026-12-24T18:30+01:00",
+   "slot": "SVL_20261224_1830_STO",
+   "ora_pubblicazione": "2026-12-24 18:30"
+  }
+ ]
+}
