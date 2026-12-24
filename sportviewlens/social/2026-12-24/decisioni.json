@@ -3,7 +3,11 @@
  "data": "2026-12-24",
  "righe": {
   "SVL_20261224_1830_STO": {
-   "storia_in_corso": "2026-12-24T18:35:48+01:00"
+   "storia_in_corso": "2026-12-24T18:35:48+01:00",
+   "storia_frame": 1,
+   "storia_media_id": [
+    "18133421077922415"
+   ]
   }
  },
  "messaggi": {},
