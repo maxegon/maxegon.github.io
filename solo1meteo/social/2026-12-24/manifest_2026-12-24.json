@@ -15,10 +15,10 @@
       "ora_pubblicazione": "2026-12-24 18:00",
       "data_evento": "",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261224_1800_VIDEO",
-      "generato_il": "2026-12-23T20:02:25+01:00",
+      "generato_il": "2026-12-24T06:32:12+01:00",
       "libreria": true,
       "giorno": "2026-12-24",
-      "provvisorio": true,
+      "provvisorio": false,
       "stato": "MEDIA_PRONTA",
       "motivo": null,
       "contenuto": "T4-VIDEO",
@@ -44,6 +44,10 @@
             "dettaglio": "T4-VIDEO v5: file e testo come approvati"
           }
         ]
+      },
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
       }
     }
   ]
