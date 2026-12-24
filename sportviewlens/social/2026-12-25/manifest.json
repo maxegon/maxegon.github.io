@@ -1,0 +1,179 @@
+{
+ "generato": "2026-12-24T19:01:59+00:00",
+ "data_pubblicazione": "2026-12-25",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-25",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261225_1230_VID",
+   "Formato": "Video",
+   "Piattaforma": "Instagram / FB + TikTok",
+   "Ora": "12:30",
+   "Categoria": "funzione_app",
+   "Data_Evento": "",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=temi_t2&utm_content=SVL_20261225_1230_VID",
+   "note": [],
+   "libreria": true,
+   "contenuto": "T2-VIDEO",
+   "versione": 1,
+   "sempreverde": false,
+   "testo_finale": "Cosa guardo? Indica le piattaforme che hai e SportViewLens mette in cima gli eventi che trovi lì. Scegli e accendi la TV.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+   "concept_finale": "Libreria T2-VIDEO",
+   "immagini": [],
+   "video_url": "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1230_VID/T2-VIDEO.mp4",
+   "ig_media": [],
+   "fb_photos": [],
+   "anteprima": {
+    "testo": "Cosa guardo? Indica le piattaforme che hai e SportViewLens mette in cima gli eventi che trovi lì. Scegli e accendi la TV.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+    "immagini": []
+   },
+   "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+     {
+      "nome": "libreria",
+      "esito": "ok",
+      "dettaglio": "T2-VIDEO v1: file e testo come approvati"
+     }
+    ]
+   },
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Cosa guardo? Indica le piattaforme che hai e SportViewLens mette in cima gli eventi che trovi lì. Scegli e accendi la TV.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1230_VID/T2-VIDEO.mp4"
+   ],
+   "id": "SVL_20261225_1230_VID",
+   "stato": "PRONTO",
+   "formato": "Video",
+   "piattaforma": "Instagram / FB + TikTok",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=reel&utm_campaign=temi_t2&utm_content=SVL_20261225_1230_VID",
+   "pubblica_alle": "2026-12-25T12:30+01:00",
+   "slot": "SVL_20261225_1230_VID",
+   "ora_pubblicazione": "2026-12-25 12:30"
+  },
+  {
+   "Giorno_Slot": "SVL_20261225_1300_POST",
+   "Formato": "Post Singolo",
+   "Piattaforma": "Instagram / FB",
+   "Ora": "13:00",
+   "Categoria": "funzione_app",
+   "Data_Evento": "",
+   "UTM": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=post&utm_campaign=temi_t1&utm_content=SVL_20261225_1300_POST",
+   "note": [],
+   "libreria": true,
+   "contenuto": "T1-POST",
+   "versione": 1,
+   "sempreverde": false,
+   "testo_finale": "Stop alla caccia al canale tra un sito e l'altro. SportViewLens è una guida: orario e canale TV o piattaforma degli eventi in elenco, divisi per sport.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #CanaliTV",
+   "concept_finale": "Libreria T1-POST",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1300_POST/T1-POST.jpg"
+   ],
+   "video_url": null,
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1300_POST/T1-POST.jpg"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1300_POST/T1-POST.jpg"
+    }
+   ],
+   "anteprima": {
+    "testo": "Stop alla caccia al canale tra un sito e l'altro. SportViewLens è una guida: orario e canale TV o piattaforma degli eventi in elenco, divisi per sport.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #CanaliTV",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1300_POST/T1-POST.jpg"
+    ]
+   },
+   "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+     {
+      "nome": "libreria",
+      "esito": "ok",
+      "dettaglio": "T1-POST v1: file e testo come approvati"
+     }
+    ]
+   },
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Stop alla caccia al canale tra un sito e l'altro. SportViewLens è una guida: orario e canale TV o piattaforma degli eventi in elenco, divisi per sport.\nScarica SportViewLens gratis: link in bio.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #CanaliTV",
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1300_POST/T1-POST.jpg"
+   ],
+   "id": "SVL_20261225_1300_POST",
+   "stato": "PRONTO",
+   "formato": "Post Singolo",
+   "piattaforma": "Instagram / FB",
+   "utm": "https://maxegon.github.io/sportviewlens/download/?utm_source=instagram&utm_medium=post&utm_campaign=temi_t1&utm_content=SVL_20261225_1300_POST",
+   "pubblica_alle": "2026-12-25T13:00+01:00",
+   "slot": "SVL_20261225_1300_POST",
+   "ora_pubblicazione": "2026-12-25 13:00"
+  },
+  {
+   "Giorno_Slot": "SVL_20261225_1830_STO",
+   "Formato": "Storia",
+   "Piattaforma": "Instagram / FB Stories",
+   "Ora": "18:30",
+   "Categoria": "funzione_app",
+   "Data_Evento": "",
+   "UTM": "",
+   "note": [],
+   "libreria": true,
+   "contenuto": "T3-STORIA",
+   "versione": 1,
+   "sempreverde": false,
+   "testo_finale": "Il tuo sport, 30 minuti prima. Stella, cuore e notifiche sul telefono.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #Calcio #Tennis",
+   "concept_finale": "Libreria T3-STORIA",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1830_STO/T3-STORIA.jpg"
+   ],
+   "video_url": null,
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1830_STO/T3-STORIA.jpg"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1830_STO/T3-STORIA.jpg"
+    }
+   ],
+   "anteprima": {
+    "testo": "Il tuo sport, 30 minuti prima. Stella, cuore e notifiche sul telefono.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #Calcio #Tennis",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1830_STO/T3-STORIA.jpg"
+    ]
+   },
+   "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+     {
+      "nome": "libreria",
+      "esito": "ok",
+      "dettaglio": "T3-STORIA v1: file e testo come approvati"
+     }
+    ]
+   },
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Il tuo sport, 30 minuti prima. Stella, cuore e notifiche sul telefono.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #Calcio #Tennis",
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-25/SVL_20261225_1830_STO/T3-STORIA.jpg"
+   ],
+   "id": "SVL_20261225_1830_STO",
+   "stato": "PRONTO",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "utm": "",
+   "pubblica_alle": "2026-12-25T18:30+01:00",
+   "slot": "SVL_20261225_1830_STO",
+   "ora_pubblicazione": "2026-12-25 18:30"
+  }
+ ]
+}
