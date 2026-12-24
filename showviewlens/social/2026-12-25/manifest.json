@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-25",
+  "generato_il": "2026-12-24T19:01:47+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261225_1300_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-25T13:00:00+01:00",
+      "libreria": true,
+      "contenuto": "T1-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Stop ai salti tra un sito e l'altro. In ShowViewLens trovi concerti, teatro, danza e opera in Italia, divisi per giorno, con il link per i biglietti o la fonte.\nScarica ShowViewLens gratis: link in bio.\n\n#ShowViewLens #ConcertiItalia #TeatroItalia #Danza #OperaLirica",
+      "concept_finale": "Titolo slide: «Tutto in un posto» · Libreria T1-POST",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1300_POST/T1-POST.jpg"
+      ],
+      "video_url": null,
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1300_POST/T1-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1300_POST/T1-POST.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Stop ai salti tra un sito e l'altro. In ShowViewLens trovi concerti, teatro, danza e opera in Italia, divisi per giorno, con il link per i biglietti o la fonte.\nScarica ShowViewLens gratis: link in bio.\n\n#ShowViewLens #ConcertiItalia #TeatroItalia #Danza #OperaLirica",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1300_POST/T1-POST.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-POST v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1300_POST/T1-POST.jpg"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Tutto in un posto",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261225_1300_POST",
+      "slot": "SHV_20261225_1300_POST",
+      "ora_pubblicazione": "2026-12-25 13:00"
+    },
+    {
+      "id": "SHV_20261225_1830_STORY",
+      "piattaforma": "Instagram / FB Stories",
+      "formato": "Storia",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-25T18:30:00+01:00",
+      "libreria": true,
+      "contenuto": "T2-STORIA",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nCerca «ShowViewLens» su App Store e Google Play.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "concept_finale": "Titolo slide: «Decidi in un attimo» · Libreria T2-STORIA",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1830_STORY/T2-STORIA.jpg"
+      ],
+      "video_url": null,
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1830_STORY/T2-STORIA.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1830_STORY/T2-STORIA.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nCerca «ShowViewLens» su App Store e Google Play.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1830_STORY/T2-STORIA.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T2-STORIA v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-25/SHV_20261225_1830_STORY/T2-STORIA.jpg"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Decidi in un attimo",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=story&utm_campaign=piano_2026_12&utm_content=SHV_20261225_1830_STORY",
+      "slot": "SHV_20261225_1830_STORY",
+      "ora_pubblicazione": "2026-12-25 18:30"
+    }
+  ]
+}
