@@ -1,0 +1,64 @@
+{
+  "riferimento": "2026-12-25",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": null,
+  "righe": 1,
+  "stati": {
+    "MEDIA_PRONTA": 1
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261225_1830_FEED",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "ora_pubblicazione": "2026-12-25 18:30",
+      "data_evento": "",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261225_1830_FEED",
+      "generato_il": "2026-12-24T20:02:18+01:00",
+      "libreria": true,
+      "giorno": "2026-12-25",
+      "provvisorio": true,
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "contenuto": "T1-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Stop ai salti tra un'app meteo e l'altra. Solo1Meteo mostra la media di 8 fonti di terze parti e ti dice sempre quante fonti la compongono. App indipendente, non affiliata alle fonti.\nScarica Solo1Meteo gratis: link in bio.\n\n#solo1meteo #meteo #previsionimeteo #appmeteo #meteoitalia",
+      "concept_finale": "Libreria T1-POST",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-25/S1M_20261225_1830_FEED/T1-POST.jpg"
+      ],
+      "video_url": null,
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-25/S1M_20261225_1830_FEED/T1-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-25/S1M_20261225_1830_FEED/T1-POST.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Stop ai salti tra un'app meteo e l'altra. Solo1Meteo mostra la media di 8 fonti di terze parti e ti dice sempre quante fonti la compongono. App indipendente, non affiliata alle fonti.\nScarica Solo1Meteo gratis: link in bio.\n\n#solo1meteo #meteo #previsionimeteo #appmeteo #meteoitalia",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-25/S1M_20261225_1830_FEED/T1-POST.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-POST v1: file e testo come approvati"
+          }
+        ]
+      }
+    }
+  ]
+}
