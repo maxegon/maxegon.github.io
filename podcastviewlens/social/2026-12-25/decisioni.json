@@ -3,11 +3,13 @@
  "data": "2026-12-25",
  "righe": {
   "W9_VEN_1300": {
-   "storia_in_corso": "2026-12-25T13:05:48+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18419574328088228"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-25T13:05:48+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
