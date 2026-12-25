@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-25T20:01+01:00",
+  "generated_at": "2026-12-25T20:32+01:00",
   "sources_skipped": [],
   "rimandate": [],
   "items": [
@@ -12,7 +12,7 @@
       "utm": "https://podcastviewlens.vercel.app/download?utm_source=instagram&utm_medium=social&utm_campaign=pvl_2026w52&utm_content=W9_SAB_1100",
       "stato": "PRONTO",
       "motivo": "",
-      "caption": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "caption": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
       "files": [
         "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
       ],
@@ -28,7 +28,7 @@
         ]
       },
       "anteprima": {
-        "testo": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+        "testo": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
         "immagini": [
           "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
         ]
@@ -38,12 +38,13 @@
       "contenuto": "T1-POST",
       "versione": 1,
       "sempreverde": false,
-      "testo_finale": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "testo_finale": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
       "concept_finale": "S1: Libreria T1-POST",
       "immagini": [
         "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
       ],
       "video_url": null,
+      "storia_video": [],
       "ig_media": [
         {
           "media_type": "IMAGE",
