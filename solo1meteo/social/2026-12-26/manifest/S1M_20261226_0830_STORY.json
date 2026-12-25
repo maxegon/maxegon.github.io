@@ -1,0 +1,52 @@
+{
+  "slot": "S1M_20261226_0830_STORY",
+  "piattaforma": "Instagram / FB",
+  "formato": "Storia",
+  "ora_pubblicazione": "2026-12-26 08:30",
+  "data_evento": "",
+  "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261226_0830_STORY",
+  "generato_il": "2026-12-25T20:02:17+01:00",
+  "libreria": true,
+  "giorno": "2026-12-26",
+  "provvisorio": true,
+  "stato": "MEDIA_PRONTA",
+  "motivo": null,
+  "contenuto": "T1-STORIA",
+  "versione": 1,
+  "sempreverde": false,
+  "testo_finale": "Una sola app, otto fonti meteo.\nCerca «Solo1Meteo» su App Store e Google Play.\n\n#solo1meteo #meteo #previsionimeteo #appmeteo #meteoitalia",
+  "concept_finale": "Libreria T1-STORIA",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2026-12-26/S1M_20261226_0830_STORY/T1-STORIA.jpg"
+  ],
+  "video_url": null,
+  "ig_media": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-26/S1M_20261226_0830_STORY/T1-STORIA.jpg"
+    }
+  ],
+  "fb_photos": [
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2026-12-26/S1M_20261226_0830_STORY/T1-STORIA.jpg"
+    }
+  ],
+  "anteprima": {
+    "testo": "Una sola app, otto fonti meteo.\nCerca «Solo1Meteo» su App Store e Google Play.\n\n#solo1meteo #meteo #previsionimeteo #appmeteo #meteoitalia",
+    "immagini": [
+      "https://maxegon.github.io/solo1meteo/social/2026-12-26/S1M_20261226_0830_STORY/T1-STORIA.jpg"
+    ]
+  },
+  "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+      {
+        "nome": "libreria",
+        "esito": "ok",
+        "dettaglio": "T1-STORIA v1: file e testo come approvati"
+      }
+    ]
+  }
+}
