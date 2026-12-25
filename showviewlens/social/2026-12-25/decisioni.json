@@ -3,7 +3,11 @@
  "data": "2026-12-25",
  "righe": {
   "SHV_20261225_1830_STORY": {
-   "storia_in_corso": "2026-12-25T18:35:48+01:00"
+   "storia_in_corso": "2026-12-25T18:35:48+01:00",
+   "storia_frame": 1,
+   "storia_media_id": [
+    "18013807167006322"
+   ]
   }
  },
  "messaggi": {},
