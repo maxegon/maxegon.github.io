@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T20:01+01:00",
+  "sources_skipped": [],
+  "rimandate": [],
+  "items": [
+    {
+      "id": "W9_SAB_1100",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "ora": "11:00",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=instagram&utm_medium=social&utm_campaign=pvl_2026w52&utm_content=W9_SAB_1100",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-POST v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+        "immagini": [
+          "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
+        ]
+      },
+      "pubblica_alle": "2026-12-26T11:00+01:00",
+      "libreria": true,
+      "contenuto": "T1-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "concept_finale": "S1: Libreria T1-POST",
+      "immagini": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
+      ],
+      "video_url": null,
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-26/W9_SAB_1100/T1-POST.jpg"
+        }
+      ],
+      "slot": "W9_SAB_1100",
+      "ora_pubblicazione": "2026-12-26 11:00"
+    }
+  ]
+}
