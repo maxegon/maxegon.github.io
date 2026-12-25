@@ -1,6 +1,6 @@
 {
   "data": "2026-12-26",
-  "generato_il": "2026-12-25T19:01:48+00:00",
+  "generato_il": "2026-12-25T19:32:13+00:00",
   "piano": "marketing/piano_4_settimane.csv",
   "righe": [
     {
@@ -19,6 +19,9 @@
         "https://maxegon.github.io/showviewlens/social/2026-12-26/SHV_20261226_1100_STORY/T1-STORIA.jpg"
       ],
       "video_url": null,
+      "storia_video": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-26/SHV_20261226_1100_STORY/T1-STORIA.mp4"
+      ],
       "ig_media": [
         {
           "media_type": "IMAGE",
@@ -68,11 +71,12 @@
       "contenuto": "T2-VIDEO",
       "versione": 1,
       "sempreverde": false,
-      "testo_finale": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nScarica ShowViewLens gratis: link in bio.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+      "testo_finale": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
       "concept_finale": "Titolo slide: «Decidi in un attimo» · Libreria T2-VIDEO",
       "video_url": "https://maxegon.github.io/showviewlens/social/2026-12-26/SHV_20261226_1730_VID/T2-VIDEO.mp4",
+      "storia_video": [],
       "anteprima": {
-        "testo": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nScarica ShowViewLens gratis: link in bio.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
+        "testo": "Cosa andiamo a vedere? Scegli data, città e categoria e ShowViewLens ti mostra gli spettacoli trovati. Se hai già un nome in mente, cercalo.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #EventiItalia #SpettacoliDalVivo #TeatroItalia #ConcertiItalia",
         "immagini": []
       },
       "verifica": {
