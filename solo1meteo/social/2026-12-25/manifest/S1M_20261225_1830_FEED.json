@@ -5,10 +5,10 @@
   "ora_pubblicazione": "2026-12-25 18:30",
   "data_evento": "",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261225_1830_FEED",
-  "generato_il": "2026-12-24T20:02:18+01:00",
+  "generato_il": "2026-12-25T06:32:12+01:00",
   "libreria": true,
   "giorno": "2026-12-25",
-  "provvisorio": true,
+  "provvisorio": false,
   "stato": "MEDIA_PRONTA",
   "motivo": null,
   "contenuto": "T1-POST",
@@ -48,5 +48,9 @@
         "dettaglio": "T1-POST v1: file e testo come approvati"
       }
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
