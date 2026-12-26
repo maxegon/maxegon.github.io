@@ -15,10 +15,10 @@
       "ora_pubblicazione": "2026-12-26 08:30",
       "data_evento": "",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261226_0830_STORY",
-      "generato_il": "2026-12-25T20:32:47+01:00",
+      "generato_il": "2026-12-26T06:32:05+01:00",
       "libreria": true,
       "giorno": "2026-12-26",
-      "provvisorio": true,
+      "provvisorio": false,
       "stato": "MEDIA_PRONTA",
       "motivo": null,
       "contenuto": "T1-STORIA",
@@ -61,6 +61,10 @@
             "dettaglio": "T1-STORIA v1: file e testo come approvati"
           }
         ]
+      },
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
       }
     }
   ]
