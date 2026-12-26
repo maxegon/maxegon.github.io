@@ -1,0 +1,103 @@
+{
+  "data": "2026-12-27",
+  "generato_il": "2026-12-26T19:01:48+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261227_1800_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-27T18:00:00+01:00",
+      "libreria": true,
+      "contenuto": "T3-CAR",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Hai visto uno spettacolo che ti interessa? Tocca il cuore per salvarlo e aggiungi la data al calendario del telefono. ShowViewLens tiene in ordine le tue scelte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #AmoIlTeatro #ConcertiLive #SpettacoliDalVivo",
+      "concept_finale": "Titolo slide: «Segui ciò che conta per te» · Libreria T3-CAR",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-1.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-2.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-3.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-4.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-5.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-5.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-1.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-2.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-3.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-4.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-5.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Hai visto uno spettacolo che ti interessa? Tocca il cuore per salvarlo e aggiungi la data al calendario del telefono. ShowViewLens tiene in ordine le tue scelte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #AmoIlTeatro #ConcertiLive #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-1.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T3-CAR v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-1.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-2.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-3.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-4.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-27/SHV_20261227_1800_CAR/T3-CAR-5.jpg"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Segui ciò che conta per te",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261227_1800_CAR",
+      "slot": "SHV_20261227_1800_CAR",
+      "ora_pubblicazione": "2026-12-27 18:00"
+    }
+  ]
+}
