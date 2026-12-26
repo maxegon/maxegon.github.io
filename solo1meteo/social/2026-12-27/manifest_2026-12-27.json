@@ -1,0 +1,101 @@
+{
+  "riferimento": "2026-12-27",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": null,
+  "righe": 1,
+  "stati": {
+    "MEDIA_PRONTA": 1
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261227_1930_FEED",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "ora_pubblicazione": "2026-12-27 19:30",
+      "data_evento": "",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261227_1930_FEED",
+      "generato_il": "2026-12-26T20:02:25+01:00",
+      "libreria": true,
+      "giorno": "2026-12-27",
+      "provvisorio": true,
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "contenuto": "T3-CAR",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Segui le città che contano per te con i preferiti di Solo1Meteo. Puoi anche scegliere le soglie degli avvisi nell'app per caldo, freddo, pioggia, vento e UV.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #meteomare #meteoitalia",
+      "concept_finale": "Libreria T3-CAR",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-1.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-2.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-3.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-4.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-5.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-5.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-1.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-2.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-3.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-4.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-5.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Segui le città che contano per te con i preferiti di Solo1Meteo. Puoi anche scegliere le soglie degli avvisi nell'app per caldo, freddo, pioggia, vento e UV.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #meteomare #meteoitalia",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-27/S1M_20261227_1930_FEED/T3-CAR-1.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T3-CAR v1: file e testo come approvati"
+          }
+        ]
+      }
+    }
+  ]
+}
