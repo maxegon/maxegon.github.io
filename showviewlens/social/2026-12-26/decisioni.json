@@ -3,11 +3,13 @@
  "data": "2026-12-26",
  "righe": {
   "SHV_20261226_1100_STORY": {
-   "storia_in_corso": "2026-12-26T11:05:50+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "17963941863278846"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-26T11:05:50+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
