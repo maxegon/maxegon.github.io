@@ -5,10 +5,10 @@
   "ora_pubblicazione": "2026-12-27 19:30",
   "data_evento": "",
   "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w52&utm_content=S1M_20261227_1930_FEED",
-  "generato_il": "2026-12-26T20:02:25+01:00",
+  "generato_il": "2026-12-27T06:31:55+01:00",
   "libreria": true,
   "giorno": "2026-12-27",
-  "provvisorio": true,
+  "provvisorio": false,
   "stato": "MEDIA_PRONTA",
   "motivo": null,
   "contenuto": "T3-CAR",
@@ -85,5 +85,9 @@
         "dettaglio": "T3-CAR v1: file e testo come approvati"
       }
     ]
+  },
+  "cambio_serale": {
+    "tipo": "invariata",
+    "motivo": ""
   }
 }
