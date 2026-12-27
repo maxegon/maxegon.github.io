@@ -1,0 +1,65 @@
+{
+  "riferimento": "2026-12-28",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": null,
+  "righe": 1,
+  "stati": {
+    "MEDIA_PRONTA": 1
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261228_1900_FEED",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "ora_pubblicazione": "2026-12-28 19:00",
+      "data_evento": "",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20261228_1900_FEED",
+      "generato_il": "2026-12-27T20:02:17+01:00",
+      "libreria": true,
+      "giorno": "2026-12-28",
+      "provvisorio": true,
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "contenuto": "T2-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Ombrello sì o no? Apri Solo1Meteo e guarda la media delle fonti: pioggia, temperatura e vento, con il dettaglio ora per ora. Se le fonti non concordano, lo vedi.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #pioggia #previsionimeteo #meteoitalia",
+      "concept_finale": "Libreria T2-POST",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-28/S1M_20261228_1900_FEED/T2-POST.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-28/S1M_20261228_1900_FEED/T2-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-28/S1M_20261228_1900_FEED/T2-POST.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Ombrello sì o no? Apri Solo1Meteo e guarda la media delle fonti: pioggia, temperatura e vento, con il dettaglio ora per ora. Se le fonti non concordano, lo vedi.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #pioggia #previsionimeteo #meteoitalia",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-28/S1M_20261228_1900_FEED/T2-POST.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T2-POST v1: file e testo come approvati"
+          }
+        ]
+      }
+    }
+  ]
+}
