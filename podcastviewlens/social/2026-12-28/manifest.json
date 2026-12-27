@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T20:01+01:00",
+  "sources_skipped": [],
+  "rimandate": [],
+  "items": [
+    {
+      "id": "W10_LUN_1830",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "ora": "18:30",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=instagram&utm_medium=social&utm_campaign=pvl_2026w53&utm_content=W10_LUN_1830",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Hai il tempo di un caffè o un viaggio intero? In PodcastViewLens filtri i podcast per durata: Caffè, Pendolare o Relax. Poi scegli il genere.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare #PodcastDaAscoltare",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-28/W10_LUN_1830/T2-POST.jpg"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T2-POST v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "Hai il tempo di un caffè o un viaggio intero? In PodcastViewLens filtri i podcast per durata: Caffè, Pendolare o Relax. Poi scegli il genere.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare #PodcastDaAscoltare",
+        "immagini": [
+          "https://maxegon.github.io/podcastviewlens/social/2026-12-28/W10_LUN_1830/T2-POST.jpg"
+        ]
+      },
+      "pubblica_alle": "2026-12-28T18:30+01:00",
+      "libreria": true,
+      "contenuto": "T2-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Hai il tempo di un caffè o un viaggio intero? In PodcastViewLens filtri i podcast per durata: Caffè, Pendolare o Relax. Poi scegli il genere.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #CosaAscoltare #PodcastDaAscoltare",
+      "concept_finale": "S1: Libreria T2-POST",
+      "immagini": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-28/W10_LUN_1830/T2-POST.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-28/W10_LUN_1830/T2-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2026-12-28/W10_LUN_1830/T2-POST.jpg"
+        }
+      ],
+      "slot": "W10_LUN_1830",
+      "ora_pubblicazione": "2026-12-28 18:30"
+    }
+  ]
+}
