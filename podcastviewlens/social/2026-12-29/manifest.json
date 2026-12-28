@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T20:02+01:00",
+  "sources_skipped": [],
+  "rimandate": [],
+  "items": [
+    {
+      "id": "W10_MAR_1900",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "ora": "19:00",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=tiktok&utm_medium=social&utm_campaign=pvl_2026w53&utm_content=W10_MAR_1900",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-29/W10_MAR_1900/T1-VIDEO.mp4"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-VIDEO v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+        "immagini": []
+      },
+      "pubblica_alle": "2026-12-29T19:00+01:00",
+      "libreria": true,
+      "contenuto": "T1-VIDEO",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Stop ai salti tra un'app e l'altra per scegliere un podcast. In PodcastViewLens trovi palinsesto, archivio e ricerca, poi ascolti su Spotify, Apple Podcasts o dove preferisci.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #CosaAscoltare",
+      "concept_finale": "S1: Libreria T1-VIDEO",
+      "immagini": [],
+      "video_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-29/W10_MAR_1900/T1-VIDEO.mp4",
+      "storia_video": [],
+      "ig_media": [],
+      "fb_photos": [],
+      "slot": "W10_MAR_1900",
+      "ora_pubblicazione": "2026-12-29 19:00"
+    }
+  ]
+}
