@@ -3,11 +3,13 @@
  "data": "2026-12-29",
  "righe": {
   "SHV_20261229_1930_STORY": {
-   "storia_in_corso": "2026-12-29T19:36:13+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18137967209493483"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-29T19:36:13+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
