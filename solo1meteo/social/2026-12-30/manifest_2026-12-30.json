@@ -1,0 +1,101 @@
+{
+  "riferimento": "2026-12-30",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": null,
+  "righe": 1,
+  "stati": {
+    "MEDIA_PRONTA": 1
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261230_1900_FEED",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "ora_pubblicazione": "2026-12-30 19:00",
+      "data_evento": "",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20261230_1900_FEED",
+      "generato_il": "2026-12-29T20:02:30+01:00",
+      "libreria": true,
+      "giorno": "2026-12-30",
+      "provvisorio": true,
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "contenuto": "T4-CAR",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Cerchi un'app meteo gratis e senza banner pubblicitari? La apri, guardi la media delle fonti e hai finito.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #appgratis #meteoitalia",
+      "concept_finale": "Libreria T4-CAR",
+      "immagini": [
+        "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-1.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-2.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-3.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-4.jpg",
+        "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-5.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-5.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-1.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-2.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-3.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-4.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-5.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Cerchi un'app meteo gratis e senza banner pubblicitari? La apri, guardi la media delle fonti e hai finito.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #appgratis #meteoitalia",
+        "immagini": [
+          "https://maxegon.github.io/solo1meteo/social/2026-12-30/S1M_20261230_1900_FEED/T4-CAR-1.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T4-CAR v1: file e testo come approvati"
+          }
+        ]
+      }
+    }
+  ]
+}
