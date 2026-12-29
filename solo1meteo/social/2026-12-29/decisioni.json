@@ -3,11 +3,13 @@
  "data": "2026-12-29",
  "righe": {
   "S1M_20261229_0800_STORY": {
-   "storia_in_corso": "2026-12-29T08:06:07+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18139538381510027"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-29T08:06:07+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
