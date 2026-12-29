@@ -1,0 +1,145 @@
+{
+  "data": "2026-12-30",
+  "generato_il": "2026-12-29T19:01:57+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261230_1230_VID",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-30T12:30:00+01:00",
+      "libreria": true,
+      "contenuto": "T1-VIDEO",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Stop ai salti tra un sito e l'altro. In ShowViewLens trovi concerti, teatro, danza e opera in Italia, divisi per giorno, con il link per i biglietti o la fonte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #ConcertiItalia #TeatroItalia #Danza #OperaLirica",
+      "concept_finale": "Titolo slide: «Tutto in un posto» · Libreria T1-VIDEO",
+      "video_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1230_VID/T1-VIDEO.mp4",
+      "storia_video": [],
+      "anteprima": {
+        "testo": "Stop ai salti tra un sito e l'altro. In ShowViewLens trovi concerti, teatro, danza e opera in Italia, divisi per giorno, con il link per i biglietti o la fonte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #ConcertiItalia #TeatroItalia #Danza #OperaLirica",
+        "immagini": []
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-VIDEO v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1230_VID/T1-VIDEO.mp4"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Tutto in un posto",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=tiktok&utm_medium=video&utm_campaign=piano_2026_12&utm_content=SHV_20261230_1230_VID",
+      "slot": "SHV_20261230_1230_VID",
+      "ora_pubblicazione": "2026-12-30 12:30",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1230_VID/T1-VIDEO.mp4"
+      ]
+    },
+    {
+      "id": "SHV_20261230_1900_CAR",
+      "piattaforma": "Instagram / FB",
+      "formato": "Carosello",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-30T19:00:00+01:00",
+      "libreria": true,
+      "contenuto": "T4-CAR",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "ShowViewLens è gratuita e l'accesso è facoltativo: apri l'app e inizi a cercare. Per i biglietti trovi il link di vendita o la fonte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia #AppGratis",
+      "concept_finale": "Titolo slide: «Gratis, senza complicazioni» · Libreria T4-CAR",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-1.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-2.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-3.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-4.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-5.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-1.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-2.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-3.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-4.jpg"
+        },
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-5.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-1.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-2.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-3.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-4.jpg"
+        },
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-5.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "ShowViewLens è gratuita e l'accesso è facoltativo: apri l'app e inizi a cercare. Per i biglietti trovi il link di vendita o la fonte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #SpettacoliDalVivo #TeatroItalia #ConcertiItalia #AppGratis",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-1.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T4-CAR v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-1.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-2.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-3.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-4.jpg",
+        "https://maxegon.github.io/showviewlens/social/2026-12-30/SHV_20261230_1900_CAR/T4-CAR-5.jpg"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Gratis, senza complicazioni",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261230_1900_CAR",
+      "slot": "SHV_20261230_1900_CAR",
+      "ora_pubblicazione": "2026-12-30 19:00"
+    }
+  ]
+}
