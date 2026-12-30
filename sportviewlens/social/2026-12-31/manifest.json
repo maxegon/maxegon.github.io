@@ -1,0 +1,72 @@
+{
+ "generato": "2026-12-30T19:02:06+00:00",
+ "data_pubblicazione": "2026-12-31",
+ "base_url": "https://maxegon.github.io/sportviewlens/social/2026-12-31",
+ "righe": [
+  {
+   "Giorno_Slot": "SVL_20261231_1830_STO",
+   "Formato": "Storia",
+   "Piattaforma": "Instagram / FB Stories",
+   "Ora": "18:30",
+   "Categoria": "funzione_app",
+   "Data_Evento": "",
+   "UTM": "",
+   "note": [],
+   "libreria": true,
+   "contenuto": "T2-STORIA",
+   "versione": 1,
+   "sempreverde": false,
+   "testo_finale": "Decidi subito cosa guardare. Le tue piattaforme in cima all'elenco.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+   "concept_finale": "Libreria T2-STORIA",
+   "immagini": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.jpg"
+   ],
+   "video_url": null,
+   "storia_video": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.mp4"
+   ],
+   "ig_media": [
+    {
+     "media_type": "IMAGE",
+     "image_url": "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.jpg"
+    }
+   ],
+   "fb_photos": [
+    {
+     "type": "url",
+     "url": "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.jpg"
+    }
+   ],
+   "anteprima": {
+    "testo": "Decidi subito cosa guardare. Le tue piattaforme in cima all'elenco.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+    "immagini": [
+     "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.jpg"
+    ]
+   },
+   "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+     {
+      "nome": "libreria",
+      "esito": "ok",
+      "dettaglio": "T2-STORIA v1: file e testo come approvati"
+     }
+    ]
+   },
+   "Stato": "PRONTO",
+   "Testo_Post_Completo": "Decidi subito cosa guardare. Le tue piattaforme in cima all'elenco.\nCerca «SportViewLens» su App Store e Google Play.\n\nSportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.\n🤖 Contenuto generato in automatico con IA.\n\n#SportViewLens #SportInTV #DoveVedere #GuidaTV #ProgrammiTV",
+   "file": [
+    "https://maxegon.github.io/sportviewlens/social/2026-12-31/SVL_20261231_1830_STO/T2-STORIA.jpg"
+   ],
+   "id": "SVL_20261231_1830_STO",
+   "stato": "PRONTO",
+   "formato": "Storia",
+   "piattaforma": "Instagram / FB Stories",
+   "utm": "",
+   "pubblica_alle": "2026-12-31T18:30+01:00",
+   "slot": "SVL_20261231_1830_STO",
+   "ora_pubblicazione": "2026-12-31 18:30"
+  }
+ ]
+}
