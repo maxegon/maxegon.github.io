@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T20:01+01:00",
+  "sources_skipped": [],
+  "rimandate": [],
+  "items": [
+    {
+      "id": "W10_GIO_1900",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "ora": "19:00",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=tiktok&utm_medium=social&utm_campaign=pvl_2026w53&utm_content=W10_GIO_1900",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "Salva i podcast che segui, metti in coda i prossimi ascolti e pianificali. PodcastViewLens esporta l'agenda in un file .ics per il tuo calendario, con promemoria 15 minuti prima.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AscoltoPodcast",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2026-12-31/W10_GIO_1900/T3-VIDEO.mp4"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T3-VIDEO v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "Salva i podcast che segui, metti in coda i prossimi ascolti e pianificali. PodcastViewLens esporta l'agenda in un file .ics per il tuo calendario, con promemoria 15 minuti prima.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AscoltoPodcast",
+        "immagini": []
+      },
+      "pubblica_alle": "2026-12-31T19:00+01:00",
+      "libreria": true,
+      "contenuto": "T3-VIDEO",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Salva i podcast che segui, metti in coda i prossimi ascolti e pianificali. PodcastViewLens esporta l'agenda in un file .ics per il tuo calendario, con promemoria 15 minuti prima.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AscoltoPodcast",
+      "concept_finale": "S1: Libreria T3-VIDEO",
+      "immagini": [],
+      "video_url": "https://maxegon.github.io/podcastviewlens/social/2026-12-31/W10_GIO_1900/T3-VIDEO.mp4",
+      "storia_video": [],
+      "ig_media": [],
+      "fb_photos": [],
+      "slot": "W10_GIO_1900",
+      "ora_pubblicazione": "2026-12-31 19:00"
+    }
+  ]
+}
