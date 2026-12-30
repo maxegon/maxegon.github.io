@@ -1,0 +1,51 @@
+{
+  "riferimento": "2026-12-31",
+  "selezione": "pubblicazione",
+  "piano_valido": true,
+  "backend": null,
+  "righe": 1,
+  "stati": {
+    "MEDIA_PRONTA": 1
+  },
+  "voci": [
+    {
+      "slot": "S1M_20261231_1800_VIDEO",
+      "piattaforma": "TikTok",
+      "formato": "Video",
+      "ora_pubblicazione": "2026-12-31 18:00",
+      "data_evento": "",
+      "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20261231_1800_VIDEO",
+      "generato_il": "2026-12-30T20:02:09+01:00",
+      "libreria": true,
+      "giorno": "2026-12-31",
+      "provvisorio": true,
+      "stato": "MEDIA_PRONTA",
+      "motivo": null,
+      "contenuto": "T2-VIDEO",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Decidi in un attimo se prendere l'ombrello. Apri Solo1Meteo e guarda la media delle fonti: pioggia, temperatura e vento, con il dettaglio ora per ora. Se le fonti non concordano, lo vedi.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #pioggia #previsionimeteo #meteoitalia",
+      "concept_finale": "Libreria T2-VIDEO",
+      "immagini": [],
+      "video_url": "https://maxegon.github.io/solo1meteo/social/2026-12-31/S1M_20261231_1800_VIDEO/T2-VIDEO.mp4",
+      "storia_video": [],
+      "ig_media": [],
+      "fb_photos": [],
+      "anteprima": {
+        "testo": "Decidi in un attimo se prendere l'ombrello. Apri Solo1Meteo e guarda la media delle fonti: pioggia, temperatura e vento, con il dettaglio ora per ora. Se le fonti non concordano, lo vedi.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #pioggia #previsionimeteo #meteoitalia",
+        "immagini": []
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T2-VIDEO v1: file e testo come approvati"
+          }
+        ]
+      }
+    }
+  ]
+}
