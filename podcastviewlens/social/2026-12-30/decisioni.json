@@ -6,11 +6,13 @@
    "consegnato": "2026-12-30T18:16:05+01:00"
   },
   "W10_MER_2030": {
-   "storia_in_corso": "2026-12-30T20:35:48+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18124760500989130"
-   ]
+   ],
+   "storia_pubblicata": "2026-12-30T20:35:48+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
