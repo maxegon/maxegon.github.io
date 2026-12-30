@@ -1,0 +1,63 @@
+{
+  "data": "2026-12-31",
+  "generato_il": "2026-12-30T19:01:47+00:00",
+  "piano": "marketing/piano_4_settimane.csv",
+  "righe": [
+    {
+      "id": "SHV_20261231_1800_POST",
+      "piattaforma": "Instagram / FB",
+      "formato": "Post Singolo",
+      "categoria": "concerti+teatro+danza+opera",
+      "pubblica_alle": "2026-12-31T18:00:00+01:00",
+      "libreria": true,
+      "contenuto": "T3-POST",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "Hai visto uno spettacolo che ti interessa? Tocca il cuore per salvarlo e aggiungi la data al calendario del telefono. ShowViewLens tiene in ordine le tue scelte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #AmoIlTeatro #ConcertiLive #SpettacoliDalVivo",
+      "concept_finale": "Titolo slide: «Segui ciò che conta per te» · Libreria T3-POST",
+      "immagini": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-31/SHV_20261231_1800_POST/T3-POST.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/showviewlens/social/2026-12-31/SHV_20261231_1800_POST/T3-POST.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/showviewlens/social/2026-12-31/SHV_20261231_1800_POST/T3-POST.jpg"
+        }
+      ],
+      "anteprima": {
+        "testo": "Hai visto uno spettacolo che ti interessa? Tocca il cuore per salvarlo e aggiungi la data al calendario del telefono. ShowViewLens tiene in ordine le tue scelte.\nScarica ShowViewLens gratis su App Store e Google Play: link in bio.\n\n#ShowViewLens #AmoIlTeatro #ConcertiLive #SpettacoliDalVivo",
+        "immagini": [
+          "https://maxegon.github.io/showviewlens/social/2026-12-31/SHV_20261231_1800_POST/T3-POST.jpg"
+        ]
+      },
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T3-POST v1: file e testo come approvati"
+          }
+        ]
+      },
+      "file": [
+        "https://maxegon.github.io/showviewlens/social/2026-12-31/SHV_20261231_1800_POST/T3-POST.jpg"
+      ],
+      "stato": "PRONTO",
+      "titolo_slide": "Segui ciò che conta per te",
+      "eventi": [],
+      "utm": "https://maxegon.github.io/showviewlens/download/?utm_source=instagram&utm_medium=social&utm_campaign=piano_2026_12&utm_content=SHV_20261231_1800_POST",
+      "slot": "SHV_20261231_1800_POST",
+      "ora_pubblicazione": "2026-12-31 18:00"
+    }
+  ]
+}
