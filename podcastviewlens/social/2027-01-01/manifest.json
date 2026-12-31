@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T20:01+01:00",
+  "sources_skipped": [],
+  "rimandate": [],
+  "items": [
+    {
+      "id": "W10_VEN_1300",
+      "piattaforma": "Instagram Stories",
+      "formato": "Storia",
+      "ora": "13:00",
+      "utm": "-",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.jpg"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T1-STORIA v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "Storia: S1: Libreria T1-STORIA | S2: Cerca «PodcastViewLens» su App Store e Google Play",
+        "immagini": [
+          "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.jpg"
+        ]
+      },
+      "pubblica_alle": "2027-01-01T13:00+01:00",
+      "libreria": true,
+      "contenuto": "T1-STORIA",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "",
+      "concept_finale": "S1: Libreria T1-STORIA | S2: Cerca «PodcastViewLens» su App Store e Google Play",
+      "immagini": [
+        "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.jpg"
+      ],
+      "video_url": null,
+      "storia_video": [
+        "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.mp4"
+      ],
+      "ig_media": [
+        {
+          "media_type": "IMAGE",
+          "image_url": "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.jpg"
+        }
+      ],
+      "fb_photos": [
+        {
+          "type": "url",
+          "url": "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1300/T1-STORIA.jpg"
+        }
+      ],
+      "slot": "W10_VEN_1300",
+      "ora_pubblicazione": "2027-01-01 13:00"
+    },
+    {
+      "id": "W10_VEN_1500",
+      "piattaforma": "TikTok / Shorts",
+      "formato": "Video",
+      "ora": "15:00",
+      "utm": "https://podcastviewlens.vercel.app/download?utm_source=tiktok&utm_medium=social&utm_campaign=pvl_2026w53&utm_content=W10_VEN_1500",
+      "stato": "PRONTO",
+      "motivo": "",
+      "caption": "PodcastViewLens è gratis: nessun account, nessuna pubblicità, nessun tracciamento. Seguiti e coda restano salvati sul telefono.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AppPodcast",
+      "files": [
+        "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1500/T4-VIDEO.mp4"
+      ],
+      "verifica": {
+        "esito": "ok",
+        "fonti": [],
+        "controlli": [
+          {
+            "nome": "libreria",
+            "esito": "ok",
+            "dettaglio": "T4-VIDEO v1: file e testo come approvati"
+          }
+        ]
+      },
+      "anteprima": {
+        "testo": "PodcastViewLens è gratis: nessun account, nessuna pubblicità, nessun tracciamento. Seguiti e coda restano salvati sul telefono.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AppPodcast",
+        "immagini": []
+      },
+      "pubblica_alle": "2027-01-01T15:00+01:00",
+      "libreria": true,
+      "contenuto": "T4-VIDEO",
+      "versione": 1,
+      "sempreverde": false,
+      "testo_finale": "PodcastViewLens è gratis: nessun account, nessuna pubblicità, nessun tracciamento. Seguiti e coda restano salvati sul telefono.\nScarica PodcastViewLens gratis su App Store e Google Play: link nel profilo.\n\n#PodcastViewLens #PodcastItalia #PodcastItaliani #AppPodcast",
+      "concept_finale": "S1: Libreria T4-VIDEO",
+      "immagini": [],
+      "video_url": "https://maxegon.github.io/podcastviewlens/social/2027-01-01/W10_VEN_1500/T4-VIDEO.mp4",
+      "storia_video": [],
+      "ig_media": [],
+      "fb_photos": [],
+      "slot": "W10_VEN_1500",
+      "ora_pubblicazione": "2027-01-01 15:00"
+    }
+  ]
+}
