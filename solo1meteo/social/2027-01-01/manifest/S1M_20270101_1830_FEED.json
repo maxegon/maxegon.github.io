@@ -1,0 +1,53 @@
+{
+  "slot": "S1M_20270101_1830_FEED",
+  "piattaforma": "Instagram / FB",
+  "formato": "Post Singolo",
+  "ora_pubblicazione": "2027-01-01 18:30",
+  "data_evento": "",
+  "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20270101_1830_FEED",
+  "generato_il": "2026-12-31T20:02:06+01:00",
+  "libreria": true,
+  "giorno": "2027-01-01",
+  "provvisorio": true,
+  "stato": "MEDIA_PRONTA",
+  "motivo": null,
+  "contenuto": "T3-POST",
+  "versione": 1,
+  "sempreverde": false,
+  "testo_finale": "Casa, lavoro, la città di chi ami: salvale tra i preferiti di Solo1Meteo e le ritrovi subito. Puoi anche scegliere le soglie degli avvisi nell'app per caldo, freddo, pioggia, vento e UV.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #meteomare #meteoitalia",
+  "concept_finale": "Libreria T3-POST",
+  "immagini": [
+    "https://maxegon.github.io/solo1meteo/social/2027-01-01/S1M_20270101_1830_FEED/T3-POST.jpg"
+  ],
+  "video_url": null,
+  "storia_video": [],
+  "ig_media": [
+    {
+      "media_type": "IMAGE",
+      "image_url": "https://maxegon.github.io/solo1meteo/social/2027-01-01/S1M_20270101_1830_FEED/T3-POST.jpg"
+    }
+  ],
+  "fb_photos": [
+    {
+      "type": "url",
+      "url": "https://maxegon.github.io/solo1meteo/social/2027-01-01/S1M_20270101_1830_FEED/T3-POST.jpg"
+    }
+  ],
+  "anteprima": {
+    "testo": "Casa, lavoro, la città di chi ami: salvale tra i preferiti di Solo1Meteo e le ritrovi subito. Puoi anche scegliere le soglie degli avvisi nell'app per caldo, freddo, pioggia, vento e UV.\nScarica Solo1Meteo gratis su App Store e Google Play: link in bio.\n\n#solo1meteo #meteo #appmeteo #meteomare #meteoitalia",
+    "immagini": [
+      "https://maxegon.github.io/solo1meteo/social/2027-01-01/S1M_20270101_1830_FEED/T3-POST.jpg"
+    ]
+  },
+  "verifica": {
+    "esito": "ok",
+    "fonti": [],
+    "controlli": [
+      {
+        "nome": "libreria",
+        "esito": "ok",
+        "dettaglio": "T3-POST v1: file e testo come approvati"
+      }
+    ]
+  }
+}
