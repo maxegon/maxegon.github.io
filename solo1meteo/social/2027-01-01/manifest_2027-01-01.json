@@ -15,10 +15,10 @@
       "ora_pubblicazione": "2027-01-01 12:00",
       "data_evento": "",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=tiktok&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20270101_1200_VIDEO",
-      "generato_il": "2026-12-31T20:02:06+01:00",
+      "generato_il": "2027-01-01T06:32:09+01:00",
       "libreria": true,
       "giorno": "2027-01-01",
-      "provvisorio": true,
+      "provvisorio": false,
       "stato": "MEDIA_PRONTA",
       "motivo": null,
       "contenuto": "T4-VIDEO",
@@ -45,6 +45,10 @@
             "dettaglio": "T4-VIDEO v1: file e testo come approvati"
           }
         ]
+      },
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
       }
     },
     {
@@ -54,10 +58,10 @@
       "ora_pubblicazione": "2027-01-01 18:30",
       "data_evento": "",
       "utm": "https://maxegon.github.io/meteo-stat-privacy/landing/?utm_source=instagram&utm_medium=social&utm_campaign=s1m_2026w53&utm_content=S1M_20270101_1830_FEED",
-      "generato_il": "2026-12-31T20:02:06+01:00",
+      "generato_il": "2027-01-01T06:32:09+01:00",
       "libreria": true,
       "giorno": "2027-01-01",
-      "provvisorio": true,
+      "provvisorio": false,
       "stato": "MEDIA_PRONTA",
       "motivo": null,
       "contenuto": "T3-POST",
@@ -98,6 +102,10 @@
             "dettaglio": "T3-POST v1: file e testo come approvati"
           }
         ]
+      },
+      "cambio_serale": {
+        "tipo": "invariata",
+        "motivo": ""
       }
     }
   ]
