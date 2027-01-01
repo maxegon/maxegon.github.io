@@ -1,0 +1,11 @@
+{
+ "app": "Solo1Meteo",
+ "data": "2027-01-01",
+ "righe": {
+  "S1M_20270101_1200_VIDEO": {
+   "consegnato": "2027-01-01T11:31:09+01:00"
+  }
+ },
+ "messaggi": {},
+ "ultimo_update_id": null
+}
