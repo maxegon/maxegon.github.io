@@ -6,11 +6,13 @@
    "consegnato": "2027-01-01T11:31:03+01:00"
   },
   "SHV_20270101_1830_STORY": {
-   "storia_in_corso": "2027-01-01T18:35:44+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "17920057026281999"
-   ]
+   ],
+   "storia_pubblicata": "2027-01-01T18:35:44+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
