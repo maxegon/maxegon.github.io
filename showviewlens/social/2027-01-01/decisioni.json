@@ -1,0 +1,11 @@
+{
+ "app": "ShowViewLens",
+ "data": "2027-01-01",
+ "righe": {
+  "SHV_20270101_1230_VID": {
+   "consegnato": "2027-01-01T11:31:03+01:00"
+  }
+ },
+ "messaggi": {},
+ "ultimo_update_id": null
+}
