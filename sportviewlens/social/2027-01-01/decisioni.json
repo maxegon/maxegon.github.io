@@ -6,11 +6,13 @@
    "consegnato": "2027-01-01T11:45:48+01:00"
   },
   "SVL_20270101_1830_STO": {
-   "storia_in_corso": "2027-01-01T18:35:43+01:00",
+   "storia_in_corso": null,
    "storia_frame": 1,
    "storia_media_id": [
     "18109504058378369"
-   ]
+   ],
+   "storia_pubblicata": "2027-01-01T18:35:43+01:00",
+   "storia_errore": null
   }
  },
  "messaggi": {},
