@@ -13,33 +13,59 @@
 </head>
 <body>
   <h1>Privacy Policy di SportViewLens</h1>
-  <p>Ultimo aggiornamento: 16 Luglio 2026</p>
+  <p>Ultimo aggiornamento: 2 gennaio 2027</p>
 
-  <h3>1. Titolare del Trattamento</h3>
-  <p>Il titolare è Massimiliano Egon. Email: <a href="mailto:maxegonit@gmail.com">maxegonit@gmail.com</a></p>
+  <h3>1. Chi siamo</h3>
+  <p>SportViewLens è un'applicazione mobile sviluppata da Maxi Egon. L'app aiuta gli utenti italiani a trovare su quale canale TV o piattaforma streaming sono trasmessi gli eventi sportivi. Il titolare del trattamento è Massimiliano Egon.</p>
 
-  <h3>2. Dati Raccolti</h3>
+  <h3>2. Dati che raccogliamo</h3>
   <ul>
-    <li>Email (solo per utenti registrati tramite Google/Apple/Magic Link — la registrazione è facoltativa)</li>
-    <li>Preferiti e impostazioni (salvati per la sincronizzazione tra dispositivi)</li>
-    <li>Dati di log tecnici e report di errore anonimi (per sicurezza e stabilità dell'app)</li>
+    <li><strong>Preferiti (solo se registrato)</strong> — se crei un account, salviamo la lista dei tuoi sport preferiti e delle competizioni seguite per sincronizzarli tra i dispositivi. Conservati su Supabase (hosting EU).</li>
+    <li><strong>Dati di account</strong> — indirizzo email e (opzionalmente) un nickname. La registrazione è sempre facoltativa: l'app funziona completamente senza account.</li>
+    <li><strong>Diagnostica degli arresti anomali (Sentry)</strong> — se l'app si chiude in modo anomalo o incontra un errore, invia un rapporto tecnico (tipo di errore, traccia del codice, modello del dispositivo, versione del sistema e dell'app) tramite Sentry. Il rapporto non contiene dati personali: niente nome, email, identificativi dell'account o del dispositivo, contenuti inseriti, posizione, e l'indirizzo IP non viene salvato. I dati sono conservati nell'Unione Europea (Francoforte, Germania) per al massimo 90 giorni e servono solo a migliorare la stabilità dell'app (legittimo interesse).</li>
+    <li><strong>Cache locale</strong> — l'app salva temporaneamente sul dispositivo il calendario sportivo e il database dei diritti TV per l'uso offline. Questi dati non vengono trasmessi a noi.</li>
+    <li><strong>Identificativo tecnico anonimo (device_id)</strong> — l'app genera sul dispositivo un codice casuale (chiave svl_anonymous_device_id) che non è collegato al tuo account né a identificativi del telefono. Viene salvato insieme ai log di stato delle fonti dati (tabella api_health_log su Supabase: nome della fonte, esito, eventuale errore tecnico, data) e serve solo a monitorare il corretto funzionamento del servizio (legittimo interesse). Si azzera disinstallando l'app.</li>
+    <li><strong>Feedback inviati (facoltativo)</strong> — se usi la funzione "Invia feedback" salviamo su Supabase (tabella feedback) il tipo di segnalazione, il testo che scrivi, la versione dell'app, l'evento a cui ti riferisci e, solo se la inserisci, la tua email. Usiamo questi dati unicamente per leggere la segnalazione e risponderti (art. 6.1.b e 6.1.f GDPR) e li conserviamo per il tempo necessario alla gestione, non oltre 12 mesi. Non scrivere dati sensibili nel testo.</li>
+  </ul>
+  <p>I dati di account e i preferiti sono trattati esclusivamente per fornire il servizio che richiedi (art. 6.1.b GDPR). Non tracciamo gli utenti e non incrociamo i dati con fonti di terze parti a fini pubblicitari.</p>
+
+  <h3>3. Pubblicità</h3>
+  <p>SportViewLens non mostra attualmente pubblicità e non raccoglie identificatori pubblicitari (IDFA/GAID). L'app non usa Google AdMob né altre reti pubblicitarie.<br>Qualora in futuro venisse introdotta pubblicità, questa sezione verrà aggiornata con i dettagli della rete utilizzata, e dove richiesto dalla legge ti verrà chiesto il consenso esplicito prima di qualsiasi raccolta di dati a scopo pubblicitario.</p>
+
+  <h3>4. Fonti dati sportivi</h3>
+  <p>L'app recupera i dati sugli eventi sportivi da servizi di terze parti: TheSportsDB, Jolpica/Ergast (Formula 1), RaiPlay, API-Sports e Football-Data.org (calendario del calcio: Football data provided by the Football-Data.org API). Non condividiamo alcun dato personale con questi servizi. Le richieste avvengono tramite il nostro server proxy (Supabase Edge Function) per proteggere le chiavi API.<br>Le informazioni sui diritti televisivi e i palinsesti sono fornite a titolo indicativo. SportViewLens non garantisce la completezza o l'aggiornamento in tempo reale di tali informazioni. Per la programmazione definitiva verifica sempre sul sito o sull'app ufficiale dell'emittente. SportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.</p>
+
+  <h3>5. Con chi condividiamo i dati</h3>
+  <ul>
+    <li><strong>Supabase</strong> — per l'autenticazione e la sincronizzazione dei preferiti (hosting EU, conforme GDPR)</li>
+    <li><strong>Sentry (Functional Software, Inc., USA)</strong> — per i rapporti tecnici di arresto anomalo, senza dati personali. I dati sono ospitati nell'UE (Francoforte) e conservati al massimo 90 giorni; trattandosi di un fornitore con sede negli Stati Uniti, un accesso dagli USA può avvenire sulla base del EU-US Data Privacy Framework o delle Clausole Contrattuali Standard.</li>
+    <li><strong>Nessun altro</strong> — non vendiamo né cediamo i tuoi dati a terze parti. Non utilizziamo reti pubblicitarie.</li>
   </ul>
 
-  <h3>3. Pubblicità e Tracciamento</h3>
-  <p>SportViewLens <strong>non mostra pubblicità</strong> e <strong>non traccia gli utenti</strong>: non raccoglie identificatori pubblicitari (IDFA/GAID), non condivide dati con reti pubblicitarie o data broker e non incrocia i dati con fonti di terze parti a fini pubblicitari.</p>
+  <h3>6. I tuoi diritti (GDPR)</h3>
+  <p>Se sei residente nell'Unione Europea, hai il diritto di:</p>
+  <ul>
+    <li>Accedere ai dati personali che conserviamo su di te</li>
+    <li>Richiedere la rettifica o la cancellazione dei tuoi dati</li>
+    <li>Opporti al trattamento per finalità di marketing</li>
+    <li>Richiedere la portabilità dei tuoi dati</li>
+    <li>Revocare il consenso in qualsiasi momento</li>
+  </ul>
+  <p>Per esercitare questi diritti scrivi a: <a href="mailto:maxegonit@gmail.com">maxegonit@gmail.com</a></p>
 
-  <h3>4. Finalità e Base Giuridica</h3>
-  <p>I dati sono trattati esclusivamente per fornire il servizio richiesto dall'utente: consultazione della guida TV sportiva e sincronizzazione delle preferenze (art. 6.1.b GDPR).</p>
+  <h3>7. Conservazione dei dati</h3>
+  <p>I dati di account vengono conservati finché l'account è attivo. Puoi eliminare il tuo account in qualsiasi momento dalla schermata Impostazioni → Gestione Account. I dati saranno cancellati entro 30 giorni.</p>
 
-  <h3>5. Luogo di Conservazione</h3>
-  <p>I dati sono conservati su server Supabase situati all'interno dell'Unione Europea (Francoforte, Germania).</p>
-  <h3>Diagnostica degli arresti anomali (Sentry)</h3>
-  <p>Per individuare e correggere i malfunzionamenti, l'app usa Sentry (Functional Software, Inc.): quando l'app si chiude in modo anomalo o incontra un errore, invia un rapporto tecnico con il tipo di errore e la traccia del codice, il modello del dispositivo, la versione del sistema operativo e dell'app. Il rapporto non contiene dati personali: niente nome, email, identificativi dell'account o del dispositivo, contenuti inseriti, posizione, e l'indirizzo IP non viene salvato. I dati sono conservati sui server di Sentry nell'Unione Europea (Francoforte, Germania) per un periodo limitato (al massimo 90 giorni) e servono solo a migliorare la stabilità dell'app, sulla base del legittimo interesse a fornire un servizio funzionante.</p>
+  <h3>8. Sicurezza</h3>
+  <p>I dati in transito sono cifrati tramite HTTPS/TLS. Le credenziali e le chiavi sensibili sono gestite tramite variabili d'ambiente sicure su Supabase e non sono mai incluse nel codice dell'applicazione.</p>
 
-  <h3>6. Diritti dell'utente</h3>
-  <p>Ai sensi del GDPR puoi richiedere accesso, rettifica o cancellazione totale dei dati direttamente dalle impostazioni dell'app, oppure scrivendo all'email del titolare.</p>
+  <h3>9. Minori</h3>
+  <p>La creazione di un account è riservata a chi ha almeno 14 anni (art. 2-quinquies D.Lgs. 196/2003); sotto i 14 anni è necessario il consenso di chi esercita la responsabilità genitoriale. L'uso dell'app senza account non richiede registrazione. Se veniamo a sapere di aver raccolto dati di un minore di 14 anni senza tale consenso, li cancelliamo: scrivi a <a href="mailto:maxegonit@gmail.com">maxegonit@gmail.com</a>.</p>
 
-  <h3>7. Accuratezza dei dati</h3>
-  <p>Orari, piattaforme e diritti TV mostrati nell'app sono forniti a scopo informativo e possono variare senza preavviso. SportViewLens non è affiliata con DAZN, Sky, RAI o altri broadcaster.</p>
+  <h3>10. Modifiche a questa policy</h3>
+  <p>Potremmo aggiornare questa Privacy Policy occasionalmente. In caso di modifiche sostanziali, ti informeremo tramite notifica nell'app. La data di "Ultimo aggiornamento" in cima alla pagina indica quando la policy è stata rivista.</p>
+
+  <h3>11. Contatti</h3>
+  <p>Per qualsiasi domanda sulla privacy:<br><a href="mailto:maxegonit@gmail.com">maxegonit@gmail.com</a></p>
 </body>
 </html>
