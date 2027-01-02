@@ -3,7 +3,11 @@
  "data": "2027-01-02",
  "righe": {
   "S1M_20270102_0830_STORY": {
-   "storia_in_corso": "2027-01-02T08:35:37+01:00"
+   "storia_in_corso": "2027-01-02T08:35:37+01:00",
+   "storia_frame": 1,
+   "storia_media_id": [
+    "18215641618373705"
+   ]
   }
  },
  "messaggi": {},
