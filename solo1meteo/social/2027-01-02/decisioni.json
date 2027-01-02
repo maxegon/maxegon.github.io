@@ -1,0 +1,11 @@
+{
+ "app": "Solo1Meteo",
+ "data": "2027-01-02",
+ "righe": {
+  "S1M_20270102_0830_STORY": {
+   "storia_in_corso": "2027-01-02T08:35:37+01:00"
+  }
+ },
+ "messaggi": {},
+ "ultimo_update_id": null
+}
